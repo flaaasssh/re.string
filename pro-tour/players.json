@@ -26,6 +26,20 @@
         "crossTensionKg": null,
         "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
         "status": "Conflicting reports"
+      },
+      {
+        "date": null,
+        "sourceCheckedDate": "2026-09-14",
+        "racket": "Babolat Pure Aero 98 2026",
+        "proStock": null,
+        "mains": "Babolat RPM Team",
+        "crosses": "Babolat RPM Team",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://racketindex.com/pros/carlos-alcaraz",
+        "status": "Reported by RacketIndex; observation date unknown"
       }
     ],
     "source": null
@@ -57,6 +71,20 @@
         "crossTensionKg": null,
         "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
         "status": "Reported; not independently verified"
+      },
+      {
+        "date": null,
+        "sourceCheckedDate": "2026-08-17",
+        "racket": "HEAD Speed MP 2026",
+        "proStock": "HEAD TGT 301.4",
+        "mains": "HEAD Hawk Touch",
+        "crosses": "HEAD Hawk Touch",
+        "mainGaugeMm": 1.3,
+        "crossGaugeMm": 1.3,
+        "mainTensionKg": 27.67,
+        "crossTensionKg": 27.67,
+        "source": "https://racketindex.com/pros/jannik-sinner",
+        "status": "Reported by RacketIndex; observation date unknown"
       }
     ],
     "source": null
@@ -136,6 +164,20 @@
         "crossTensionKg": null,
         "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
         "status": "Reported; not independently verified"
+      },
+      {
+        "date": null,
+        "sourceCheckedDate": "2026-08-31",
+        "racket": "HEAD Gravity Tour",
+        "proStock": "HEAD TGT 341.2",
+        "mains": "HEAD Hawk Touch",
+        "crosses": "Babolat VS Natural Gut",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 24.04,
+        "crossTensionKg": 24.95,
+        "source": "https://racketindex.com/pros/alexander-zverev",
+        "status": "Reported by RacketIndex; observation date unknown"
       }
     ],
     "source": null
@@ -607,6 +649,20 @@
         "crossTensionKg": null,
         "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
         "status": "Reported; not independently verified"
+      },
+      {
+        "date": null,
+        "sourceCheckedDate": "2026-09-14",
+        "racket": "Wilson Blade V10",
+        "proStock": "Wilson Blade older v4/v5 mould",
+        "mains": "Luxilon ALU Power",
+        "crosses": "Luxilon Ace",
+        "mainGaugeMm": 1.25,
+        "crossGaugeMm": null,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://racketindex.com/pros/aryna-sabalenka",
+        "status": "Reported by RacketIndex; observation date unknown"
       }
     ],
     "source": null
@@ -686,6 +742,20 @@
         "crossTensionKg": null,
         "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
         "status": "Reported; not independently verified"
+      },
+      {
+        "date": null,
+        "sourceCheckedDate": "2026-10-15",
+        "racket": "Yonex VCORE 100",
+        "proStock": "Yonex VCORE SV 100",
+        "mains": "Yonex Poly Tour Fire",
+        "crosses": "Yonex Poly Tour Pro",
+        "mainGaugeMm": 1.25,
+        "crossGaugeMm": null,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://racketindex.com/pros/elena-rybakina",
+        "status": "Reported by RacketIndex; observation date unknown"
       }
     ],
     "source": null
