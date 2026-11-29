@@ -1,0 +1,15 @@
+# re.string development
+
+Main owns shared branding, navigation, deployment and integration. Feature branches own their respective modules. Sync main before development and merge tested changes through pull requests.
+
+| Branch | Scope |
+|---|---|
+| feature/pro-tour | ATP/WTA/legends, searchable profiles, dated rankings and equipment observations |
+| feature/strings | Manufacturers, models, gauges, materials and source-backed specifications |
+| feature/string-lab | Tension conversion, comparisons, hybrids and recommendations |
+| feature/stringers | Verified professional directory, qualifications and services |
+| feature/academy | Educational guides and glossary |
+| feature/my-locker | Personal rackets, string jobs and history |
+| feature/analytics | Coverage, tour trends and aggregate statistics |
+
+Use stable player and string IDs; separate dated ranking snapshots from equipment observations. Preserve source URLs, observation dates and uncertainty. Unknown values must remain null; never invent lab measurements. Keep user data private. Use modular files rather than competing edits to index.html. Update the Pages workflow to publish new public assets when integrating modules. Test navigation, search, mobile layouts and data validation before merging.
