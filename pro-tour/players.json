@@ -5,8 +5,29 @@
     "country": "ESP",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
-    "setups": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 3,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "Babolat RPM Team",
+        "crosses": "Babolat RPM Team",
+        "mainGaugeMm": 1.3,
+        "crossGaugeMm": 1.3,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Conflicting reports"
+      }
+    ],
     "source": null
   },
   {
@@ -15,8 +36,29 @@
     "country": "ITA",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
-    "setups": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 2,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "HEAD Hawk Touch",
+        "crosses": "HEAD Hawk Touch",
+        "mainGaugeMm": 1.3,
+        "crossGaugeMm": 1.3,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
     "source": null
   },
   {
@@ -25,7 +67,14 @@
     "country": "SRB",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 12,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -35,8 +84,29 @@
     "country": "RUS",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
-    "setups": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 5,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "Tecnifibre Razor Soft",
+        "crosses": "Tecnifibre Razor Soft",
+        "mainGaugeMm": 1.25,
+        "crossGaugeMm": 1.25,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Conflicting reports"
+      }
+    ],
     "source": null
   },
   {
@@ -45,8 +115,29 @@
     "country": "GER",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
-    "setups": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 1,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "HEAD Hawk Touch",
+        "crosses": "Babolat VS Touch",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
     "source": null
   },
   {
@@ -55,7 +146,14 @@
     "country": "USA",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 9,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -65,7 +163,14 @@
     "country": "USA",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 4,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -115,8 +220,29 @@
     "country": "USA",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
-    "setups": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 8,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "Yonex Poly Tour Pro",
+        "crosses": "Yonex Poly Tour Pro",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
     "source": null
   },
   {
@@ -125,7 +251,14 @@
     "country": "USA",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 13,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -135,7 +268,14 @@
     "country": "AUS",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 11,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -145,7 +285,14 @@
     "country": "NOR",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 18,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -205,8 +352,29 @@
     "country": "FRA",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
-    "setups": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 6,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "Babolat RPM Blast",
+        "crosses": "Babolat RPM Blast",
+        "mainGaugeMm": 1.3,
+        "crossGaugeMm": 1.3,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
     "source": null
   },
   {
@@ -215,7 +383,14 @@
     "country": "CZE",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 15,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -235,7 +410,14 @@
     "country": "CAN",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 17,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -275,7 +457,14 @@
     "country": "USA",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 19,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -285,7 +474,14 @@
     "country": "ARG",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 20,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -295,7 +491,14 @@
     "country": "ESP",
     "tour": "ATP",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 16,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -305,8 +508,29 @@
     "country": "BLR",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
-    "setups": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 3,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "Luxilon ALU Power",
+        "crosses": "Luxilon ACE",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
     "source": null
   },
   {
@@ -315,7 +539,14 @@
     "country": "POL",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 9,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -325,8 +556,29 @@
     "country": "USA",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
-    "setups": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 4,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "Luxilon ALU Power",
+        "crosses": null,
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
     "source": null
   },
   {
@@ -335,8 +587,29 @@
     "country": "KAZ",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
-    "setups": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 1,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "Yonex Poly Tour Fire",
+        "crosses": "Yonex Poly Tour Fire",
+        "mainGaugeMm": 1.25,
+        "crossGaugeMm": 1.25,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
     "source": null
   },
   {
@@ -345,7 +618,14 @@
     "country": "USA",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 5,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -355,7 +635,14 @@
     "country": "USA",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 19,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -395,7 +682,14 @@
     "country": "JPN",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 17,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -415,7 +709,14 @@
     "country": "CZE",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 8,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -425,7 +726,14 @@
     "country": "RUS",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 2,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -445,8 +753,29 @@
     "country": "UKR",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
-    "setups": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 6,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "Diadem Pro-X",
+        "crosses": null,
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
     "source": null
   },
   {
@@ -465,7 +794,14 @@
     "country": "SUI",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 20,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -485,7 +821,14 @@
     "country": "CAN",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 18,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -515,8 +858,29 @@
     "country": "CZE",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
-    "setups": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 7,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "Yonex Poly Tour Force",
+        "crosses": null,
+        "mainGaugeMm": 1.25,
+        "crossGaugeMm": null,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
     "source": null
   },
   {
@@ -525,7 +889,14 @@
     "country": "RUS",
     "tour": "WTA",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 11,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -796,6 +1167,201 @@
     "tour": "Legends",
     "ageGroup": null,
     "rankings": [],
+    "setups": [],
+    "source": null
+  },
+  {
+    "id": "flavio-cobolli",
+    "name": "Flavio Cobolli",
+    "country": "ITA",
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 7,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "Signum Pro Firestorm",
+        "crosses": "Signum Pro Firestorm",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
+    "source": null
+  },
+  {
+    "id": "rafael-jodar",
+    "name": "Rafael Jodar",
+    "country": "ESP",
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 10,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "HEAD Lynx Tour",
+        "crosses": "HEAD Lynx Tour",
+        "mainGaugeMm": 1.3,
+        "crossGaugeMm": 1.3,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
+    "source": null
+  },
+  {
+    "id": "jiri-lehecka",
+    "name": "Jiri Lehecka",
+    "country": "CZE",
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 14,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [],
+    "source": null
+  },
+  {
+    "id": "marta-kostyuk",
+    "name": "Marta Kostyuk",
+    "country": "UKR",
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 10,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [
+      {
+        "date": null,
+        "reportedDate": "2026-11",
+        "racket": null,
+        "mains": "Luxilon 4G",
+        "crosses": "Luxilon 4G",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": null,
+        "crossTensionKg": null,
+        "source": "https://tweenersclub.com/guides/pro-tennis-player-rackets-strings/",
+        "status": "Reported; not independently verified"
+      }
+    ],
+    "source": null
+  },
+  {
+    "id": "maja-chwalinska",
+    "name": "Maja Chwalinska",
+    "country": "POL",
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 12,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [],
+    "source": null
+  },
+  {
+    "id": "iva-jovic",
+    "name": "Iva Jovic",
+    "country": "USA",
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 13,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [],
+    "source": null
+  },
+  {
+    "id": "elise-mertens",
+    "name": "Elise Mertens",
+    "country": "BEL",
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 14,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [],
+    "source": null
+  },
+  {
+    "id": "alexandra-eala",
+    "name": "Alexandra Eala",
+    "country": "PHL",
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 15,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
+    "setups": [],
+    "source": null
+  },
+  {
+    "id": "sorana-cirstea",
+    "name": "Sorana Cirstea",
+    "country": "ROU",
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [
+      {
+        "date": "2026-11-23",
+        "category": "Singles",
+        "rank": 16,
+        "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
+      }
+    ],
     "setups": [],
     "source": null
   }
