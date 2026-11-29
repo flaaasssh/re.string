@@ -154,7 +154,20 @@
         "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
       }
     ],
-    "setups": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Natural gut",
+        "crosses": "HEAD Hawk 3",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 23.6,
+        "crossTensionKg": 22.7,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
     "source": null
   },
   {
@@ -201,7 +214,20 @@
     "tour": "ATP",
     "ageGroup": null,
     "rankings": [],
-    "setups": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Luxilon Adrenaline",
+        "crosses": null,
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 26,
+        "crossTensionKg": 26,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
     "source": null
   },
   {
@@ -259,7 +285,20 @@
         "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
       }
     ],
-    "setups": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Babolat RPM Blast",
+        "crosses": "Luxilon Natural Gut",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 22.7,
+        "crossTensionKg": 24,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
     "source": null
   },
   {
@@ -276,7 +315,20 @@
         "source": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
       }
     ],
-    "setups": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Luxilon 4G",
+        "crosses": null,
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 22,
+        "crossTensionKg": 22,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
     "source": null
   },
   {
@@ -313,7 +365,20 @@
     "tour": "ATP",
     "ageGroup": null,
     "rankings": [],
-    "setups": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Luxilon ALU Power",
+        "crosses": null,
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 11.5,
+        "crossTensionKg": 11.5,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
     "source": null
   },
   {
@@ -448,7 +513,20 @@
     "tour": "ATP",
     "ageGroup": null,
     "rankings": [],
-    "setups": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Luxilon ALU Power",
+        "crosses": "Luxilon ALU Power",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 22.7,
+        "crossTensionKg": 21.3,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
     "source": null
   },
   {
@@ -927,7 +1005,20 @@
     "tour": "Legends",
     "ageGroup": null,
     "rankings": [],
-    "setups": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Wilson Natural Gut",
+        "crosses": "Luxilon ALU Power Rough",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 27,
+        "crossTensionKg": 25.5,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
     "source": null
   },
   {
@@ -937,7 +1028,20 @@
     "tour": "Legends",
     "ageGroup": null,
     "rankings": [],
-    "setups": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Babolat RPM Blast",
+        "crosses": "Babolat RPM Blast",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 25,
+        "crossTensionKg": 25,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
     "source": null
   },
   {
@@ -947,7 +1051,20 @@
     "tour": "Legends",
     "ageGroup": null,
     "rankings": [],
-    "setups": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Wilson Natural Gut",
+        "crosses": "Luxilon 4G",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 30,
+        "crossTensionKg": 30,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
     "source": null
   },
   {
@@ -1126,7 +1243,14 @@
     "country": "USA",
     "tour": "Legends",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "rank": 1,
+        "date": "2003-11-03",
+        "category": "Career-high singles",
+        "source": "https://www.atptour.com/en/players/-/r485/overview"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -1137,7 +1261,20 @@
     "tour": "Legends",
     "ageGroup": null,
     "rankings": [],
-    "setups": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "HEAD Hawk Touch",
+        "crosses": "HEAD Hawk Touch",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 20.9,
+        "crossTensionKg": 20,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
     "source": null
   },
   {
@@ -1156,7 +1293,14 @@
     "country": "ARG",
     "tour": "Legends",
     "ageGroup": null,
-    "rankings": [],
+    "rankings": [
+      {
+        "rank": 3,
+        "date": "2018-08-13",
+        "category": "Career-high singles",
+        "source": "https://www.atptour.com/en/players/juan-martin--del-potro/d683/rankings-history"
+      }
+    ],
     "setups": [],
     "source": null
   },
@@ -1363,6 +1507,98 @@
       }
     ],
     "setups": [],
+    "source": null
+  },
+  {
+    "id": "alexander-bublik",
+    "name": "Alexander Bublik",
+    "country": "KAZ",
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Yonex PolyTour Pro",
+        "crosses": null,
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 23.1,
+        "crossTensionKg": 23.1,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
+    "source": null
+  },
+  {
+    "id": "alexei-popyrin",
+    "name": "Alexei Popyrin",
+    "country": "AUS",
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Luxilon 4G",
+        "crosses": "Luxilon 4G",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 23,
+        "crossTensionKg": 23,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
+    "source": null
+  },
+  {
+    "id": "quentin-halys",
+    "name": "Quentin Halys",
+    "country": "FRA",
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Luxilon 4G",
+        "crosses": "Luxilon Element",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 24,
+        "crossTensionKg": 24,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
+    "source": null
+  },
+  {
+    "id": "reilly-opelka",
+    "name": "Reilly Opelka",
+    "country": "USA",
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [
+      {
+        "date": null,
+        "racket": null,
+        "mains": "Luxilon ALU Power",
+        "crosses": "Luxilon ALU Power",
+        "mainGaugeMm": null,
+        "crossGaugeMm": null,
+        "mainTensionKg": 21.3,
+        "crossTensionKg": 21.3,
+        "source": "https://tenniscompanion.org/tennis-string-tension/",
+        "status": "Historical report; observation date unknown"
+      }
+    ],
     "source": null
   }
 ]
