@@ -42,7 +42,10 @@
         "status": "Reported by RacketIndex; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "jannik-sinner",
@@ -87,7 +90,10 @@
         "status": "Reported by RacketIndex; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "novak-djokovic",
@@ -104,7 +110,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "daniil-medvedev",
@@ -135,7 +144,10 @@
         "status": "Conflicting reports"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "alexander-zverev",
@@ -180,7 +192,10 @@
         "status": "Reported by RacketIndex; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "taylor-fritz",
@@ -210,7 +225,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "ben-shelton",
@@ -227,7 +245,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "jack-draper",
@@ -237,7 +258,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "holger-rune",
@@ -247,7 +271,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "andrey-rublev",
@@ -270,7 +297,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "stefanos-tsitsipas",
@@ -280,7 +310,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "frances-tiafoe",
@@ -311,7 +344,10 @@
         "status": "Reported; not independently verified"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "tommy-paul",
@@ -341,7 +377,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "alex-de-minaur",
@@ -371,7 +410,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "casper-ruud",
@@ -388,7 +430,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "grigor-dimitrov",
@@ -398,7 +443,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "adrian-mannarino",
@@ -421,7 +469,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "karen-khachanov",
@@ -431,7 +482,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "lorenzo-musetti",
@@ -441,7 +495,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "hubert-hurkacz",
@@ -451,7 +508,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "arthur-fils",
@@ -482,7 +542,10 @@
         "status": "Reported; not independently verified"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "jakub-mensik",
@@ -499,7 +562,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "joao-fonseca",
@@ -509,7 +575,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "felix-auger-aliassime",
@@ -526,7 +595,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "denis-shapovalov",
@@ -536,7 +608,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "matteo-berrettini",
@@ -546,7 +621,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "sebastian-korda",
@@ -569,7 +647,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "brandon-nakashima",
@@ -586,7 +667,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "francisco-cerundolo",
@@ -603,7 +687,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "alejandro-davidovich-fokina",
@@ -620,7 +707,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "aryna-sabalenka",
@@ -665,7 +755,10 @@
         "status": "Reported by RacketIndex; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "iga-swiatek",
@@ -682,7 +775,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "coco-gauff",
@@ -713,7 +809,10 @@
         "status": "Reported; not independently verified"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "elena-rybakina",
@@ -758,7 +857,10 @@
         "status": "Reported by RacketIndex; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "jessica-pegula",
@@ -775,7 +877,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "madison-keys",
@@ -792,7 +897,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "jasmine-paolini",
@@ -802,7 +910,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "qinwen-zheng",
@@ -812,7 +923,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "emma-raducanu",
@@ -822,7 +936,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "naomi-osaka",
@@ -839,7 +956,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "ons-jabeur",
@@ -849,7 +969,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "karolina-muchova",
@@ -866,7 +989,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "mirra-andreeva",
@@ -883,7 +1009,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "emma-navarro",
@@ -893,7 +1022,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "elina-svitolina",
@@ -924,7 +1056,10 @@
         "status": "Reported; not independently verified"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "daria-kasatkina",
@@ -934,7 +1069,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "belinda-bencic",
@@ -951,7 +1089,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "paula-badosa",
@@ -961,7 +1102,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "leylah-fernandez",
@@ -978,7 +1122,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "donna-vekic",
@@ -988,7 +1135,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "clara-tauson",
@@ -998,7 +1148,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "linda-noskova",
@@ -1029,7 +1182,10 @@
         "status": "Reported; not independently verified"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "diana-shnaider",
@@ -1046,7 +1202,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "amanda-anisimova",
@@ -1056,7 +1215,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "ekaterina-alexandrova",
@@ -1066,7 +1228,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "roger-federer",
@@ -1089,7 +1254,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "rafael-nadal",
@@ -1112,7 +1280,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "serena-williams",
@@ -1135,7 +1306,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "andre-agassi",
@@ -1155,7 +1329,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "steffi-graf",
@@ -1175,7 +1352,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "martina-navratilova",
@@ -1355,7 +1535,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "juan-martin-del-potro",
@@ -1382,7 +1565,10 @@
     "ageGroup": null,
     "rankings": [],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "flavio-cobolli",
@@ -1413,7 +1599,10 @@
         "status": "Reported; not independently verified"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "rafael-jodar",
@@ -1444,7 +1633,10 @@
         "status": "Reported; not independently verified"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "jiri-lehecka",
@@ -1461,7 +1653,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "marta-kostyuk",
@@ -1492,7 +1687,10 @@
         "status": "Reported; not independently verified"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "maja-chwalinska",
@@ -1509,7 +1707,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "iva-jovic",
@@ -1526,7 +1727,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "elise-mertens",
@@ -1543,7 +1747,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "alexandra-eala",
@@ -1560,7 +1767,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "sorana-cirstea",
@@ -1577,7 +1787,10 @@
       }
     ],
     "setups": [],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "alexander-bublik",
@@ -1600,7 +1813,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "alexei-popyrin",
@@ -1623,7 +1839,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "quentin-halys",
@@ -1646,7 +1865,10 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   },
   {
     "id": "reilly-opelka",
@@ -1669,6 +1891,4260 @@
         "status": "Historical report; observation date unknown"
       }
     ],
-    "source": null
+    "source": null,
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "adam-walton",
+    "name": "Adam Walton",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "adolfo-daniel-vallejo",
+    "name": "Adolfo Daniel Vallejo",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "albert-ramos-vinolas",
+    "name": "Albert Ramos Vinolas",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alejandro-tabilo",
+    "name": "Alejandro Tabilo",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "aleksandar-kovacevic",
+    "name": "Aleksandar Kovacevic",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "aleksandar-vukic",
+    "name": "Aleksandar Vukic",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alex-barrena",
+    "name": "Alex Barrena",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alex-bolt",
+    "name": "Alex Bolt",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alex-michelsen",
+    "name": "Alex Michelsen",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alex-molcan",
+    "name": "Alex Molcan",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alexander-blockx",
+    "name": "Alexander Blockx",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alexander-muller",
+    "name": "Alexander Muller",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alexander-shevchenko",
+    "name": "Alexander Shevchenko",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "andrea-pellegrino",
+    "name": "Andrea Pellegrino",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "arthur-cazaux",
+    "name": "Arthur Cazaux",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "arthur-fery",
+    "name": "Arthur Fery",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "arthur-gea",
+    "name": "Arthur Gea",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "arthur-rinderknech",
+    "name": "Arthur Rinderknech",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "aslan-karatsev",
+    "name": "Aslan Karatsev",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "benjamin-bonzi",
+    "name": "Benjamin Bonzi",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "bernabe-zapata-miralles",
+    "name": "Bernabe Zapata Miralles",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "borna-coric",
+    "name": "Borna Coric",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "borna-gojo",
+    "name": "Borna Gojo",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "botic-van-de-zandschulp",
+    "name": "Botic van de Zandschulp",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "bu-yunchaokete",
+    "name": "Bu Yunchaokete",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "cameron-norrie",
+    "name": "Cameron Norrie",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "camilo-ugo-carabelli",
+    "name": "Camilo Ugo Carabelli",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "carlos-taberner",
+    "name": "Carlos Taberner",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "christopher-eubanks",
+    "name": "Christopher Eubanks",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "christopher-o-connell",
+    "name": "Christopher O'Connell",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "clement-chidekh",
+    "name": "Clement Chidekh",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "coleman-wong",
+    "name": "Coleman Wong",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "colton-smith",
+    "name": "Colton Smith",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "constant-lestienne",
+    "name": "Constant Lestienne",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "corentin-moutet",
+    "name": "Corentin Moutet",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "dalibor-svrcina",
+    "name": "Dalibor Svrcina",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "damir-dzumhur",
+    "name": "Damir Dzumhur",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "dane-sweeny",
+    "name": "Dane Sweeny",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "daniel-altmaier",
+    "name": "Daniel Altmaier",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "daniel-evans",
+    "name": "Daniel Evans",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "daniel-merida",
+    "name": "Daniel Merida",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "darwin-blanch",
+    "name": "Darwin Blanch",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "david-goffin",
+    "name": "David Goffin",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "diego-dedura",
+    "name": "Diego Dedura",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "dino-prizmic",
+    "name": "Dino Prizmic",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "dominic-stricker",
+    "name": "Dominic Stricker",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "dominik-koepfer",
+    "name": "Dominik Koepfer",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "dusan-lajovic",
+    "name": "Dusan Lajovic",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "elmer-moller",
+    "name": "Elmer Moller",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "emilio-nava",
+    "name": "Emilio Nava",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "ethan-quinn",
+    "name": "Ethan Quinn",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "fabian-marozsan",
+    "name": "Fabian Marozsan",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "facundo-diaz-acosta",
+    "name": "Facundo Diaz Acosta",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "federico-cina",
+    "name": "Federico Cina",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "federico-coria",
+    "name": "Federico Coria",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "felipe-meligeni-alves",
+    "name": "Felipe Meligeni Alves",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "filip-misolic",
+    "name": "Filip Misolic",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "francisco-comesana",
+    "name": "Francisco Comesana",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "gabriel-diallo",
+    "name": "Gabriel Diallo",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "gael-monfils",
+    "name": "Gael Monfils",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "gauthier-onclin",
+    "name": "Gauthier Onclin",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "giovanni-mpetshi-perricard",
+    "name": "Giovanni Mpetshi Perricard",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "gustavo-heide",
+    "name": "Gustavo Heide",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "hamad-medjedovic",
+    "name": "Hamad Medjedovic",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "harold-mayot",
+    "name": "Harold Mayot",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "henrique-rocha",
+    "name": "Henrique Rocha",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "hugo-dellien",
+    "name": "Hugo Dellien",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "hugo-gaston",
+    "name": "Hugo Gaston",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "ignacio-buse",
+    "name": "Ignacio Buse",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "ilia-simakin",
+    "name": "Ilia Simakin",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "j-j-wolf",
+    "name": "J.J. Wolf",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jacob-fearnley",
+    "name": "Jacob Fearnley",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jaime-faria",
+    "name": "Jaime Faria",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "james-duckworth",
+    "name": "James Duckworth",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jan-choinski",
+    "name": "Jan Choinski",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jan-kumstat",
+    "name": "Jan Kumstat",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jan-lennard-struff",
+    "name": "Jan-Lennard Struff",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jaume-munar",
+    "name": "Jaume Munar",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jenson-brooksby",
+    "name": "Jenson Brooksby",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jesper-de-jong",
+    "name": "Jesper de Jong",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "joel-schwaerzler",
+    "name": "Joel Schwaerzler",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jordan-thompson",
+    "name": "Jordan Thompson",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "juan-manuel-cerundolo",
+    "name": "Juan Manuel Cerundolo",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "juncheng-shang",
+    "name": "Juncheng Shang",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jurij-rodionov",
+    "name": "Jurij Rodionov",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "kamil-majchrzak",
+    "name": "Kamil Majchrzak",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "kei-nishikori",
+    "name": "Kei Nishikori",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "kyrian-jacquet",
+    "name": "Kyrian Jacquet",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "laslo-djere",
+    "name": "Laslo Djere",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "learner-tien",
+    "name": "Learner Tien",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "liam-broady",
+    "name": "Liam Broady",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "lloyd-harris",
+    "name": "Lloyd Harris",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "lorenzo-sonego",
+    "name": "Lorenzo Sonego",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "luca-nardi",
+    "name": "Luca Nardi",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "luca-van-assche",
+    "name": "Luca Van Assche",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "luciano-darderi",
+    "name": "Luciano Darderi",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "mackenzie-mcdonald",
+    "name": "Mackenzie McDonald",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "marc-andrea-huesler",
+    "name": "Marc-Andrea Huesler",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "marco-trungelliti",
+    "name": "Marco Trungelliti",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "marcos-giron",
+    "name": "Marcos Giron",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "mariano-navone",
+    "name": "Mariano Navone",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "marin-cilic",
+    "name": "Marin Cilic",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "martin-damm",
+    "name": "Martin Damm",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "martin-landaluce",
+    "name": "Martin Landaluce",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "marton-fucsovics",
+    "name": "Marton Fucsovics",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "matej-dodig",
+    "name": "Matej Dodig",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "matteo-arnaldi",
+    "name": "Matteo Arnaldi",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "mattia-bellucci",
+    "name": "Mattia Bellucci",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "max-alcala-gurri",
+    "name": "Max Alcala Gurri",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "maximilian-marterer",
+    "name": "Maximilian Marterer",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "michael-mmoh",
+    "name": "Michael Mmoh",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "michael-zheng",
+    "name": "Michael Zheng",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "miomir-kecmanovic",
+    "name": "Miomir Kecmanovic",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "mitchell-krueger",
+    "name": "Mitchell Krueger",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "moise-kouame",
+    "name": "Moise Kouame",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "nick-kyrgios",
+    "name": "Nick Kyrgios",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "nicolai-budkov-kjaer",
+    "name": "Nicolai Budkov Kjaer",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "nicolas-jarry",
+    "name": "Nicolas Jarry",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "nicolas-mejia",
+    "name": "Nicolas Mejia",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "nikoloz-basilashvili",
+    "name": "Nikoloz Basilashvili",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "nishesh-basavareddy",
+    "name": "Nishesh Basavareddy",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "nuno-borges",
+    "name": "Nuno Borges",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "otto-virtanen",
+    "name": "Otto Virtanen",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "pablo-carreno-busta",
+    "name": "Pablo Carreno Busta",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "pablo-llamas-ruiz",
+    "name": "Pablo Llamas Ruiz",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "pavel-kotov",
+    "name": "Pavel Kotov",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "pedro-martinez",
+    "name": "Pedro Martinez",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "raphael-collignon",
+    "name": "Raphael Collignon",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "rei-sakamoto",
+    "name": "Rei Sakamoto",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "rinky-hijikata",
+    "name": "Rinky Hijikata",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "roberto-bautista-agut",
+    "name": "Roberto Bautista Agut",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "roberto-carballes-baena",
+    "name": "Roberto Carballes Baena",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "roman-andres-burruchaga",
+    "name": "Roman Andres Burruchaga",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "roman-safiullin",
+    "name": "Roman Safiullin",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "sebastian-baez",
+    "name": "Sebastian Baez",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "sebastian-ofner",
+    "name": "Sebastian Ofner",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "shintaro-mochizuki",
+    "name": "Shintaro Mochizuki",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "sho-shimabukuro",
+    "name": "Sho Shimabukuro",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "soonwoo-kwon",
+    "name": "Soonwoo Kwon",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "stan-wawrinka",
+    "name": "Stan Wawrinka",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "stefanos-sakellaridis",
+    "name": "Stefanos Sakellaridis",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "sumit-nagal",
+    "name": "Sumit Nagal",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "tallon-griekspoor",
+    "name": "Tallon Griekspoor",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "taro-daniel",
+    "name": "Taro Daniel",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "tennys-sandgren",
+    "name": "Tennys Sandgren",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "terence-atmane",
+    "name": "Terence Atmane",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "thanasi-kokkinakis",
+    "name": "Thanasi Kokkinakis",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "thiago-agustin-tirante",
+    "name": "Thiago Agustin Tirante",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "thiago-monteiro",
+    "name": "Thiago Monteiro",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "thiago-seyboth-wild",
+    "name": "Thiago Seyboth Wild",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "thijs-boogaard",
+    "name": "Thijs Boogaard",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "titouan-droguet",
+    "name": "Titouan Droguet",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "toby-samuel",
+    "name": "Toby Samuel",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "tomas-martin-etcheverry",
+    "name": "Tomas Martin Etcheverry",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "tomas-machac",
+    "name": "Tomas Machac",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "tristan-schoolkate",
+    "name": "Tristan Schoolkate",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "ugo-humbert",
+    "name": "Ugo Humbert",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "valentin-royer",
+    "name": "Valentin Royer",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "valentin-vacherot",
+    "name": "Valentin Vacherot",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "vilius-gaubas",
+    "name": "Vilius Gaubas",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "vit-kopriva",
+    "name": "Vit Kopriva",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "yannick-hanfmann",
+    "name": "Yannick Hanfmann",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "yibing-wu",
+    "name": "Yibing Wu",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "yoshihito-nishioka",
+    "name": "Yoshihito Nishioka",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "zachary-svajda",
+    "name": "Zachary Svajda",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "zhizhen-zhang",
+    "name": "Zhizhen Zhang",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "zizou-bergs",
+    "name": "Zizou Bergs",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "zsombor-piros",
+    "name": "Zsombor Piros",
+    "country": null,
+    "tour": "ATP",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "ajla-tomljanovic",
+    "name": "Ajla Tomljanovic",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alexandra-shubladze",
+    "name": "Alexandra Shubladze",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "aliaksandra-sasnovich",
+    "name": "Aliaksandra Sasnovich",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alina-charaeva",
+    "name": "Alina Charaeva",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alina-korneeva",
+    "name": "Alina Korneeva",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "alycia-parks",
+    "name": "Alycia Parks",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "ana-bogdan",
+    "name": "Ana Bogdan",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "anastasia-pavlyuchenkova",
+    "name": "Anastasia Pavlyuchenkova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "anastasia-potapova",
+    "name": "Anastasia Potapova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "anastasia-tikhonova",
+    "name": "Anastasia Tikhonova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "anastasia-zakharova",
+    "name": "Anastasia Zakharova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "anastasija-sevastova",
+    "name": "Anastasija Sevastova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "andrea-lazaro-garcia",
+    "name": "Andrea Lazaro Garcia",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "anett-kontaveit",
+    "name": "Anett Kontaveit",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "anhelina-kalinina",
+    "name": "Anhelina Kalinina",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "ann-li",
+    "name": "Ann Li",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "anna-blinkova",
+    "name": "Anna Blinkova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "anna-bondar",
+    "name": "Anna Bondar",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "anna-kalinskaya",
+    "name": "Anna Kalinskaya",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "antonia-ruzic",
+    "name": "Antonia Ruzic",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "arantxa-rus",
+    "name": "Arantxa Rus",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "ashlyn-krueger",
+    "name": "Ashlyn Krueger",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "barbora-krejcikova",
+    "name": "Barbora Krejcikova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "beatriz-haddad-maia",
+    "name": "Beatriz Haddad Maia",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "bernarda-pera",
+    "name": "Bernarda Pera",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "bianca-andreescu",
+    "name": "Bianca Andreescu",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "brenda-fruhvirtova",
+    "name": "Brenda Fruhvirtova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "camila-osorio",
+    "name": "Camila Osorio",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "caroline-garcia",
+    "name": "Caroline Garcia",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "caty-mcnally",
+    "name": "Caty McNally",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "celine-naef",
+    "name": "Celine Naef",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "claire-liu",
+    "name": "Claire Liu",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "clara-burel",
+    "name": "Clara Burel",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "cristina-bucsa",
+    "name": "Cristina Bucsa",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "danielle-collins",
+    "name": "Danielle Collins",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "daria-snigur",
+    "name": "Daria Snigur",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "darja-vidmanova",
+    "name": "Darja Vidmanova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "dayana-yastremska",
+    "name": "Dayana Yastremska",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "diane-parry",
+    "name": "Diane Parry",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "dominika-salkova",
+    "name": "Dominika Salkova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "elena-gabriela-ruse",
+    "name": "Elena Gabriela Ruse",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "elina-avanesyan",
+    "name": "Elina Avanesyan",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "elisabetta-cocciaretto",
+    "name": "Elisabetta Cocciaretto",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "elizara-yaneva",
+    "name": "Elizara Yaneva",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "elsa-jacquemot",
+    "name": "Elsa Jacquemot",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "elvina-kalieva",
+    "name": "Elvina Kalieva",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "emerson-jones",
+    "name": "Emerson Jones",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "eva-lys",
+    "name": "Eva Lys",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "fiona-ferro",
+    "name": "Fiona Ferro",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "francesca-jones",
+    "name": "Francesca Jones",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "greet-minnen",
+    "name": "Greet Minnen",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "guiomar-maristany",
+    "name": "Guiomar Maristany",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "hailey-baptiste",
+    "name": "Hailey Baptiste",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "hanne-vandewinkel",
+    "name": "Hanne Vandewinkel",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "harriet-dart",
+    "name": "Harriet Dart",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "himeno-sakatsume",
+    "name": "Himeno Sakatsume",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "irina-camelia-begu",
+    "name": "Irina-Camelia Begu",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "janice-tjen",
+    "name": "Janice Tjen",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jaqueline-cristian",
+    "name": "Jaqueline Cristian",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jelena-ostapenko",
+    "name": "Jelena Ostapenko",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jeline-vandromme",
+    "name": "Jeline Vandromme",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jessica-bouzas-maneiro",
+    "name": "Jessica Bouzas Maneiro",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jule-niemeier",
+    "name": "Jule Niemeier",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "julia-grabher",
+    "name": "Julia Grabher",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "julia-riera",
+    "name": "Julia Riera",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "kaitlin-quevedo",
+    "name": "Kaitlin Quevedo",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "kamilla-rakhimova",
+    "name": "Kamilla Rakhimova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "karolina-pliskova",
+    "name": "Karolina Pliskova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "katarzyna-kawa",
+    "name": "Katarzyna Kawa",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "katerina-siniakova",
+    "name": "Katerina Siniakova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "katie-boulter",
+    "name": "Katie Boulter",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "katie-volynets",
+    "name": "Katie Volynets",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "kayla-day",
+    "name": "Kayla Day",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "kimberly-birrell",
+    "name": "Kimberly Birrell",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "kristina-liutova",
+    "name": "Kristina Liutova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "lanlana-tararudee",
+    "name": "Lanlana Tararudee",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "laura-samson",
+    "name": "Laura Samson",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "laura-siegemund",
+    "name": "Laura Siegemund",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "lauren-davis",
+    "name": "Lauren Davis",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "leolia-jeanjean",
+    "name": "Leolia Jeanjean",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "lesia-tsurenko",
+    "name": "Lesia Tsurenko",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "leyre-romero-gormaz",
+    "name": "Leyre Romero Gormaz",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "lilli-tagger",
+    "name": "Lilli Tagger",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "lisa-pigato",
+    "name": "Lisa Pigato",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "liudmila-samsonova",
+    "name": "Liudmila Samsonova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "lois-boisson",
+    "name": "Lois Boisson",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "lucia-bronzetti",
+    "name": "Lucia Bronzetti",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "lucrezia-stefanini",
+    "name": "Lucrezia Stefanini",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "lulu-sun",
+    "name": "Lulu Sun",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "maddison-inglis",
+    "name": "Maddison Inglis",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "magda-linette",
+    "name": "Magda Linette",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "magdalena-frech",
+    "name": "Magdalena Frech",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "mananchaya-sawangkaew",
+    "name": "Mananchaya Sawangkaew",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "maria-sakkari",
+    "name": "Maria Sakkari",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "maria-timofeeva",
+    "name": "Maria Timofeeva",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "marie-bouzkova",
+    "name": "Marie Bouzkova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "marina-bassols-ribera",
+    "name": "Marina Bassols Ribera",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "marina-stakusic",
+    "name": "Marina Stakusic",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "marketa-vondrousova",
+    "name": "Marketa Vondrousova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "martyna-kubka",
+    "name": "Martyna Kubka",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "mary-stoiana",
+    "name": "Mary Stoiana",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "maya-joint",
+    "name": "Maya Joint",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "mayar-sherif",
+    "name": "Mayar Sherif",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "mccartney-kessler",
+    "name": "Mccartney Kessler",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "mia-pohankova",
+    "name": "Mia Pohankova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "moyuka-uchijima",
+    "name": "Moyuka Uchijima",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "nadia-podoroska",
+    "name": "Nadia Podoroska",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "nao-hibino",
+    "name": "Nao Hibino",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "nikola-bartunkova",
+    "name": "Nikola Bartunkova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "noma-noha-akugue",
+    "name": "Noma Noha Akugue",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "oksana-selekhmeteva",
+    "name": "Oksana Selekhmeteva",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "oleksandra-oliynykova",
+    "name": "Oleksandra Oliynykova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "olga-danilovic",
+    "name": "Olga Danilovic",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "panna-udvardy",
+    "name": "Panna Udvardy",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "petra-kvitova",
+    "name": "Petra Kvitova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "petra-marcinko",
+    "name": "Petra Marcinko",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "petra-martic",
+    "name": "Petra Martic",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "peyton-stearns",
+    "name": "Peyton Stearns",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "polina-iatcenko",
+    "name": "Polina Iatcenko",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "polina-kudermetova",
+    "name": "Polina Kudermetova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "rebecca-sramkova",
+    "name": "Rebecca Sramkova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "rebeka-masarova",
+    "name": "Rebeka Masarova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "renata-zarazua",
+    "name": "Renata Zarazua",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "robin-montgomery",
+    "name": "Robin Montgomery",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "sara-bejlek",
+    "name": "Sara Bejlek",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "sara-errani",
+    "name": "Sara Errani",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "sara-sorribes-tormo",
+    "name": "Sara Sorribes Tormo",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "shuai-zhang",
+    "name": "Shuai Zhang",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "simona-waltert",
+    "name": "Simona Waltert",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "sinja-kraus",
+    "name": "Sinja Kraus",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "sloane-stephens",
+    "name": "Sloane Stephens",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "solana-sierra",
+    "name": "Solana Sierra",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "sonay-kartal",
+    "name": "Sonay Kartal",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "storm-hunter",
+    "name": "Storm Hunter",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "susan-bandecchi",
+    "name": "Susan Bandecchi",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "talia-gibson",
+    "name": "Talia Gibson",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "tamara-korpatsch",
+    "name": "Tamara Korpatsch",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "tamara-zidansek",
+    "name": "Tamara Zidansek",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "tatiana-prozorova",
+    "name": "Tatiana Prozorova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "tatjana-maria",
+    "name": "Tatjana Maria",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "taylah-preston",
+    "name": "Taylah Preston",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "taylor-townsend",
+    "name": "Taylor Townsend",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "teodora-kostovic",
+    "name": "Teodora Kostovic",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "tereza-valentova",
+    "name": "Tereza Valentova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "veronika-kudermetova",
+    "name": "Veronika Kudermetova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "veronika-podrez",
+    "name": "Veronika Podrez",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "victoria-azarenka",
+    "name": "Victoria Azarenka",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "victoria-mboko",
+    "name": "Victoria Mboko",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "viktorija-golubic",
+    "name": "Viktorija Golubic",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "viktoriya-tomova",
+    "name": "Viktoriya Tomova",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "wang-xinyu",
+    "name": "Wang Xinyu",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "xinyi-wang",
+    "name": "Xinyi Wang",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "xiyu-wang",
+    "name": "Xiyu Wang",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "yue-yuan",
+    "name": "Yue Yuan",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "yulia-putintseva",
+    "name": "Yulia Putintseva",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "yuliia-starodubtseva",
+    "name": "Yuliia Starodubtseva",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "zeynep-sonmez",
+    "name": "Zeynep Sonmez",
+    "country": null,
+    "tour": "WTA",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "jack-sock",
+    "name": "Jack Sock",
+    "country": null,
+    "tour": "Legends",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
+  },
+  {
+    "id": "cruz-hewitt",
+    "name": "Cruz Hewitt",
+    "country": null,
+    "tour": "Juniors",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "source": "https://racketindex.com/pro-setups.php",
+    "directorySources": [
+      "https://racketindex.com/pro-setups.php"
+    ]
   }
 ]
