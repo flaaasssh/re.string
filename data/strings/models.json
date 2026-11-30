@@ -6,17 +6,54 @@
     "material": "Polyester",
     "source": "https://www.yonex.com/tennis-strings",
     "verification": "candidate",
-    "gauges": null,
+    "gauges": [
+      1.15,
+      1.2,
+      1.25,
+      1.3
+    ],
     "prices": null,
     "laboratory": null,
     "performance": null,
     "colours": [
       "Yellow",
       "Blue",
-      "Grey"
+      "Grey",
+      "Purple"
     ],
-    "colourVerification": "candidate",
-    "colourVariants": null
+    "colourVerification": "manufacturer",
+    "colourVariants": [
+      {
+        "name": "Graphite",
+        "family": "Grey",
+        "gauges": [
+          1.25,
+          1.3
+        ],
+        "source": "https://www.yonex.com/tennis-strings"
+      }
+    ],
+    "gaugeLabels": [
+      {
+        "mm": 1.15,
+        "label": "18"
+      },
+      {
+        "mm": 1.2,
+        "label": "17"
+      },
+      {
+        "mm": 1.25,
+        "label": "16L"
+      },
+      {
+        "mm": 1.3,
+        "label": "16"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://www.yonex.com/tennis-strings",
+    "colourSource": "https://www.yonex.com/tennis-strings"
   },
   {
     "id": "yonex-polytour-strike",
@@ -25,17 +62,38 @@
     "material": "Polyester",
     "source": "https://www.yonex.com/tennis-strings",
     "verification": "candidate",
-    "gauges": null,
+    "gauges": [
+      1.2,
+      1.25,
+      1.3
+    ],
     "prices": null,
     "laboratory": null,
     "performance": null,
     "colours": [
-      "Black",
+      "Blue",
       "Grey",
-      "Blue"
+      "Black"
     ],
-    "colourVerification": "candidate",
-    "colourVariants": null
+    "colourVerification": "manufacturer",
+    "colourVariants": null,
+    "gaugeLabels": [
+      {
+        "mm": 1.2,
+        "label": "17"
+      },
+      {
+        "mm": 1.25,
+        "label": "16L"
+      },
+      {
+        "mm": 1.3,
+        "label": "16"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://www.yonex.com/media/wysiwyg/Tennis_Catalog_2025_1.pdf#page=30",
+    "colourSource": "https://www.yonex.com/media/wysiwyg/Tennis_Catalog_2025_1.pdf#page=30"
   },
   {
     "id": "yonex-polytour-rev",
@@ -44,18 +102,50 @@
     "material": "Polyester",
     "source": "https://www.yonex.com/tennis-strings",
     "verification": "candidate",
-    "gauges": null,
+    "gauges": [
+      1.2,
+      1.25,
+      1.3
+    ],
     "prices": null,
     "laboratory": null,
     "performance": null,
     "colours": [
-      "Orange",
+      "Green",
       "Purple",
       "White",
-      "Green"
+      "Orange"
     ],
-    "colourVerification": "candidate",
-    "colourVariants": null
+    "colourVerification": "manufacturer",
+    "colourVariants": [
+      {
+        "name": "Bright Orange",
+        "family": "Orange",
+        "gauges": [
+          1.2,
+          1.25,
+          1.3
+        ],
+        "source": "https://www.yonex.com/news/popular/polytour-rev-intense-bite-absolute-control/"
+      }
+    ],
+    "gaugeLabels": [
+      {
+        "mm": 1.2,
+        "label": "17"
+      },
+      {
+        "mm": 1.25,
+        "label": "16L"
+      },
+      {
+        "mm": 1.3,
+        "label": "16"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://www.yonex.com/tennis-strings",
+    "colourSource": "https://www.yonex.com/tennis-strings"
   },
   {
     "id": "yonex-polytour-fire",
@@ -64,15 +154,36 @@
     "material": "Polyester",
     "source": "https://www.yonex.com/tennis-strings",
     "verification": "candidate",
-    "gauges": null,
+    "gauges": [
+      1.2,
+      1.25,
+      1.3
+    ],
     "prices": null,
     "laboratory": null,
     "performance": null,
     "colours": [
       "Red"
     ],
-    "colourVerification": "candidate",
-    "colourVariants": null
+    "colourVerification": "manufacturer",
+    "colourVariants": null,
+    "gaugeLabels": [
+      {
+        "mm": 1.2,
+        "label": "17"
+      },
+      {
+        "mm": 1.25,
+        "label": "16L"
+      },
+      {
+        "mm": 1.3,
+        "label": "16"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://www.yonex.com/media/wysiwyg/Tennis_Catalog_2025_1.pdf#page=30",
+    "colourSource": "https://www.yonex.com/media/wysiwyg/Tennis_Catalog_2025_1.pdf#page=30"
   },
   {
     "id": "yonex-polytour-spin",
@@ -81,7 +192,10 @@
     "material": "Polyester",
     "source": "https://www.yonex.com/tennis-strings",
     "verification": "candidate",
-    "gauges": null,
+    "gauges": [
+      1.2,
+      1.25
+    ],
     "prices": null,
     "laboratory": null,
     "performance": null,
@@ -89,8 +203,21 @@
       "Blue",
       "Black"
     ],
-    "colourVerification": "candidate",
-    "colourVariants": null
+    "colourVerification": "manufacturer",
+    "colourVariants": null,
+    "gaugeLabels": [
+      {
+        "mm": 1.2,
+        "label": "17"
+      },
+      {
+        "mm": 1.25,
+        "label": "16L"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://www.yonex.com/tennis-strings",
+    "colourSource": "https://www.yonex.com/tennis-strings"
   },
   {
     "id": "yonex-polytour-air",
@@ -99,15 +226,26 @@
     "material": "Polyester",
     "source": "https://www.yonex.com/tennis-strings",
     "verification": "candidate",
-    "gauges": null,
+    "gauges": [
+      1.25
+    ],
     "prices": null,
     "laboratory": null,
     "performance": null,
     "colours": [
       "Blue"
     ],
-    "colourVerification": "candidate",
-    "colourVariants": null
+    "colourVerification": "manufacturer",
+    "colourVariants": null,
+    "gaugeLabels": [
+      {
+        "mm": 1.25,
+        "label": "16L"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://www.yonex.com/tennis-strings",
+    "colourSource": "https://www.yonex.com/tennis-strings"
   },
   {
     "id": "babolat-rpm-blast",
@@ -328,7 +466,15 @@
     "material": "Polyester",
     "source": "https://solincosports.com/",
     "verification": "candidate",
-    "gauges": null,
+    "gauges": [
+      1.05,
+      1.1,
+      1.15,
+      1.2,
+      1.25,
+      1.3,
+      1.35
+    ],
     "prices": null,
     "laboratory": null,
     "performance": null,
@@ -336,7 +482,39 @@
       "Green"
     ],
     "colourVerification": "candidate",
-    "colourVariants": null
+    "colourVariants": null,
+    "gaugeLabels": [
+      {
+        "mm": 1.05,
+        "label": "20"
+      },
+      {
+        "mm": 1.1,
+        "label": "19"
+      },
+      {
+        "mm": 1.15,
+        "label": "18"
+      },
+      {
+        "mm": 1.2,
+        "label": "17"
+      },
+      {
+        "mm": 1.25,
+        "label": "16L"
+      },
+      {
+        "mm": 1.3,
+        "label": "16"
+      },
+      {
+        "mm": 1.35,
+        "label": "15L"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://solincosports.com/equipment/hyper-g/"
   },
   {
     "id": "solinco-hyper-g-soft",
@@ -1302,13 +1480,33 @@
     "material": "Multifilament",
     "source": "https://www.yonex.com/tennis-strings",
     "verification": "candidate",
-    "gauges": null,
+    "gauges": [
+      1.25,
+      1.3
+    ],
     "prices": null,
     "laboratory": null,
     "performance": null,
-    "colours": null,
-    "colourVerification": null,
-    "colourVariants": null
+    "colours": [
+      "White",
+      "Black",
+      "Yellow"
+    ],
+    "colourVerification": "manufacturer",
+    "colourVariants": null,
+    "gaugeLabels": [
+      {
+        "mm": 1.25,
+        "label": "16L"
+      },
+      {
+        "mm": 1.3,
+        "label": "16"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://www.yonex.com/tennis-strings",
+    "colourSource": "https://www.yonex.com/tennis-strings"
   },
   {
     "id": "yonex-rexis-comfort",
@@ -1317,13 +1515,33 @@
     "material": "Multifilament",
     "source": "https://www.yonex.com/tennis-strings",
     "verification": "candidate",
-    "gauges": null,
+    "gauges": [
+      1.25,
+      1.3
+    ],
     "prices": null,
     "laboratory": null,
     "performance": null,
-    "colours": null,
-    "colourVerification": null,
-    "colourVariants": null
+    "colours": [
+      "White",
+      "Black",
+      "Pink"
+    ],
+    "colourVerification": "manufacturer",
+    "colourVariants": null,
+    "gaugeLabels": [
+      {
+        "mm": 1.25,
+        "label": "16L"
+      },
+      {
+        "mm": 1.3,
+        "label": "16"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://www.yonex.com/tennis-strings",
+    "colourSource": "https://www.yonex.com/tennis-strings"
   },
   {
     "id": "babolat-xcel",
@@ -4861,5 +5079,107 @@
     "colours": null,
     "colourVerification": null,
     "colourVariants": null
+  },
+  {
+    "id": "yonex-polytour-drive",
+    "brand": "Yonex",
+    "model": "PolyTour Drive",
+    "material": "Polyester",
+    "source": "https://www.yonex.com/tennis-strings",
+    "verification": "candidate",
+    "prices": null,
+    "laboratory": null,
+    "performance": null,
+    "colourVariants": null,
+    "gauges": [
+      1.25
+    ],
+    "gaugeLabels": [
+      {
+        "mm": 1.25,
+        "label": "16L"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://www.yonex.com/tennis-strings",
+    "colours": [
+      "Silver",
+      "Black",
+      "Yellow"
+    ],
+    "colourVerification": "manufacturer",
+    "colourSource": "https://www.yonex.com/tennis-strings"
+  },
+  {
+    "id": "yonex-rexis-feel",
+    "brand": "Yonex",
+    "model": "Rexis Feel",
+    "material": "Multifilament",
+    "source": "https://www.yonex.com/tennis-strings",
+    "verification": "candidate",
+    "prices": null,
+    "laboratory": null,
+    "performance": null,
+    "colourVariants": null,
+    "gauges": [
+      1.25,
+      1.3
+    ],
+    "gaugeLabels": [
+      {
+        "mm": 1.25,
+        "label": "16L"
+      },
+      {
+        "mm": 1.3,
+        "label": "16"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://www.yonex.com/tennis-strings",
+    "colours": [
+      "Black",
+      "White"
+    ],
+    "colourVerification": "manufacturer",
+    "colourSource": "https://www.yonex.com/tennis-strings"
+  },
+  {
+    "id": "yonex-dynawire",
+    "brand": "Yonex",
+    "model": "Dynawire",
+    "material": "Synthetic gut",
+    "source": "https://www.yonex.com/tennis-strings",
+    "verification": "candidate",
+    "prices": null,
+    "laboratory": null,
+    "performance": null,
+    "colourVariants": null,
+    "gauges": [
+      1.25,
+      1.3
+    ],
+    "gaugeLabels": [
+      {
+        "mm": 1.25,
+        "label": "16L"
+      },
+      {
+        "mm": 1.3,
+        "label": "16"
+      }
+    ],
+    "gaugeVerification": "manufacturer",
+    "gaugeSource": "https://www.yonex.com/tennis-strings",
+    "colours": [
+      "White",
+      "Silver",
+      "Black",
+      "Yellow",
+      "Blue",
+      "Red"
+    ],
+    "colourVerification": "manufacturer",
+    "colourSource": "https://www.yonex.com/tennis-strings"
   }
 ]
