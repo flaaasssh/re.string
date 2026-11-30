@@ -9,7 +9,14 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Yellow",
+      "Blue",
+      "Grey"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "yonex-polytour-strike",
@@ -21,7 +28,14 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Black",
+      "Grey",
+      "Blue"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "yonex-polytour-rev",
@@ -33,7 +47,15 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Orange",
+      "Purple",
+      "White",
+      "Green"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "yonex-polytour-fire",
@@ -45,7 +67,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Red"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "yonex-polytour-spin",
@@ -57,7 +84,13 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Blue",
+      "Black"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "yonex-polytour-air",
@@ -69,7 +102,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Blue"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "babolat-rpm-blast",
@@ -81,7 +119,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Black"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "babolat-rpm-team",
@@ -93,7 +136,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "babolat-rpm-rough",
@@ -105,7 +151,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "babolat-rpm-power",
@@ -117,7 +166,13 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Brown",
+      "Blue"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "babolat-rpm-hurricane",
@@ -129,7 +184,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "babolat-vs-touch",
@@ -141,7 +199,13 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Natural",
+      "Black"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "luxilon-alu-power",
@@ -153,7 +217,13 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Silver",
+      "Blue"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "luxilon-alu-power-rough",
@@ -165,7 +235,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "luxilon-4g",
@@ -177,7 +250,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Gold"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "luxilon-4g-soft",
@@ -189,7 +267,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Gold"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "luxilon-element",
@@ -201,7 +284,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Brown"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "luxilon-original",
@@ -213,7 +301,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "luxilon-adrenaline",
@@ -225,7 +316,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "solinco-hyper-g",
@@ -237,7 +331,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Green"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "solinco-hyper-g-soft",
@@ -249,7 +348,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Green"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "solinco-tour-bite",
@@ -261,7 +365,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Silver"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "solinco-tour-bite-soft",
@@ -273,7 +382,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Silver"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "solinco-confidential",
@@ -285,7 +399,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Grey"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "solinco-outlast",
@@ -297,7 +416,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Red"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "solinco-barb-wire",
@@ -309,7 +433,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "solinco-revolution",
@@ -321,7 +448,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-lynx",
@@ -333,7 +463,15 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Yellow",
+      "Black",
+      "Green",
+      "Blue"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "head-lynx-tour",
@@ -345,7 +483,14 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Grey",
+      "Orange",
+      "Gold"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "head-lynx-touch",
@@ -357,7 +502,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-hawk",
@@ -369,7 +517,14 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "White",
+      "Grey",
+      "Black"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "head-hawk-touch",
@@ -381,7 +536,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-hawk-power",
@@ -393,7 +551,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-velocity-mlt",
@@ -405,7 +566,16 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Natural",
+      "Black",
+      "Blue",
+      "Pink",
+      "Yellow"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "head-reflex-mlt",
@@ -417,7 +587,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-x-one-biphase",
@@ -429,7 +602,13 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Natural",
+      "Red"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-nrg2",
@@ -441,7 +620,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-multifeel",
@@ -453,7 +635,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-tgv",
@@ -465,7 +650,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-black-code",
@@ -477,7 +665,14 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Black",
+      "Orange",
+      "Green"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-razor-code",
@@ -489,7 +684,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-razor-soft",
@@ -501,7 +699,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-ice-code",
@@ -513,7 +714,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "White"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-red-code",
@@ -525,7 +731,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Red"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "wilson-nxt",
@@ -537,7 +748,13 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Natural",
+      "Black"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "wilson-nxt-control",
@@ -549,7 +766,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "wilson-nxt-power",
@@ -561,7 +781,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "wilson-sensation",
@@ -573,7 +796,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "dunlop-explosive-tour",
@@ -585,7 +811,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "dunlop-explosive-spin",
@@ -597,7 +826,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "dunlop-black-widow",
@@ -609,7 +841,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-pro-line-ii",
@@ -621,7 +856,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-max-power",
@@ -633,7 +871,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Silver"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-max-power-rough",
@@ -645,7 +888,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-competition",
@@ -657,7 +903,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "msv-focus-hex",
@@ -669,7 +918,14 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Black",
+      "Red",
+      "White"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "msv-focus-hex-soft",
@@ -681,7 +937,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "msv-co-focus",
@@ -693,7 +952,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "signum-pro-poly-plasma",
@@ -705,7 +967,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "signum-pro-tornado",
@@ -717,7 +982,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "signum-pro-firestorm",
@@ -729,7 +997,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "volkl-cyclone",
@@ -741,7 +1012,14 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Black",
+      "Orange",
+      "Yellow"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "volkl-cyclone-tour",
@@ -753,7 +1031,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "volkl-v-torque",
@@ -765,7 +1046,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "prince-synthetic-gut-with-duraflex",
@@ -777,7 +1061,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gosen-og-sheep-micro",
@@ -789,7 +1076,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ashaway-monogut-zx",
@@ -801,7 +1091,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ashaway-monogut-zx-pro",
@@ -813,7 +1106,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "restring-zero",
@@ -825,7 +1121,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Blue"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "restring-sync",
@@ -837,7 +1138,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "White"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "toroline-wasabi",
@@ -849,7 +1155,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "toroline-wasabi-x",
@@ -861,7 +1170,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "toroline-caviar",
@@ -873,7 +1185,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "toroline-enso-pro",
@@ -885,7 +1200,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "grapplesnake-tour-m8",
@@ -897,7 +1215,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "grapplesnake-game-changer",
@@ -909,7 +1230,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "grapplesnake-alpha",
@@ -921,7 +1245,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "yonex-polytour-tough",
@@ -933,7 +1260,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "yonex-polytour-hs",
@@ -945,7 +1275,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "yonex-rexis",
@@ -957,7 +1290,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "yonex-rexis-speed",
@@ -969,7 +1305,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "yonex-rexis-comfort",
@@ -981,7 +1320,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "babolat-xcel",
@@ -993,7 +1335,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "babolat-addiction",
@@ -1005,7 +1350,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "babolat-origin",
@@ -1017,7 +1365,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "babolat-synthetic-gut",
@@ -1029,7 +1380,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "babolat-touch-tonic",
@@ -1041,7 +1395,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "luxilon-alu-power-soft",
@@ -1053,7 +1410,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "luxilon-alu-power-spin",
@@ -1065,7 +1425,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "luxilon-alu-power-feel",
@@ -1077,7 +1440,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "luxilon-4g-rough",
@@ -1089,7 +1455,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "luxilon-smart",
@@ -1101,7 +1470,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "luxilon-eco-power",
@@ -1113,7 +1485,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "luxilon-eco-rough",
@@ -1125,7 +1500,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "luxilon-element-rough",
@@ -1137,7 +1515,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "luxilon-natural-gut",
@@ -1149,7 +1530,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "solinco-hyper-g-round",
@@ -1161,7 +1545,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "solinco-blackout",
@@ -1173,7 +1560,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "solinco-mach-10",
@@ -1185,7 +1575,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "solinco-vanquish",
@@ -1197,7 +1590,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "solinco-pro-stacked",
@@ -1209,7 +1605,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-sonic-pro",
@@ -1221,7 +1620,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-sonic-pro-edge",
@@ -1233,7 +1635,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-ultra-tour",
@@ -1245,7 +1650,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-rip-control",
@@ -1257,7 +1665,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-intellitour",
@@ -1269,7 +1680,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-fxp",
@@ -1281,7 +1695,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-premier-tour",
@@ -1293,7 +1710,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "head-synthetic-gut",
@@ -1305,7 +1725,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-triax",
@@ -1317,7 +1740,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-rpx",
@@ -1329,7 +1755,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-hdmx",
@@ -1341,7 +1770,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-duramix",
@@ -1353,7 +1785,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-xr3",
@@ -1365,7 +1800,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-4s",
@@ -1377,7 +1815,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-pro-red-code-wax",
@@ -1389,7 +1830,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tecnifibre-poly-code",
@@ -1401,7 +1845,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "wilson-revolve",
@@ -1413,7 +1860,14 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "White",
+      "Black",
+      "Orange"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "wilson-revolve-spin",
@@ -1425,7 +1879,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "wilson-revolve-twist",
@@ -1437,7 +1894,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "wilson-ripspin",
@@ -1449,7 +1909,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "wilson-enduro-pro",
@@ -1461,7 +1924,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "wilson-natural-gut",
@@ -1473,7 +1939,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "wilson-synthetic-gut-power",
@@ -1485,7 +1954,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "wilson-synthetic-gut-control",
@@ -1497,7 +1969,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "dunlop-explosive-speed",
@@ -1509,7 +1984,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "dunlop-explosive-red",
@@ -1521,7 +1999,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "dunlop-ice",
@@ -1533,7 +2014,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "dunlop-iconic-all",
@@ -1545,7 +2029,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "dunlop-iconic-touch",
@@ -1557,7 +2044,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "dunlop-silk",
@@ -1569,7 +2059,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "dunlop-silk-pro",
@@ -1581,7 +2074,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-pro-line-evolution",
@@ -1593,7 +2089,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-pro-line-x",
@@ -1605,7 +2104,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-super-smash",
@@ -1617,7 +2119,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-super-smash-spiky",
@@ -1629,7 +2134,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-black-shark",
@@ -1641,7 +2149,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Black"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-spiky-shark",
@@ -1653,7 +2166,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-touch-turbo",
@@ -1665,7 +2181,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-flash",
@@ -1677,7 +2196,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "kirschbaum-touch-multifibre",
@@ -1689,7 +2211,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "msv-focus-hex-plus-25",
@@ -1701,7 +2226,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "msv-focus-hex-plus-38",
@@ -1713,7 +2241,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "msv-hepta-twist",
@@ -1725,7 +2256,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "msv-go-max",
@@ -1737,7 +2271,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "msv-swift",
@@ -1749,7 +2286,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "msv-focus-hex-ultra",
@@ -1761,7 +2301,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "signum-pro-hyperion",
@@ -1773,7 +2316,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "signum-pro-micronite",
@@ -1785,7 +2331,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "signum-pro-outbreak",
@@ -1797,7 +2346,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "signum-pro-x-perience",
@@ -1809,7 +2361,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "signum-pro-poly-plasma-pure",
@@ -1821,7 +2376,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "signum-pro-plasma-hextreme",
@@ -1833,7 +2391,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "signum-pro-thunderstorm",
@@ -1845,7 +2406,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "volkl-v-square",
@@ -1857,7 +2421,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "volkl-v-star",
@@ -1869,7 +2436,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "volkl-v-torque-tour",
@@ -1881,7 +2451,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "volkl-v-pro",
@@ -1893,7 +2466,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "volkl-v-fuse",
@@ -1905,7 +2481,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "volkl-v-feel",
@@ -1917,7 +2496,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "volkl-power-fiber-ii",
@@ -1929,7 +2511,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "volkl-power-fiber-pro",
@@ -1941,7 +2526,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "prince-tour-xp",
@@ -1953,7 +2541,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "prince-tour-xc",
@@ -1965,7 +2556,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "prince-tour-xs",
@@ -1977,7 +2571,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "prince-vortex",
@@ -1989,7 +2586,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "prince-beast-xp",
@@ -2001,7 +2601,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "prince-premier-control",
@@ -2013,7 +2616,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "prince-premier-touch",
@@ -2025,7 +2631,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "prince-premier-power",
@@ -2037,7 +2646,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gosen-g-tour-1",
@@ -2049,7 +2661,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gosen-g-tour-3",
@@ -2061,7 +2676,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gosen-polylon",
@@ -2073,7 +2691,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gosen-polylon-comfort",
@@ -2085,7 +2706,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gosen-sidewinder",
@@ -2097,7 +2721,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gosen-ak-pro-cx",
@@ -2109,7 +2736,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gosen-ak-pro",
@@ -2121,7 +2751,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gosen-og-sheep-micro-super",
@@ -2133,7 +2766,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ashaway-crossfire-zx",
@@ -2145,7 +2781,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ashaway-crossfire-ii",
@@ -2157,7 +2796,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ashaway-crossfire-18",
@@ -2169,7 +2811,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ashaway-kevlar-plus",
@@ -2181,7 +2826,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "toroline-o-toro",
@@ -2193,7 +2841,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "toroline-k-pop",
@@ -2205,7 +2856,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "toroline-super-toro",
@@ -2217,7 +2871,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "toroline-absolute",
@@ -2229,7 +2886,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "toroline-truffle-x",
@@ -2241,7 +2901,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "grapplesnake-tour-sniper",
@@ -2253,7 +2916,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "grapplesnake-irukandji",
@@ -2265,7 +2931,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "grapplesnake-cube",
@@ -2277,7 +2946,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "grapplesnake-excellent-purple",
@@ -2289,7 +2961,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "grapplesnake-paradox-pro",
@@ -2301,7 +2976,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-moto",
@@ -2313,7 +2991,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-moto-soft",
@@ -2325,7 +3006,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-jet",
@@ -2337,7 +3021,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-zo-verve",
@@ -2349,7 +3036,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-zo-twist",
@@ -2361,7 +3051,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-zo-power",
@@ -2373,7 +3066,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-zo-tour",
@@ -2385,7 +3081,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-amp-moto",
@@ -2397,7 +3096,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-live-wire",
@@ -2409,7 +3111,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-live-wire-xp",
@@ -2421,7 +3126,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-live-wire-professional",
@@ -2433,7 +3141,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-tnt2-touch",
@@ -2445,7 +3156,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-tnt2",
@@ -2457,7 +3171,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "gamma-synthetic-gut-with-wearguard",
@@ -2469,7 +3186,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tourna-big-hitter-blue",
@@ -2481,7 +3201,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tourna-big-hitter-blue-rough",
@@ -2493,7 +3216,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tourna-big-hitter-silver",
@@ -2505,7 +3231,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tourna-big-hitter-silver-rough",
@@ -2517,7 +3246,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tourna-big-hitter-black-7",
@@ -2529,7 +3261,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Black"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "tourna-big-hitter-black-zone",
@@ -2541,7 +3278,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tourna-big-hitter-silver-7-tour",
@@ -2553,7 +3293,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tourna-big-hitter-deuce",
@@ -2565,7 +3308,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tourna-quasi-gut",
@@ -2577,7 +3323,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tourna-quasi-gut-armor",
@@ -2589,7 +3338,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "weiss-cannon-silverstring",
@@ -2601,7 +3353,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "weiss-cannon-scorpion",
@@ -2613,7 +3368,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "weiss-cannon-black-5-edge",
@@ -2625,7 +3383,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "weiss-cannon-ultra-cable",
@@ -2637,7 +3398,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "Yellow"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "weiss-cannon-red-ghost",
@@ -2649,7 +3415,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "weiss-cannon-blue-rock-n-power",
@@ -2661,7 +3430,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "weiss-cannon-mosquito-bite",
@@ -2673,7 +3445,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "weiss-cannon-turbo-twist",
@@ -2685,7 +3460,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-baseline-control",
@@ -2697,7 +3475,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-baseline-speed",
@@ -2709,7 +3490,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-baseline-spin",
@@ -2721,7 +3505,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-baseline-long-life",
@@ -2733,7 +3520,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-black-fire",
@@ -2745,7 +3535,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-black-fire-s",
@@ -2757,7 +3550,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-cream",
@@ -2769,7 +3565,12 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": [
+      "White"
+    ],
+    "colourVerification": "candidate",
+    "colourVariants": null
   },
   {
     "id": "isospeed-pulse",
@@ -2781,7 +3582,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-control-classic",
@@ -2793,7 +3597,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-professional-classic",
@@ -2805,7 +3612,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-control",
@@ -2817,7 +3627,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-professional",
@@ -2829,7 +3642,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "isospeed-energetic",
@@ -2841,7 +3657,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "diadem-solstice-power",
@@ -2853,7 +3672,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "diadem-solstice-black",
@@ -2865,7 +3687,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "diadem-solstice-pro",
@@ -2877,7 +3702,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "diadem-flash",
@@ -2889,7 +3717,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "diadem-pro-x",
@@ -2901,7 +3732,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "diadem-evolution",
@@ -2913,7 +3747,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "diadem-impulse",
@@ -2925,7 +3762,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pacific-classic-gut",
@@ -2937,7 +3777,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pacific-tough-gut",
@@ -2949,7 +3792,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pacific-prime-gut",
@@ -2961,7 +3807,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pacific-poly-force",
@@ -2973,7 +3822,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pacific-poly-force-xtreme",
@@ -2985,7 +3837,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pacific-x-cite",
@@ -2997,7 +3852,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "polyfibre-tcs",
@@ -3009,7 +3867,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "polyfibre-tcs-rapid",
@@ -3021,7 +3882,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "polyfibre-black-venom",
@@ -3033,7 +3897,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "polyfibre-black-venom-rough",
@@ -3045,7 +3912,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "polyfibre-viper",
@@ -3057,7 +3927,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "polyfibre-cobra",
@@ -3069,7 +3942,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "polyfibre-panthera",
@@ -3081,7 +3957,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "polyfibre-hightec-premium",
@@ -3093,7 +3972,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pro-s-pro-blackout",
@@ -3105,7 +3987,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pro-s-pro-red-devil",
@@ -3117,7 +4002,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pro-s-pro-black-force",
@@ -3129,7 +4017,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pro-s-pro-intense-heat",
@@ -3141,7 +4032,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pro-s-pro-strategem-8",
@@ -3153,7 +4047,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pro-s-pro-hexaspin",
@@ -3165,7 +4062,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pro-s-pro-hexaspin-twist",
@@ -3177,7 +4077,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pro-s-pro-concept",
@@ -3189,7 +4092,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pro-s-pro-plus-power",
@@ -3201,7 +4107,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "pro-s-pro-ichiban-spin",
@@ -3213,7 +4122,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ytex-quadro-twist",
@@ -3225,7 +4137,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ytex-square-x",
@@ -3237,7 +4152,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ytex-protour",
@@ -3249,7 +4167,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ytex-hexagon-x",
@@ -3261,7 +4182,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ytex-octo-twist",
@@ -3273,7 +4197,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "ytex-triangle-twisted",
@@ -3285,7 +4212,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "klip-legend",
@@ -3297,7 +4227,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "klip-legend-tour",
@@ -3309,7 +4242,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "klip-armour-pro",
@@ -3321,7 +4257,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tru-pro-black-knight",
@@ -3333,7 +4272,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tru-pro-firewire",
@@ -3345,7 +4287,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tru-pro-ghost-wire",
@@ -3357,7 +4302,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tru-pro-durafluxx",
@@ -3369,7 +4317,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tru-pro-pure-rush",
@@ -3381,7 +4332,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "tru-pro-atomos",
@@ -3393,7 +4347,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "string-project-magic",
@@ -3405,7 +4362,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "string-project-armour",
@@ -3417,7 +4377,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "string-project-armour-soft",
@@ -3429,7 +4392,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "string-project-hexa-pro",
@@ -3441,7 +4407,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "string-project-rocket",
@@ -3453,7 +4422,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "rs-lyon",
@@ -3465,7 +4437,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "rs-paris",
@@ -3477,7 +4452,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "rs-london",
@@ -3489,7 +4467,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "mantis-power-polyester",
@@ -3501,7 +4482,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "mantis-comfort-polyester",
@@ -3513,7 +4497,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "mantis-power-synthetic",
@@ -3525,7 +4512,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "karakal-hot-zone-120",
@@ -3537,7 +4527,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "karakal-hot-zone-127",
@@ -3549,7 +4542,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "topspin-cyber-flash",
@@ -3561,7 +4557,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "topspin-cyber-blue",
@@ -3573,7 +4572,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "topspin-cyber-twirl",
@@ -3585,7 +4587,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "poly-star-energy",
@@ -3597,7 +4602,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "poly-star-turbo",
@@ -3609,7 +4617,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "poly-star-classic",
@@ -3621,7 +4632,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "poly-star-strike",
@@ -3633,7 +4647,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "laserfibre-supernatural-gut-pro-stock",
@@ -3645,7 +4662,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "laserfibre-supernatural-gut-phenom",
@@ -3657,7 +4677,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "laserfibre-native-tour",
@@ -3669,7 +4692,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "laserfibre-jb-tour-100",
@@ -3681,7 +4707,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "l-tec-premium-4s",
@@ -3693,7 +4722,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "l-tec-premium-3s",
@@ -3705,7 +4737,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "l-tec-premium-os",
@@ -3717,7 +4752,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "one-strings-carbon-nrg",
@@ -3729,7 +4767,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "one-strings-spin-deeper",
@@ -3741,7 +4782,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "double-ar-diablo",
@@ -3753,7 +4797,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "double-ar-666",
@@ -3765,7 +4812,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "double-ar-44",
@@ -3777,7 +4827,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "boris-becker-bomber",
@@ -3789,7 +4842,10 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   },
   {
     "id": "adidas-barricade",
@@ -3801,6 +4857,9 @@
     "gauges": null,
     "prices": null,
     "laboratory": null,
-    "performance": null
+    "performance": null,
+    "colours": null,
+    "colourVerification": null,
+    "colourVariants": null
   }
 ]
