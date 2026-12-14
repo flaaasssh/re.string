@@ -2323,7 +2323,13 @@
     "source": "https://racketindex.com/pro-setups.php",
     "directorySources": [
       "https://racketindex.com/pro-setups.php"
-    ]
+    ],
+    "utr": {
+      "rating": 14.43,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
   },
   {
     "id": "constant-lestienne",
@@ -6146,5 +6152,230 @@
     "directorySources": [
       "https://racketindex.com/pro-setups.php"
     ]
+  },
+  {
+    "id": "anita-sahdiieva",
+    "name": "Anita Sahdiieva",
+    "country": "UKR",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 10.38,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "stefan-kozlov",
+    "name": "Stefan Kozlov",
+    "country": "USA",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 14.1,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "ryotaro-matsumura",
+    "name": "Ryotaro Matsumura",
+    "country": "JPN",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 13.1,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "sae-noguchi",
+    "name": "Sae Noguchi",
+    "country": "JPN",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 10.44,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "karol-filar",
+    "name": "Karol Filar",
+    "country": "POL",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 13.33,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "aleksa-ciric",
+    "name": "Aleksa Ciric",
+    "country": "SRB",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 13.06,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "robin-anderson",
+    "name": "Robin Anderson",
+    "country": "USA",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 11.38,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "julio-cesar-porras",
+    "name": "Julio Cesar Porras",
+    "country": "ESP",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 13.87,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "aran-teixido-garcia",
+    "name": "Aran Teixido Garcia",
+    "country": "ESP",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 10.66,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "christopher-bulus",
+    "name": "Christopher Bulus",
+    "country": "USA",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 13.07,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "honoka-kobayashi",
+    "name": "Honoka Kobayashi",
+    "country": "JPN",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 10.42,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "alafia-ayeni",
+    "name": "Alafia Ayeni",
+    "country": "USA",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 13.62,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "finn-murgett",
+    "name": "Finn Murgett",
+    "country": "GBR",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 13.37,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "akira-santillan",
+    "name": "Akira Santillan",
+    "country": null,
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 13.67,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
+  },
+  {
+    "id": "jumpei-yamasaki",
+    "name": "Jumpei Yamasaki",
+    "country": "JPN",
+    "tour": "UTR PTT",
+    "ageGroup": null,
+    "rankings": [],
+    "setups": [],
+    "utr": {
+      "rating": 13.07,
+      "period": "January 2025 champions list",
+      "publishedAt": "2025-02-03",
+      "source": "https://www.utrsports.net/blogs/news/utr-pro-tennis-tour-champions-list-january-2025"
+    }
   }
 ]

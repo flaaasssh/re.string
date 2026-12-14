@@ -40,3 +40,10 @@
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.player-card { display: grid; align-content: start; gap: 8px; }
+.player-card-link { height: 100%; }
+.compare-button { background: transparent; color: #d6fa49; font-size: 13px; }
+.compare-dialog { width: min(560px, 92vw); max-height: 90dvh; padding: 24px; background: #1c221b; color: #f3f4ee; border: 1px solid #485044; border-radius: 14px; }
+.compare-dialog::backdrop { background: #000b; }
+.compare-dialog label { display: grid; gap: 8px; margin-top: 18px; }
