@@ -2,8 +2,8 @@
 <section class="hero setup-hero" aria-labelledby="headline">
   <div>
     <h1 id="headline">Find your<br><span class="accent">string setup.</span></h1>
-    <p>Choose what you want from your racket. Find a string to try, see what the pros play with, and keep track of what works for you.</p>
-    <a class="hero-link" href="#tour">Explore Pro Tour ↓</a>
+    <p>Find strings for your game and remember what works in each racket.</p>
+    <a class="hero-link" href="#locker">Open My Locker ↓</a>
   </div>
   <form id="setup" class="setup-card">
     <h2>Build your setup</h2>
@@ -20,6 +20,17 @@
     <div id="setup-result" aria-live="polite"></div>
   </form>
 </section>
+<section id="bag" aria-labelledby="bag-title">
+  <div class="section-heading">
+    <div><h2 id="bag-title">Your racket bag</h2><p>See what’s in each racket and when it’s due for a restring.</p></div>
+    <a class="hero-link" href="#locker">Log a restring →</a>
+  </div>
+  <div class="bag-grid">
+    <article><h3>Racket history</h3><p id="bag-stats"></p><div id="bag-history"></div></article>
+    <article><h3>Restring reminders</h3><div id="bag-reminders"></div></article>
+    <article><h3>Your stringers</h3><div id="bag-stringers"></div><a href="stringers/">Find a local stringer →</a></article>
+  </div>
+</section>
 <section id="tour">
   <div class="section-heading">
     <div><h2>Pro Tour</h2><p>Explore ATP, WTA, legends and UTR Pro Tennis Tour players. Open a player to see their ranking and setup sources.</p></div>
@@ -33,4 +44,20 @@
   <p id="count" role="status">Loading players…</p>
   <div class="tour-grid" id="rows"></div>
 </section>
-<section id="strings"><h2>String database</h2><p><a href="modules/strings/">Browse and compare the full string catalogue →</a></p><div class="grid" id="catalog"></div></section><section id="lab"><h2>Tension lab</h2><article><label for="tension">Reference tension</label><h2 id="reading"></h2><input id="tension" type="range" min="10" max="35" step=".5" value="23"><p id="guide"></p><small>General guidance, not measured string-bed stiffness. Follow racket manufacturer limits.</small></article></section><section id="locker"><h2>My locker</h2><p>Saved on this browser only.</p><form id="job"><input name="racket" placeholder="Racket" aria-label="Racket" required><input name="string" placeholder="String" aria-label="String" required><input name="kg" type="number" min="5" max="40" step=".5" placeholder="Tension kg" aria-label="Tension in kg" required><button>Save setup</button></form><p id="job-status" role="status"></p><div id="jobs"></div></section><section><h2 id="stringers">Professional stringers</h2><p><a href="stringers/">Find a local tennis stringer →</a></p><h2 id="academy">Stringing Academy</h2><p><a href="academy.html">Open lessons and knowledge checks →</a></p><div class="grid"><article><h3>Polyester</h3>Typically firmer, suited to players seeking control and spin.</article><article><h3>Multifilament</h3>Typically softer, with more comfort and power.</article><article><h3>Natural gut</h3>Elastic, comfortable and generally excellent tension retention.</article><article><h3>Hybrids</h3>Different mains and crosses combine material characteristics.</article></div></section></main><footer>re.string — Independent tennis equipment intelligence. Data coverage is evolving.</footer><script src="assets/data.js"></script><script src="assets/site.js"></script><script src="assets/setup.js"></script><script src="assets/tour.js"></script></html>
+<section id="strings"><h2>String database</h2><p><a href="modules/strings/">Browse and compare the full string catalogue →</a></p><div class="grid" id="catalog"></div></section><section id="lab"><h2>Tension lab</h2><article><label for="tension">Reference tension</label><h2 id="reading"></h2><input id="tension" type="range" min="10" max="35" step=".5" value="23"><p id="guide"></p><small>General guidance, not measured string-bed stiffness. Follow racket manufacturer limits.</small></article></section><section id="locker">
+  <h2>My Locker</h2><p>Log a restring. Your history is saved on this browser.</p>
+  <form id="job" class="locker-form">
+    <label>Racket name<input name="racket" maxlength="100" placeholder="e.g. Match racket" required></label>
+    <label>Mains string<input name="string" maxlength="100" required></label>
+    <label>Mains tension (kg)<input name="kg" type="number" min="5" max="40" step="any" required></label>
+    <label>Crosses string (optional)<input name="crosses" maxlength="100"></label>
+    <label>Crosses tension (kg)<input name="crossKg" type="number" min="5" max="40" step="any"></label>
+    <label>Date strung<input name="strungAt" type="date" required></label>
+    <label>Remind after (days)<input name="interval" type="number" min="1" max="730"></label>
+    <label>Cost (£)<input name="cost" type="number" min="0" max="999" step=".01"></label>
+    <label>Stringer<input name="stringer" maxlength="100"></label>
+    <label>Notes<input name="notes" maxlength="300" placeholder="How did it play?"></label>
+    <button type="submit">Save restring</button>
+  </form>
+  <p id="job-status" role="status"></p><div id="jobs"></div>
+</section><section><h2 id="stringers">Professional stringers</h2><p><a href="stringers/">Find a local tennis stringer →</a></p><h2 id="academy">Stringing Academy</h2><p><a href="academy.html">Open lessons and knowledge checks →</a></p><div class="grid"><article><h3>Polyester</h3>Typically firmer, suited to players seeking control and spin.</article><article><h3>Multifilament</h3>Typically softer, with more comfort and power.</article><article><h3>Natural gut</h3>Elastic, comfortable and generally excellent tension retention.</article><article><h3>Hybrids</h3>Different mains and crosses combine material characteristics.</article></div></section></main><footer>re.string — Independent tennis equipment intelligence. Data coverage is evolving.</footer><script src="assets/data.js"></script><script src="assets/site.js"></script><script src="assets/locker.js"></script><script src="assets/setup.js"></script><script src="assets/tour.js"></script></html>
