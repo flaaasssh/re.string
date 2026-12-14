@@ -50,6 +50,9 @@ try {
   }
 
   function show() {
+    $('bag-example').hidden = jobs.length > 0;
+    $('bag-example-label').hidden = jobs.length > 0;
+    $('bag-live').hidden = jobs.length === 0;
     const history = [...jobs].reverse().sort((a, b) => (b.strungAt || '').localeCompare(a.strungAt || ''));
     const costs = history.filter(job => job.cost !== undefined && job.cost !== '').map(job => Number(job.cost));
     const tensions = history.map(job => Number(job.kg)).filter(value => value > 0);
@@ -83,8 +86,10 @@ try {
       const calendar = node('button', 'Add to calendar');
       calendar.type = 'button';
       calendar.onclick = () => downloadReminder(job, due);
-      entry.append(node('strong', job.racket), node('p', days < 0 ? Math.abs(days) + ' days overdue' :
-        days === 0 ? 'Due today' : 'Due in ' + days + ' days'), calendar);
+      const status = node('p', days < 0 ? Math.abs(days) + ' days overdue' :
+        days === 0 ? 'Due today' : 'Due in ' + days + ' days');
+      status.className = days < 0 ? 'due-status overdue' : 'due-status';
+      entry.append(node('strong', job.racket), status, calendar);
       return entry;
     }) : [node('p', 'Set a restring interval when you log a racket to see its due date.')]));
 

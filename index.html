@@ -1,7 +1,35 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Re.string — Find your tennis string setup</title><link rel="stylesheet" href="assets/site.css"><header><b class="logo">re<span class="ball"></span>string</b><nav><a href="#tour">Pro tour</a><a href="modules/strings/">Strings</a><a href="academy.html">Academy</a><a href="#lab">Lab</a><a href="#locker">My locker</a><a href="stringers/">Stringers</a></nav></header><main>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Re.string — Find your tennis string setup</title><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/court-theme.css"><script src="assets/court-theme.js" defer></script><header><b class="logo">re<span class="ball"></span>string</b><nav><a href="#tour">Pro tour</a><a href="modules/strings/">Strings</a><a href="academy.html">Academy</a><a href="#lab">Lab</a><a href="#locker">My locker</a><a href="stringers/">Stringers</a></nav></header><main>
+<section id="bag" aria-labelledby="bag-title">
+  <div class="bag-heading">
+    <div class="bag-heading-copy"><h1 id="bag-title">Your racket bag<span class="accent">.</span></h1>
+    <p>See what’s strung, what’s due and who did the job.</p>
+    <a class="cta" href="#locker">Log a restring →</a></div>
+    <div class="court-lines" aria-hidden="true"></div>
+  </div>
+  <p id="bag-example-label" class="example-label" hidden>Example racket bag</p>
+  <div id="bag-example" class="bag-grid" hidden>
+    <article class="history-panel"><h3>Racket history</h3>
+      <div class="bag-entry"><strong>Match racket</strong><p>Hyper-G / VS Touch · 23/24 kg</p><small>8 November · “Good touch at net”</small></div>
+      <div class="bag-entry"><strong>Backup racket</strong><p>Poly Tour Pro · 22 kg</p><small>24 October · “Softer on returns”</small></div>
+    </article>
+    <article class="reminder-panel"><h3>Restring reminders</h3>
+      <div class="bag-entry"><strong>Match racket</strong><p class="due-status">Due in 8 days</p></div>
+      <div class="bag-entry"><strong>Backup racket</strong><p class="due-status overdue">4 days overdue</p></div>
+    </article>
+    <article class="stringer-panel"><h3>Your stringers</h3>
+      <div class="bag-entry"><strong>Club stringer</strong><p>2 logged restrings</p><small>Last visit 8 November</small></div>
+      <a href="stringers/">Find a local stringer →</a>
+    </article>
+  </div>
+  <div id="bag-live" class="bag-grid">
+    <article class="history-panel"><h3>Racket history</h3><p class="bag-stats" id="bag-stats"></p><div id="bag-history"></div></article>
+    <article class="reminder-panel"><h3>Restring reminders</h3><div id="bag-reminders"></div></article>
+    <article class="stringer-panel"><h3>Your stringers</h3><div id="bag-stringers"></div><a href="stringers/">Find a local stringer →</a></article>
+  </div>
+</section>
 <section class="hero setup-hero" aria-labelledby="headline">
   <div>
-    <h1 id="headline">Find your<br><span class="accent">string setup.</span></h1>
+    <h2 id="headline">Find your<br><span class="accent">string setup.</span></h2>
     <p>Find strings for your game and remember what works in each racket.</p>
     <a class="hero-link" href="#locker">Open My Locker ↓</a>
   </div>
@@ -19,17 +47,6 @@
     <button type="submit">Find a string →</button>
     <div id="setup-result" aria-live="polite"></div>
   </form>
-</section>
-<section id="bag" aria-labelledby="bag-title">
-  <div class="section-heading">
-    <div><h2 id="bag-title">Your racket bag</h2><p>See what’s in each racket and when it’s due for a restring.</p></div>
-    <a class="hero-link" href="#locker">Log a restring →</a>
-  </div>
-  <div class="bag-grid">
-    <article><h3>Racket history</h3><p id="bag-stats"></p><div id="bag-history"></div></article>
-    <article><h3>Restring reminders</h3><div id="bag-reminders"></div></article>
-    <article><h3>Your stringers</h3><div id="bag-stringers"></div><a href="stringers/">Find a local stringer →</a></article>
-  </div>
 </section>
 <section id="tour">
   <div class="section-heading">

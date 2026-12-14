@@ -1,0 +1,88 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f5ef;
+  --card: #fffdf9;
+  --ink: #20312b;
+  --muted: #505e54;
+  --line: #d7ded4;
+  --court: #dfead9;
+  --accent: #28543e;
+  --secondary: #633b72;
+  --wash: #eee6f1;
+}
+:root[data-court="roland-garros"] {
+  --paper: #f8f0e6;
+  --card: #fffaf4;
+  --ink: #3c2b25;
+  --muted: #6d5146;
+  --line: #e9d4c1;
+  --court: #f1d1b8;
+  --accent: #943b24;
+  --secondary: #30584c;
+  --wash: #dfece4;
+}
+:root[data-court="australian-open"] {
+  --paper: #f0f7fb;
+  --card: #fcfeff;
+  --ink: #142e43;
+  --muted: #425e72;
+  --line: #cfdee8;
+  --court: #cae9fc;
+  --accent: #005b85;
+  --secondary: #174a9a;
+  --wash: #e3ecfd;
+}
+:root[data-court="us-open"] {
+  --paper: #f2f5fb;
+  --card: #fcfdff;
+  --ink: #202c47;
+  --muted: #4c5870;
+  --line: #d3daeb;
+  --court: #d4e1fb;
+  --accent: #25479f;
+  --secondary: #825108;
+  --wash: #fbefce;
+}
+body { background: var(--paper); color: var(--ink); }
+header { background: var(--paper); color: var(--ink); border-color: var(--line); flex-wrap: wrap; gap: 12px; }
+nav a, p, small, footer, .modules span { color: var(--muted); }
+a, nav a:hover, summary, .accent, .topic span:last-child { color: var(--accent); }
+.ball { background: var(--accent); }
+article, .tour-grid a, .setup-card, dialog, .compare-dialog, .modules a { background: var(--card); color: var(--ink); border-color: var(--line); }
+section:not(.hero), footer, td, .bag-entry, .scroll { border-color: var(--line); }
+input, select, button { background: var(--card); color: var(--ink); border-color: var(--line); }
+input:focus, select:focus, a:focus-visible, button:focus-visible { outline-color: var(--accent); }
+input[type="range"] { accent-color: var(--accent); }
+button:hover, .tour-grid a:hover { border-color: var(--accent); }
+.cta, button[type="submit"] { background: var(--accent); color: white; border-color: var(--accent); }
+.bag-entry button, .compare-button, .setup-card .setup-save { color: var(--accent); border-color: var(--line); }
+.tour-grid strong { color: var(--ink); }
+th, tr:nth-child(even), tr:hover { background: var(--court); color: var(--ink); }
+.setup-hero { background: var(--card); border-color: var(--line); min-height: auto; margin-top: 30px; padding: clamp(24px, 4vw, 54px); }
+.setup-hero h2#headline { font-size: clamp(36px, 5vw, 72px); line-height: 1; }
+.setup-card { background: var(--paper); }
+#catalog article::before { background: repeating-linear-gradient(135deg, transparent 0 6px, var(--line) 7px 8px), var(--court); }
+.court-picker { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+.court-picker select { width: auto; padding: 7px 10px; }
+#bag { padding-top: 0; }
+.bag-heading { position: relative; overflow: hidden; isolation: isolate; padding: clamp(26px, 5vw, 72px); border-radius: 24px; background: var(--court); }
+.bag-heading-copy { position: relative; z-index: 1; }
+.bag-heading h1 { margin: 0 0 14px; font-size: clamp(42px, 7vw, 90px); }
+.bag-heading p { font-size: clamp(15px, 2vw, 20px); margin: 0 0 22px; }
+.court-lines { position: absolute; right: -5%; top: -27%; width: 48%; height: 155%; transform: rotate(-24deg); border: 2px solid var(--card); opacity: .8; background: linear-gradient(90deg, transparent 13%, var(--card) 13% 14%, transparent 14% 86%, var(--card) 86% 87%, transparent 87%), linear-gradient(0deg, transparent 49%, var(--card) 49% 50%, transparent 50%); }
+.court-lines::after { content: ""; position: absolute; inset: 24% 14%; border: 2px solid var(--card); background: linear-gradient(90deg, transparent 49%, var(--card) 49% 50%, transparent 50%); }
+.bag-grid { margin-top: 16px; grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr)); }
+.bag-grid article { border-top: 4px solid var(--line); padding: clamp(16px, 2.5vw, 26px); border-radius: 16px; }
+.bag-grid .history-panel { border-top-color: var(--accent); }
+.bag-grid .reminder-panel { border-top-color: var(--secondary); }
+.bag-grid .stringer-panel { border-top-color: var(--muted); }
+.bag-stats, .example-label, .due-status { font-size: 13px; font-weight: 700; }
+.example-label { margin: 18px 0 -7px; }
+.due-status { display: inline-block; border-radius: 20px; background: var(--wash); color: var(--secondary); padding: 4px 9px; }
+.due-status.overdue { background: #f8e1dc; color: #842e23; }
+.reminder-panel .bag-entry button { display: block; }
+[hidden] { display: none !important; }
+@media (max-width: 800px) {
+  .bag-grid { grid-template-columns: 1fr; }
+  .court-lines { opacity: .48; }
+}
