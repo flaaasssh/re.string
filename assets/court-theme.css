@@ -11,15 +11,15 @@
   --wash: #eee6f1;
 }
 :root[data-court="roland-garros"] {
-  --paper: #f8f0e6;
-  --card: #fffaf4;
+  --paper: #f1f3f4;
+  --card: #fffaf6;
   --ink: #3c2b25;
   --muted: #6d5146;
   --line: #e9d4c1;
-  --court: #f1d1b8;
-  --accent: #943b24;
-  --secondary: #30584c;
-  --wash: #dfece4;
+  --court: color-mix(in srgb, #e3783b 28%, #f1f3f4);
+  --accent: #c23b22;
+  --secondary: #8b3519;
+  --wash: color-mix(in srgb, #cb5223 17%, #f1f3f4);
 }
 :root[data-court="australian-open"] {
   --paper: #f0f7fb;
