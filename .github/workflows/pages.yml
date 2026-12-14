@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - run: mkdir -p _site && cp index.html _site/ && cp -R assets pro-tour _site/
+      - run: mkdir -p _site && cp index.html academy.html _site/ && cp -R assets pro-tour modules data _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
