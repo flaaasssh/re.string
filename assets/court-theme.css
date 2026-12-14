@@ -22,26 +22,29 @@
   --wash: color-mix(in srgb, #cb5223 17%, #f1f3f4);
 }
 :root[data-court="australian-open"] {
-  --paper: #f0f7fb;
+  --paper: #e8f7ff;
   --card: #fcfeff;
   --ink: #142e43;
   --muted: #425e72;
-  --line: #cfdee8;
-  --court: #cae9fc;
+  --line: #bad8ea;
+  --court: color-mix(in srgb, #1e8fd5 27%, #e8f7ff);
   --accent: #005b85;
-  --secondary: #174a9a;
-  --wash: #e3ecfd;
+  --secondary: #235584;
+  --wash: color-mix(in srgb, #377db8 18%, #e8f7ff);
+  --court-edge: #377db8;
+  --court-mark: #1e8fd5;
 }
 :root[data-court="us-open"] {
-  --paper: #f2f5fb;
-  --card: #fcfdff;
-  --ink: #202c47;
-  --muted: #4c5870;
-  --line: #d3daeb;
-  --court: #d4e1fb;
-  --accent: #25479f;
-  --secondary: #825108;
-  --wash: #fbefce;
+  --paper: #f2f5f2;
+  --card: #fcfdfa;
+  --ink: #202c3c;
+  --muted: #4c5865;
+  --line: #d3dfd0;
+  --court: color-mix(in srgb, #3c638e 23%, #f2f5f2);
+  --accent: #3c638e;
+  --secondary: #405b35;
+  --wash: color-mix(in srgb, #6c935c 23%, #f2f5f2);
+  --court-mark: #6c935c;
 }
 body { background: var(--paper); color: var(--ink); }
 header { background: var(--paper); color: var(--ink); border-color: var(--line); flex-wrap: wrap; gap: 12px; }
@@ -85,4 +88,15 @@ th, tr:nth-child(even), tr:hover { background: var(--court); color: var(--ink); 
 @media (max-width: 800px) {
   .bag-grid { grid-template-columns: 1fr; }
   .court-lines { opacity: .48; }
+}
+
+:root[data-court="australian-open"] .bag-heading {
+  border: 1px solid var(--court-edge);
+}
+:root[data-court="australian-open"] .bag-grid .history-panel {
+  border-top-color: var(--court-mark);
+}
+
+:root[data-court="us-open"] .bag-grid .history-panel {
+  border-top-color: var(--court-mark);
 }
