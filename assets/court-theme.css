@@ -6,8 +6,8 @@
   --muted: #505e54;
   --line: #d7ded4;
   --court: #dfead9;
-  --accent: #28543e;
-  --secondary: #633b72;
+  --accent: #046a38;
+  --secondary: #582c83;
   --wash: #eee6f1;
 }
 :root[data-court="roland-garros"] {
