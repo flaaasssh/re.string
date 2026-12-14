@@ -1,0 +1,29 @@
+section.opening { padding-top: 0; }
+.opening .bag-heading { padding-block: clamp(42px, 7vw, 104px); }
+.opening .bag-heading p { max-width: 525px; line-height: 1.55; }
+.opening-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.opening-actions a:not(.cta) { color: var(--court-copy); text-underline-offset: 4px; }
+.opening-paths, .guide-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(225px, 100%), 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.opening-paths a, .guide-grid details {
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px;
+}
+.opening-paths a { text-decoration: none; }
+.opening-paths a:hover { border-color: var(--accent); }
+.opening-paths strong { display: block; margin-bottom: 5px; color: var(--accent); }
+.opening-paths span { color: var(--muted); font-size: 14px; }
+.guide-grid { align-items: start; }
+.guide-grid summary { font-weight: 700; }
+.guide-grid p { line-height: 1.5; }
+.guide-sources { margin-top: 20px; }
+.guide-sources li { margin-block: 8px; }
+#bag { padding-top: 32px; }
+#bag-title { margin-bottom: 8px; }

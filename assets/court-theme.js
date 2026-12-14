@@ -8,7 +8,7 @@
   const key = 'restring-court-theme';
   const label = document.createElement('label');
   label.className = 'court-picker';
-  label.textContent = 'Court colours';
+  label.textContent = 'Grand Slam';
   const select = document.createElement('select');
   for (const [id, name] of themes) select.add(new Option(name, id));
   try {
