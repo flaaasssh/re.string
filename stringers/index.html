@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find a tennis stringer | Re.string</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <style>
+    .directory { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr)); }
+    .directory article { display: flex; flex-direction: column; }
+    .directory p { margin: 8px 0; }
+    .directory small { display: block; margin: 5px 0; }
+    .directory a { align-self: flex-start; margin-top: auto; padding: 10px 0; }
+    .finder { display: flex; flex-wrap: wrap; gap: 14px; align-items: end; }
+    .finder label { display: grid; gap: 6px; }
+    .finder select { min-width: 160px; }
+  </style>
+</head>
+<body>
+  <header><b class="logo">re<span class="ball"></span>string</b><nav><a href="../">Home</a><a href="../modules/strings/">Strings</a><a href="../academy.html">Academy</a></nav></header>
+  <main>
+    <section>
+      <h1>Find a stringer<span class="accent">.</span></h1>
+      <p>Compare local tennis restringing services in Southwest London. Search by area or UK postcode district.</p>
+      <div class="finder">
+        <label for="where">Area or postcode<input id="where" type="search" placeholder="e.g. Earlsfield or SW18"></label>
+        <label for="service">Service<select id="service"><option value="">All services</option><option value="drop-off">Drop-off</option><option value="collection">Collection and delivery</option></select></label>
+      </div>
+      <p id="directory-status" role="status">Loading stringers…</p>
+      <div id="directory" class="directory"></div>
+    </section>
+  </main>
+  <script src="../assets/stringers.js"></script>
+</body>
+</html>
