@@ -13,13 +13,14 @@
   const mix = (a, b, amount) => a + (b - a) * amount;
   const smooth = value => value * value * (3 - 2 * value);
 
-  for (let i = -7; i <= 7; i++) {
-    const x = i * 12;
+  // Mains alternate about the centre, then crosses advance from head to throat.
+  for (let i = 0; i < 16; i++) {
+    const x = (Math.floor(i / 2) + .5) * 12 * (i % 2 === 0 ? -1 : 1);
     const span = 132 * Math.sqrt(1 - (x / 104) ** 2);
     strings.push([x, -span, x, span]);
   }
-  for (let i = -8; i <= 8; i++) {
-    const y = i * 14;
+  for (let i = -9; i <= 9; i++) {
+    const y = i * 13;
     const span = 104 * Math.sqrt(1 - (y / 132) ** 2);
     strings.push([-span, y, span, y]);
   }
@@ -98,6 +99,35 @@
     context.restore();
   }
 
+  function drawMount(opacity) {
+    context.save();
+    context.globalAlpha = opacity;
+    context.translate(231, 185);
+    context.rotate(.39);
+    context.strokeStyle = '#82948a';
+    context.fillStyle = '#24332e';
+    context.lineWidth = 6;
+    context.beginPath();
+    context.roundRect(-135, -158, 270, 316, 28);
+    context.fill();
+    context.stroke();
+    for (const [x, y] of [[0, -148], [0, 148], [-106, -84], [106, -84], [-106, 84], [106, 84]]) {
+      context.fillStyle = '#b5c2b8';
+      context.fillRect(x - 12, y - 6, 24, 12);
+    }
+    context.restore();
+  }
+
+  const captions = [
+    ['Measure and cut', 'Cut separate lengths for the mains and crosses from the same set. Check the measurements for your frame.'],
+    ['Mount the racket', 'Centre the frame on the machine, then bring the side supports into gentle contact.'],
+    ['String the mains', 'Start with the centre pair and alternate sides. Tension and clamp each main, follow the skip holes, then tie off both ends.'],
+    ['Weave the crosses', 'Work from head to throat. Alternate the over-under weave on each row, tension and clamp, then tie off the final cross.'],
+    ['Finish the racket', 'Trim the tails, release the clamps, unmount the frame and straighten the strings.']
+  ];
+  const stepTitle = scene.querySelector('[data-coil-step]');
+  const stepDetail = scene.querySelector('[data-coil-detail]');
+
   function draw(progress) {
     const ratio = Math.min(devicePixelRatio || 1, 2);
     const renderWidth = Math.round(canvas.clientWidth * ratio);
@@ -108,24 +138,37 @@
     }
     context.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
     context.clearRect(0, 0, width, height);
-    packet(smooth(clamp((progress - .11) / .47)));
+    const step = progress < .14 ? 0 : progress < .27 ? 1 : progress < .59 ? 2 : progress < .99 ? 3 : 4;
+    if (stepTitle.textContent !== captions[step][0]) {
+      stepTitle.textContent = captions[step][0];
+      stepDetail.textContent = captions[step][1];
+    }
+
+    packet(1 - .55 * smooth(clamp((progress - .08) / .15)));
+    drawMount(smooth(clamp((progress - .14) / .12)) * (1 - smooth(clamp((progress - .98) / .02))));
     drawRacket();
 
     strings.forEach(([x1, y1, x2, y2], index) => {
-      const move = smooth(clamp((progress - .035 - index * .009) / .67));
-      context.strokeStyle = index % 3 === 0 ? '#f5d687' : '#ffe9ac';
+      const main = index < 16;
+      const position = main ? index : index - 16;
+      const count = main ? 16 : 19;
+      const startTime = main ? .27 : .59;
+      const duration = main ? .26 : .35;
+      const move = smooth(clamp((progress - startTime - position * duration / count) / .065));
+      context.strokeStyle = main ? '#ffe9ac' : '#a9e3dc';
       context.lineWidth = 1.65;
       context.beginPath();
-      for (let step = 0; step <= segments; step++) {
-        const point = step / segments;
+      for (let sample = 0; sample <= segments; sample++) {
+        const point = sample / segments;
         const [x, y] = racketPoint(mix(x1, x2, point), mix(y1, y2, point));
-        const fraction = (index + point) / strings.length;
-        const angle = fraction * Math.PI * 18 - Math.PI / 2;
-        const radius = mix(85, 30, fraction);
+        const fraction = (position + point) / count;
+        const separate = smooth(clamp(progress / .13));
+        const angle = fraction * Math.PI * 9 - Math.PI / 2 + (main ? 0 : Math.PI * 9 * (1 - separate));
+        const radius = mix(main ? 82 : 58, main ? 61 : 33, fraction);
         const sweep = Math.sin(move * Math.PI) * Math.sin(point * Math.PI);
-        const newX = mix(x, 546 + radius * Math.cos(angle), move) + sweep * 21;
-        const newY = mix(y, 228 + radius * Math.sin(angle), move) - sweep * 65;
-        if (step === 0) context.moveTo(newX, newY);
+        const newX = mix(546 + radius * Math.cos(angle), x, move) - sweep * 18;
+        const newY = mix(228 + radius * Math.sin(angle), y, move) - sweep * 60;
+        if (sample === 0) context.moveTo(newX, newY);
         else context.lineTo(newX, newY);
       }
       context.stroke();
