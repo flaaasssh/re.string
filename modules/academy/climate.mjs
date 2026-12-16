@@ -34,12 +34,12 @@ function refresh(changeSpan=false) {
 }
 function renderFinder(){
  const c=current(),p=profile();
- const order=materialOrder(c,p.goal,p.level);
+ const order=materialOrder(c,p.goal,p.level,p.feel);
  $('family-picks').replaceChildren(...order.slice(0,3).map(f=>el('span',f,'family-chip')));
  $('trial-advice').replaceChildren(...trialAdvice(c,p.goal,p.level,p.feel).map(t=>el('li',t)));
  const box=$('shortlist');
  if(catalogueState!=='ready'){box.replaceChildren(el('p',catalogueState==='loading'?'Loading catalogue…':'Catalogue unavailable. Material guidance and measured test samples still work.'));return}
- const picks=shortlist(models,c,p.goal,p.level);
+ const picks=shortlist(models,c,p.goal,p.level,p.feel);
  box.replaceChildren(...picks.map(m=>{
   const f=familyText(m.material,c),b=el('button','Investigate '+m.model);
   b.type='button';b.onclick=()=>{activeModel=m.id;$('model-search').value='';$('model-family').value='';filterModels();$('model').focus();};

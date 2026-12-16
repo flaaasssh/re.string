@@ -17,7 +17,7 @@ const {chromium}=require('playwright');
    assert.ok(parseFloat(await page.locator('#density').textContent())<1.1);
    await page.selectOption('#goal','comfort');await page.selectOption('#player-level','beginner');
    assert.equal(await page.locator('#family-picks span').first().textContent(),'Multifilament');
-   await page.check('#wet');assert.ok(await page.locator('#moisture').textContent().then(t=>t.includes('Wet exposure')));
+   await page.check('#wet');assert.ok(await page.locator('#moisture').textContent().then(t=>t.includes('Wet exposure')));assert.equal(await page.locator('#family-picks span').count(),2);
    await page.fill('#model-search','4G Rough');await page.selectOption('#model','luxilon-4g-rough');
    assert.ok(await page.locator('#model-detail').textContent().then(t=>t.includes('-5%')&&t.includes('Name-level')));
    await page.selectOption('#span','0-20');
@@ -32,6 +32,7 @@ const {chromium}=require('playwright');
    assert.deepEqual(errors,[]);await page.close();
   }
   const productPage=await browser.newPage();
+  await productPage.route('**/*',r=>!r.request().url().startsWith(base)&&r.request().resourceType()==='image'?r.abort():r.continue());
   await productPage.goto(base+'/modules/strings/');
   await productPage.waitForFunction(()=>document.querySelector('#coverage').textContent.includes('models'));
   await productPage.fill('#q','4G Rough');

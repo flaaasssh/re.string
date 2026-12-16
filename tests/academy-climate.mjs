@@ -23,6 +23,9 @@ assert.ok(conditions({...reference,wet:true}).moisture.includes('Wet exposure'))
 assert.ok(conditions({...reference,rh:90}).moisture.includes('Humid air'));
 assert.ok(!conditions({...reference,rh:90}).moisture.startsWith('Wet exposure'));
 assert.equal(materialOrder({...reference,rh:90},'comfort','beginner').at(-1),'Natural gut');
+assert.ok(!materialOrder({...reference,wet:true},'comfort','beginner').includes('Natural gut'));
+assert.ok(!materialOrder(reference,'spin','beginner').includes('Polyester'));
+assert.ok(!materialOrder(reference,'control','advanced','firm').includes('Polyester'));
 assert.ok(trialAdvice(reference,'balanced','club','fine').at(-1).includes('No automatic kg/lb'));
 assert.ok(presets.length>=16);
 assert.equal(shortlist([],reference,'balanced','club').length,0);

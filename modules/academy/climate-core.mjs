@@ -21,14 +21,15 @@ export function conditions(c) {
  return {delta,heat,cold,humid,high,thermal,moisture,altitude,flight,storage,venue,wind};
 }
 // Educational trial order, not test-derived products or climate ratings.
-export function materialOrder(c,goal,level) {
+export function materialOrder(c,goal,level,feel='fine') {
  const k=conditions(c);let order;
- if(level==='beginner'||goal==='comfort')order=['Multifilament','Synthetic gut','Natural gut','Polyester'];
+ if(level==='beginner'||goal==='comfort'||feel==='firm')order=['Multifilament','Synthetic gut','Natural gut'];
  else if(goal==='power')order=['Multifilament','Natural gut','Synthetic gut','Polyester'];
  else if(['control','spin','durability'].includes(goal))order=['Polyester','Synthetic gut','Multifilament','Natural gut'];
  else order=['Synthetic gut','Multifilament','Natural gut','Polyester'];
  if(k.cold && goal!=='durability' && goal!=='spin' && order[0]==='Polyester')order=['Synthetic gut','Multifilament','Polyester','Natural gut'];
- if(k.humid||c.wet)order=order.filter(x=>x!=='Natural gut').concat('Natural gut');
+ if(c.wet)order=order.filter(x=>x!=='Natural gut');
+ else if(k.humid&&order.includes('Natural gut'))order=order.filter(x=>x!=='Natural gut').concat('Natural gut');
  return order;
 }
 export function trialAdvice(c,goal,level,feel) {
@@ -42,8 +43,8 @@ export function sampleRows(span,filter='all'){
  });
 }
 export const linkedSamples=id=>samples.filter(s=>s.modelId===id);
-export function shortlist(models,c,goal,level) {
- const order=materialOrder(c,goal,level),result=[];
+export function shortlist(models,c,goal,level,feel='fine') {
+ const order=materialOrder(c,goal,level,feel),result=[];
  for(const f of order.slice(0,3)){
   const eligible=models.filter(m=>m.material===f).sort((a,b)=>Number(b.gaugeVerification==='manufacturer')-Number(a.gaugeVerification==='manufacturer')||a.brand.localeCompare(b.brand)||a.model.localeCompare(b.model));
   if(eligible[0])result.push(eligible[0]);
