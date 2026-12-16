@@ -162,3 +162,11 @@ header { border-bottom: 3px solid var(--surface); }
 @media (max-width: 800px) {
   .court-lines { opacity: .27; }
 }
+
+@keyframes logo-ball-bounce {
+  0%, 100% { transform: translateY(0) scale(1.16, .84); animation-timing-function: cubic-bezier(.18, .65, .45, 1); }
+  50% { transform: translateY(-8px) scale(1); animation-timing-function: cubic-bezier(.55, 0, .82, .35); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .logo .ball { animation: logo-ball-bounce .85s infinite; transform-origin: center bottom; }
+}
