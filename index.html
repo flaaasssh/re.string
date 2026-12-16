@@ -1,34 +1,45 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Re.string — Tennis strings, setups and restring history</title><meta name="description" content="Find a tennis string to try, compare pro setups and keep a restring history for every racket."><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/court-theme.css"><link rel="stylesheet" href="assets/opening.css"><script src="assets/court-theme.js" defer></script><link rel="stylesheet" href="assets/string-coil.css"><script src="assets/string-coil.js?v=simultaneous-weave" defer></script><header><b class="logo">re<span class="ball"></span>string</b><nav><a href="#tour">Pro tour</a><a href="modules/strings/">Strings</a><a href="academy.html">Academy</a><a href="#lab">Lab</a><a href="#locker">My locker</a><a href="stringers/">Stringers</a></nav></header><main>
-<section class="opening" aria-labelledby="opening-title">
-  <div class="bag-heading">
-    <div class="bag-heading-copy">
-      <h1 id="opening-title">Find the strings<br>that fit your game.</h1>
-      <p>More depth, a firmer response or a softer feel? Start with what you want to change. Find a string to try, then keep a record of how it plays in your racket.</p>
-      <div class="opening-actions">
-        <a class="cta" href="#setup">Find my setup →</a>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Re.string — Tennis strings, setups and restring history</title><meta name="description" content="Find a tennis string to try, compare pro setups and keep a restring history for every racket."><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/court-theme.css"><link rel="stylesheet" href="assets/opening.css"><script src="assets/court-theme.js" defer></script><link rel="stylesheet" href="assets/string-coil.css"><script src="assets/string-coil.js?v=simultaneous-weave" defer></script><link rel="stylesheet" href="assets/editorial.css?v=journey"><header><b class="logo">re<span class="ball"></span>string</b><nav><a href="#tour">Pro tour</a><a href="modules/strings/">Strings</a><a href="academy.html">Academy</a><a href="#lab">Lab</a><a href="#locker">My locker</a><a href="stringers/">Stringers</a></nav></header><main class="editorial-home">
+<section class="opening editorial-opening" aria-labelledby="opening-title">
+  <div class="editorial-intro">
+    <div class="editorial-copy">
+      <h1 id="opening-title">Your next<br><em>restring.</em></h1>
+      <p>Find a string for the way you play. Compare it with tour setups, then save what worked so your next restring starts from experience.</p>
+      <div class="editorial-actions">
+        <a class="cta" href="#setup">Find my setup <span aria-hidden="true">↗</span></a>
         <a href="#bag">Open my racket bag</a>
       </div>
     </div>
-    <div class="court-lines" aria-hidden="true"></div>
+    <figure class="editorial-photo">
+      <img src="https://cdn-mdb.head.com/CDN3/D/231105/4/683x911/gravity-pro-2025.webp" alt="Close-up of the HEAD Gravity Pro frame and strings" width="683" height="911" fetchpriority="high">
+      <figcaption><a href="https://www.head.com/en_GB/product/gravity-pro-2025-231105">HEAD Gravity Pro 2025</a></figcaption>
+    </figure>
   </div>
-  <div class="opening-paths">
-    <a href="modules/strings/"><strong>Compare strings</strong><span>Filter by material, gauge and colour.</span></a>
-    <a href="#tour"><strong>See what the pros use</strong><span>Compare their reported mains and crosses with yours.</span></a>
-    <a href="stringers/"><strong>Find a stringer</strong><span>Browse local services and arrange your next restring.</span></a>
-  </div>
+  <nav class="journey-links" aria-label="Restring journey">
+    <a href="#setup"><strong>Find a setup</strong><span>Start with how you want it to feel <b aria-hidden="true">→</b></span></a>
+    <a href="#tour"><strong>Compare with the pros</strong><span>See sourced tour setups <b aria-hidden="true">→</b></span></a>
+    <a href="#locker"><strong>Log your restring</strong><span>Keep the details of each racket <b aria-hidden="true">→</b></span></a>
+  </nav>
 </section>
-<section id="string-coil" class="string-coil" aria-labelledby="coil-title">
-  <div class="coil-stage">
-    <div>
-      <h2 id="coil-title">From packet to racket</h2>
-      <p>Scroll to see the mains and crosses fill together on the HEAD Gravity Pro 2025.</p>
-      <strong data-coil-step>One continuous string</strong>
-      <p data-coil-detail>Scroll to watch the string bed take shape.</p>
-      <a href="https://www.head.com/en_GB/product/gravity-pro-2025-231105">HEAD Gravity Pro 2025 · Product image and specs</a>
-      <p><a href="https://www.youtube.com/watch?v=zilJz8Mbc0M">Watch Tennisrally’s full stringing video →</a></p>
-    </div>
-    <canvas role="img" aria-label="The official HEAD Gravity Pro 2025 frame photo with the mains and crosses animating together."></canvas>
+<section class="hero setup-hero" aria-labelledby="headline">
+  <div>
+    <h2 id="headline">What do you want<br><em>from your strings?</em></h2>
+    <p>Pick one thing to change. Try a setup, play a session, then log how it felt.</p>
+    <a class="hero-link" href="modules/strings/">Browse the string catalogue →</a>
   </div>
+  <form id="setup" class="setup-card">
+    <h2>Build your setup</h2>
+    <label>What do you want more of?
+      <select name="goal"><option>Comfort</option><option>Control</option><option>Spin</option><option>Power</option><option>Durability</option></select>
+    </label>
+    <label>Current string material
+      <select name="material"><option value="">Unsure or first setup</option><option>Polyester</option><option>Multifilament</option><option>Natural gut</option><option>Synthetic gut</option><option>Hybrid</option></select>
+    </label>
+    <label>Current tension in kg (optional)
+      <input name="reference" type="number" min="5" max="40" step="0.1" inputmode="decimal" placeholder="e.g. 23">
+    </label>
+    <button type="submit">Find a string →</button>
+    <div id="setup-result" aria-live="polite"></div>
+  </form>
 </section>
 <section id="string-guide" aria-labelledby="guide-title">
   <div class="section-heading">
@@ -50,12 +61,38 @@
     </ul>
   </details>
 </section>
+<section id="tour">
+  <div class="section-heading">
+    <div><h2>Pro Tour</h2><p>Explore ATP, WTA, legends and UTR Pro Tennis Tour players. Open a player to see their ranking and setup sources.</p></div>
+    <a class="hero-link" href="pro-tour/">Full player directory →</a>
+  </div>
+  <div class="tour-filters">
+    <label>Player<input id="search" type="search" placeholder="Search by name"></label>
+    <label>Tour<select id="tourFilter"><option value="">All tours</option><option>ATP</option><option>WTA</option><option>Legends</option><option value="UTR PTT">UTR Pro Tennis Tour</option></select></label>
+    <label class="checkbox"><input id="known" type="checkbox" checked> Documented setups only</label>
+  </div>
+  <p id="count" role="status">Loading players…</p>
+  <div class="tour-grid" id="rows"></div>
+</section>
+<section id="string-coil" class="string-coil" aria-labelledby="coil-title">
+  <div class="coil-stage">
+    <div>
+      <h2 id="coil-title">From packet to racket</h2>
+      <p>Scroll to see the mains and crosses fill together on the HEAD Gravity Pro 2025.</p>
+      <strong data-coil-step>One continuous string</strong>
+      <p data-coil-detail>Scroll to watch the string bed take shape.</p>
+      <a href="https://www.head.com/en_GB/product/gravity-pro-2025-231105">HEAD Gravity Pro 2025 · Product image and specs</a>
+      <p><a href="https://www.youtube.com/watch?v=zilJz8Mbc0M">Watch Tennisrally’s full stringing video →</a></p>
+      <a class="animation-skip" href="#bag">Skip to your racket bag ↓</a>
+    </div>
+    <canvas role="img" aria-label="The official HEAD Gravity Pro 2025 frame photo with the mains and crosses animating together."></canvas>
+  </div>
+</section>
 <section id="bag" aria-labelledby="bag-title">
-  <div class="bag-heading">
-    <div class="bag-heading-copy"><h2 id="bag-title">Your racket bag<span class="accent">.</span></h2>
+  <div class="section-heading bag-summary">
+    <div><h2 id="bag-title">Your racket bag<span class="accent">.</span></h2>
     <p>See what’s strung, what’s due and who did the job.</p>
     <a class="cta" href="#locker">Log a restring →</a></div>
-    <div class="court-lines" aria-hidden="true"></div>
   </div>
   <p id="bag-example-label" class="example-label" hidden>Example racket bag</p>
   <div id="bag-example" class="bag-grid" hidden>
@@ -78,41 +115,7 @@
     <article class="stringer-panel"><h3>Your stringers</h3><div id="bag-stringers"></div><a href="stringers/">Find a local stringer →</a></article>
   </div>
 </section>
-<section class="hero setup-hero" aria-labelledby="headline">
-  <div>
-    <h2 id="headline">Find your<br><span class="accent">string setup.</span></h2>
-    <p>Choose a priority and get a starting point to try on court.</p>
-    <a class="hero-link" href="#locker">Open My Locker ↓</a>
-  </div>
-  <form id="setup" class="setup-card">
-    <h2>Build your setup</h2>
-    <label>What do you want more of?
-      <select name="goal"><option>Comfort</option><option>Control</option><option>Spin</option><option>Power</option><option>Durability</option></select>
-    </label>
-    <label>Current string material
-      <select name="material"><option value="">Unsure or first setup</option><option>Polyester</option><option>Multifilament</option><option>Natural gut</option><option>Synthetic gut</option><option>Hybrid</option></select>
-    </label>
-    <label>Current tension in kg (optional)
-      <input name="reference" type="number" min="5" max="40" step="0.1" inputmode="decimal" placeholder="e.g. 23">
-    </label>
-    <button type="submit">Find a string →</button>
-    <div id="setup-result" aria-live="polite"></div>
-  </form>
-</section>
-<section id="tour">
-  <div class="section-heading">
-    <div><h2>Pro Tour</h2><p>Explore ATP, WTA, legends and UTR Pro Tennis Tour players. Open a player to see their ranking and setup sources.</p></div>
-    <a class="hero-link" href="pro-tour/">Full player directory →</a>
-  </div>
-  <div class="tour-filters">
-    <label>Player<input id="search" type="search" placeholder="Search by name"></label>
-    <label>Tour<select id="tourFilter"><option value="">All tours</option><option>ATP</option><option>WTA</option><option>Legends</option><option value="UTR PTT">UTR Pro Tennis Tour</option></select></label>
-    <label class="checkbox"><input id="known" type="checkbox" checked> Documented setups only</label>
-  </div>
-  <p id="count" role="status">Loading players…</p>
-  <div class="tour-grid" id="rows"></div>
-</section>
-<section id="strings"><h2>String database</h2><p><a href="modules/strings/">Browse and compare the full string catalogue →</a></p><div class="grid" id="catalog"></div></section><section id="lab"><h2>Tension lab</h2><article><label for="tension">Reference tension</label><h2 id="reading"></h2><input id="tension" type="range" min="10" max="35" step=".5" value="23"><p id="guide"></p><small>General guidance, not measured string-bed stiffness. Follow racket manufacturer limits.</small></article></section><section id="locker">
+<section id="locker">
   <h2>My Locker</h2><p>Log a restring. Your history is saved on this browser.</p>
   <form id="job" class="locker-form">
     <label>Racket name<input name="racket" maxlength="100" placeholder="e.g. Match racket" required></label>
@@ -128,4 +131,7 @@
     <button type="submit">Save restring</button>
   </form>
   <p id="job-status" role="status"></p><div id="jobs"></div>
-</section><section><h2 id="stringers">Professional stringers</h2><p><a href="stringers/">Find a local tennis stringer →</a></p><h2 id="academy">Stringing Academy</h2><p><a href="academy.html">Open lessons and knowledge checks →</a></p><div class="grid"><article><h3>Polyester</h3>Typically firmer, suited to players seeking control and spin.</article><article><h3>Multifilament</h3>Typically softer, with more comfort and power.</article><article><h3>Natural gut</h3>Elastic, comfortable and generally excellent tension retention.</article><article><h3>Hybrids</h3>Different mains and crosses combine material characteristics.</article></div></section></main><footer>re.string — Independent tennis equipment intelligence. Data coverage is evolving.</footer><script src="assets/data.js"></script><script src="assets/site.js"></script><script src="assets/locker.js"></script><script src="assets/setup.js"></script><script src="assets/tour.js"></script></html>
+</section><section class="editorial-resources">
+  <div id="stringers"><h2>Find a stringer</h2><p>Look up local restringing services by area or postcode.</p><a href="stringers/">Open the directory →</a></div>
+  <div id="academy"><h2>Stringing Academy</h2><p>Get to grips with materials, tension and hybrids.</p><a href="academy.html">Browse lessons →</a></div>
+</section><section id="strings"><h2>String database</h2><p><a href="modules/strings/">Browse and compare the full string catalogue →</a></p><div class="grid" id="catalog"></div></section><section id="lab"><h2>Tension lab</h2><article><label for="tension">Reference tension</label><h2 id="reading"></h2><input id="tension" type="range" min="10" max="35" step=".5" value="23"><p id="guide"></p><small>General guidance, not measured string-bed stiffness. Follow racket manufacturer limits.</small></article></section></main><footer>re.string — Independent tennis equipment intelligence. Data coverage is evolving.</footer><script src="assets/data.js"></script><script src="assets/site.js"></script><script src="assets/locker.js"></script><script src="assets/setup.js"></script><script src="assets/tour.js"></script></html>

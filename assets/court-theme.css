@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap');
 :root {
   color-scheme: light;
   --paper: #f7f5ef;
@@ -201,3 +202,6 @@ body > header .logo { white-space: nowrap; }
   }
   body > header nav a { padding: 6px 4px; font-size: 12px; }
 }
+
+body { font-family: "DM Sans", system-ui, sans-serif; }
+main h1, main h2 { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; letter-spacing: -.028em; }
