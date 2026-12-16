@@ -35,23 +35,23 @@
     return points;
   }
 
-  function mainHalf(side) {
-    return threadRoute(Array.from({length: 8}, (_, index) => {
-      const x = (index + .5) * 12 * side;
-      const span = 132 * Math.sqrt(1 - (x / 104) ** 2);
-      const direction = index % 2 ? -1 : 1;
-      return [[x, span * direction], [x, -span * direction]];
-    }));
-  }
-
-  const leftMains = mainHalf(-1);
-  const rightMains = mainHalf(1);
+  const mains = threadRoute(Array.from({length: 16}, (_, index) => {
+    const x = (index - 7.5) * 12;
+    const span = 132 * Math.sqrt(1 - (x / 104) ** 2);
+    const direction = index % 2 ? 1 : -1;
+    return [[x, span * direction], [x, -span * direction]];
+  }));
   const crosses = threadRoute(Array.from({length: 19}, (_, index) => {
     const y = (index - 9) * 13;
     const span = 104 * Math.sqrt(1 - (y / 132) ** 2);
     const direction = index % 2 ? -1 : 1;
-    return [[-span * direction, y], [span * direction, y]];
+    return [[span * direction, y], [-span * direction, y]];
   }));
+  const route = [
+    ...mains,
+    {x: 104, y: -102}, {x: 121, y: -81}, {x: 113, y: -68},
+    ...crosses
+  ].map(point => racketPoint(point.x, point.y));
 
   function racketPoint(x, y) {
     const angle = .39;
@@ -147,11 +147,11 @@
   }
 
   const captions = [
-    ['Measure and cut', 'Measure two continuous lengths from the set. Gold is for the mains and teal is for the crosses.'],
-    ['Mount the racket', 'Centre the frame on the machine, then bring the side supports into gentle contact.'],
-    ['String the mains', 'Start in the centre. The two ends of the same gold string alternate through top and bottom grommets as they work outward.'],
-    ['Weave the crosses', 'One teal string runs left and right through the side grommets, weaving over and under the mains from head to throat.'],
-    ['Finish the racket', 'Trim the tails, release the clamps, unmount the frame and straighten the strings.']
+    ['One continuous string', 'Follow the free end as it feeds from the coil and through the frame.'],
+    ['Thread the mains', 'The same strand passes up and down through successive grommets.'],
+    ['Turn into the crosses', 'Follow the strand as it turns around the outside of the frame.'],
+    ['Weave the crosses', 'The free end moves side to side, row by row, from the head to the throat.'],
+    ['Finish the racket', 'The entire string bed is now connected by one strand.']
   ];
   const stepTitle = scene.querySelector('[data-coil-step]');
   const stepDetail = scene.querySelector('[data-coil-detail]');
@@ -166,7 +166,7 @@
     }
     context.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
     context.clearRect(0, 0, width, height);
-    const step = progress < .14 ? 0 : progress < .27 ? 1 : progress < .59 ? 2 : progress < .99 ? 3 : 4;
+    const step = progress < .17 ? 0 : progress < .515 ? 1 : progress < .54 ? 2 : progress < .99 ? 3 : 4;
     if (stepTitle.textContent !== captions[step][0]) {
       stepTitle.textContent = captions[step][0];
       stepDetail.textContent = captions[step][1];
@@ -176,56 +176,48 @@
     drawMount(smooth(clamp((progress - .14) / .12)) * (1 - smooth(clamp((progress - .98) / .02))));
     drawRacket();
 
-    function pointOnStrand(point, fraction, angle, radius, startTime) {
-      const move = smooth(clamp((progress - startTime) / .088));
-      const [x, y] = racketPoint(point.x, point.y);
-      const bow = Math.sin(move * Math.PI) * Math.sin(fraction * Math.PI);
-      return [
-        mix(546 + radius * Math.cos(angle), x, move),
-        mix(228 + radius * Math.sin(angle), y, move) - bow * 45
-      ];
+    const travel = clamp((progress - .17) / .82);
+    const position = travel * (route.length - 1);
+    const index = Math.floor(position);
+    const [x, y] = route[index];
+    const [nextX, nextY] = route[Math.min(index + 1, route.length - 1)];
+    const lead = smooth(clamp((progress - .08) / .09));
+    const coilStart = [546, 148];
+    const tip = [mix(coilStart[0], mix(x, nextX, position - index), lead),
+      mix(coilStart[1], mix(y, nextY, position - index), lead)];
+
+    // A single stroke joins the installed path, the moving end and the remaining coil.
+    context.beginPath();
+    if (lead === 1) {
+      context.moveTo(...route[0]);
+      for (let point = 1; point <= index; point++) context.lineTo(...route[point]);
+      context.lineTo(...tip);
+    } else {
+      context.moveTo(...tip);
     }
-
-    function mainsHalf(route, side) {
-      return route.map((point, index) => {
-        const fraction = index / (route.length - 1);
-        return pointOnStrand(point, fraction, -Math.PI / 2 + side * fraction * Math.PI * 4.5,
-          72 + side * 10 * fraction, .27 + point.pass * .026 + (side > 0 ? .012 : 0));
-      });
-    }
-
-    function strokeStrand(points, colour) {
-      context.beginPath();
-      context.moveTo(...points[0]);
-      for (const point of points.slice(1)) context.lineTo(...point);
-      context.strokeStyle = colour;
-      context.lineWidth = 2.2;
-      context.lineCap = 'round';
-      context.lineJoin = 'round';
-      context.stroke();
-    }
-
-    const mainLeft = mainsHalf(leftMains, -1);
-    const mainRight = mainsHalf(rightMains, 1);
-    const centreBridge = pointOnStrand({x: 0, y: 146}, 0, -Math.PI / 2, 72, .27);
-    strokeStrand([...mainLeft.reverse(), centreBridge, ...mainRight], '#ffe9ac');
-    strokeStrand(crosses.map((point, index) => {
-      const fraction = index / (crosses.length - 1);
-      return pointOnStrand(point, fraction, fraction * Math.PI * 9 - Math.PI / 2,
-        mix(57, 27, fraction), .59 + point.pass * .016);
-    }), '#a9e3dc');
-
-    // Show the main above the cross at alternating intersections once seated.
-    for (let row = 0; row < 19; row++) {
-      if (progress < .678 + (row + 1) * .016) break;
-      const y = (row - 9) * 13;
-      const span = 104 * Math.sqrt(1 - (y / 132) ** 2);
-      for (let column = row % 2; column < 16; column += 2) {
-        const x = (column - 7.5) * 12;
-        if (Math.abs(x) < span - 2) {
-          strokeStrand([racketPoint(x, y - 2), racketPoint(x, y + 2)], '#ffe9ac');
-        }
+    if (travel < 1) {
+      const loose = smooth(clamp((1 - travel) / .08));
+      const join = [mix(tip[0], coilStart[0], loose), mix(tip[1], coilStart[1], loose)];
+      context.quadraticCurveTo(mix(tip[0], join[0], .55), Math.min(tip[1], join[1]) - 24 * loose, ...join);
+      const samples = Math.ceil(280 * (1 - travel));
+      for (let point = 1; point <= samples; point++) {
+        const fraction = point / 280;
+        const angle = -Math.PI / 2 + fraction * Math.PI * 12;
+        const radius = mix(80, 27, fraction);
+        context.lineTo(mix(tip[0], 546 + radius * Math.cos(angle), loose),
+          mix(tip[1], 228 + radius * Math.sin(angle), loose));
       }
+    }
+    context.strokeStyle = '#ffe9ac';
+    context.lineWidth = 2.4;
+    context.lineCap = 'round';
+    context.lineJoin = 'round';
+    context.stroke();
+    if (travel < 1 && lead > 0) {
+      context.fillStyle = '#fff8dc';
+      context.beginPath();
+      context.arc(...tip, 3.6, 0, Math.PI * 2);
+      context.fill();
     }
   }
 
