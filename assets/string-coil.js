@@ -53,98 +53,66 @@
     ...crosses.map(point => ({...point, z: 1.6 + 1.2 * Math.cos(Math.PI * ((point.x + 91.8) / 10.8 + Math.floor(point.pass)))}))
   ];
 
-  let yaw = -.55;
-  let pitch = .12;
-  function project(x, y, z = 0) {
-    const horizontal = x * Math.cos(yaw) + z * Math.sin(yaw);
-    const depth = z * Math.cos(yaw) - x * Math.sin(yaw);
-    const vertical = y * Math.cos(pitch) - depth * Math.sin(pitch);
-    const cameraDepth = y * Math.sin(pitch) + depth * Math.cos(pitch);
-    const scale = 680 / (680 - cameraDepth);
-    const roll = .32;
-    return [
-      245 + (horizontal * Math.cos(roll) - vertical * Math.sin(roll)) * scale,
-      165 + (horizontal * Math.sin(roll) + vertical * Math.cos(roll)) * scale,
-      cameraDepth
-    ];
+  const photo = new Image();
+  const officialImage = 'https://cdn-mdb.head.com/CDN3/D/231105/3/683x911/gravity-pro-2025.webp';
+  const frameOutline = new Path2D(
+    'M342 69 C429 69 497 150 497 250 C497 328 456 387 414 439 ' +
+    'C388 480 363 542 359 609 L365 792 Q365 812 372 827 Q373 842 354 842 ' +
+    'L331 842 Q314 842 317 826 Q324 808 323 790 L325 613 ' +
+    'C321 553 296 489 269 444 C219 385 186 327 186 250 ' +
+    'C186 151 254 69 342 69 Z ' +
+    'M342 87 C420 87 482 157 482 250 C482 325 446 384 404 425 ' +
+    'C381 442 360 445 342 445 C319 445 299 439 279 425 ' +
+    'C232 380 201 324 201 250 C201 156 263 87 342 87 Z ' +
+    'M290 451 C318 465 366 465 394 451 C371 501 352 551 349 592 ' +
+    'Q342 601 335 593 C328 544 311 492 290 451 Z'
+  );
+  let yaw = -.24;
+  const roll = .29;
+  const left = 251;
+  const top = 142;
+  const photoScale = .51;
+  const photoCentreX = 342;
+  const photoCentreY = 266;
+
+  function project(x, y, depth = 0) {
+    const horizontal = (x * Math.cos(yaw) + depth * Math.sin(yaw)) * .69;
+    const vertical = y * .71;
+    return [left + horizontal * Math.cos(roll) - vertical * Math.sin(roll),
+      top + horizontal * Math.sin(roll) + vertical * Math.cos(roll)];
   }
 
-  const hoop = Array.from({length: 97}, (_, i) => {
-    const angle = i / 96 * Math.PI * 2;
-    return [111 * Math.cos(angle), 139 * Math.sin(angle)];
-  });
-
-  function polygon(points, fill) {
+  function frameLine(points, depth, width, colour) {
     context.beginPath();
-    context.moveTo(points[0][0], points[0][1]);
-    for (const [x, y] of points.slice(1)) context.lineTo(x, y);
-    context.closePath();
-    context.fillStyle = fill;
-    context.fill();
-  }
-
-  function frameLine(points, z, width, colour) {
-    context.beginPath();
-    const first = project(...points[0], z);
-    context.moveTo(first[0], first[1]);
-    for (const point of points.slice(1)) {
-      const [x, y] = project(...point, z);
-      context.lineTo(x, y);
+    for (const [index, point] of points.entries()) {
+      const [x, y] = project(...point, depth);
+      if (index === 0) context.moveTo(x, y);
+      else context.lineTo(x, y);
     }
     context.lineWidth = width;
     context.strokeStyle = colour;
     context.stroke();
   }
 
+  function polygon(points, fill) {
+    context.beginPath();
+    context.moveTo(...points[0]);
+    for (const point of points.slice(1)) context.lineTo(...point);
+    context.closePath();
+    context.fillStyle = fill;
+    context.fill();
+  }
+
   function drawRacket() {
+    if (!photo.complete || !photo.naturalWidth) return;
     context.save();
-    context.lineCap = 'round';
-    context.lineJoin = 'round';
-
-    const shaft = [[-57, 117], [-41, 143], [-23, 167], [-7, 202], [7, 202], [23, 167], [41, 143], [57, 117]];
-    for (let depth = -10; depth <= 10; depth += 2) {
-      frameLine(shaft, depth, 13, depth < 7 ? '#15131a' : '#3e2c53');
-      frameLine([[0, 193], [0, 260]], depth, 25, depth < 7 ? '#393532' : '#eee8df');
-    }
-    frameLine([[-12, 260], [12, 260]], 11, 5, '#202026');
-    for (let y = 201; y < 257; y += 6) {
-      frameLine([[-10, y], [10, y + 4]], 12, 1, '#a7a095');
-    }
-
-    // Extrude the cross-section around the hoop and paint the mesh back to front.
-    const rings = hoop.map(([x, y]) => Array.from({length: 10}, (_, i) => {
-      const angle = i / 10 * Math.PI * 2;
-      const bevel = 1 + Math.cos(angle) * .072;
-      return project(x * bevel, y * bevel, 12 * Math.sin(angle));
-    }));
-    const faces = [];
-    for (let i = 1; i < rings.length; i++) {
-      for (let j = 0; j < rings[i].length; j++) {
-        const next = (j + 1) % rings[i].length;
-        const vertices = [rings[i - 1][j], rings[i][j], rings[i][next], rings[i - 1][next]];
-        const purple = i > 53 && i < 90;
-        const light = 8 + Math.round(15 * (1 + Math.sin(j * Math.PI / 5 + i / 17)));
-        faces.push({vertices, depth: vertices.reduce((sum, point) => sum + point[2], 0) / 4,
-          colour: purple ? `rgb(${light + 39}, ${light + 13}, ${light + 58})` :
-            `rgb(${light}, ${light - 2}, ${light + 6})`});
-      }
-    }
-    faces.sort((a, b) => a.depth - b.depth);
-    for (const face of faces) polygon(face.vertices, face.colour);
-
-    frameLine(hoop, 12.5, 1.25, '#b29abe');
-    for (let i = 0; i < hoop.length - 1; i += 2) {
-      const [x, y] = project(hoop[i][0] * .966, hoop[i][1] * .966, 9);
-      context.beginPath();
-      context.ellipse(x, y, 2.15, 1.45, 0, 0, 2 * Math.PI);
-      context.fillStyle = '#100e14';
-      context.fill();
-    }
-
-    const [labelX, labelY] = project(-7, 185, 13);
-    context.fillStyle = '#ded0e7';
-    context.font = 'bold 10px system-ui';
-    context.fillText('HEAD', labelX - 12, labelY);
+    context.translate(left, top);
+    context.rotate(roll);
+    context.scale(photoScale * Math.cos(yaw), photoScale);
+    context.translate(-photoCentreX, -photoCentreY);
+    // Keep the photo's frame and grip. The live string path fills the open hoop.
+    context.clip(frameOutline, 'evenodd');
+    context.drawImage(photo, 0, 0, 683, 911);
     context.restore();
   }
 
@@ -192,10 +160,10 @@
 
   const captions = [
     ['One continuous string', 'Follow the free end as it feeds from the coil and through the frame.'],
-    ['Thread the mains', 'The same strand passes up and down through successive grommets.'],
+    ['Thread the mains', 'Feed through a grommet, pull tension, then clamp before starting the next main.'],
     ['Turn into the crosses', 'Follow the strand as it turns around the outside of the frame.'],
-    ['Weave the crosses', 'The free end moves side to side, row by row, from the head to the throat.'],
-    ['Finish the racket', 'The entire string bed is now connected by one strand.']
+    ['Weave the crosses', 'Weave across the mains, pull tension and clamp. Reverse the weave on the next row.'],
+    ['Finish the racket', 'The string bed is complete. In the video, the stringer ties off, trims the tail and releases the frame.']
   ];
   const stepTitle = scene.querySelector('[data-coil-step]');
   const stepDetail = scene.querySelector('[data-coil-detail]');
@@ -216,8 +184,7 @@
       stepDetail.textContent = captions[step][1];
     }
 
-    yaw = mix(-.60, .36, smooth(progress));
-    pitch = mix(.16, -.065, smooth(progress));
+    yaw = mix(-.30, .17, smooth(progress));
     const projectedRoute = route.map(point => project(point.x, point.y, point.z ?? 1).slice(0, 2));
 
     packet(1 - .55 * smooth(clamp((progress - .08) / .15)));
@@ -233,6 +200,24 @@
     const coilStart = [546, 148];
     const tip = [mix(coilStart[0], mix(x, nextX, position - index), lead),
       mix(coilStart[1], mix(y, nextY, position - index), lead)];
+
+    const tail = route[index];
+    const installed = tail.pass;
+    if (lead === 1 && travel < 1 && Number.isFinite(installed)) {
+      const phaseRoute = index < mains.length ? mains : crosses;
+      const lastPass = Math.floor(installed);
+      const secured = phaseRoute.find(point => point.pass === lastPass);
+      if (secured && lastPass > 0) {
+        const [clampX, clampY] = project(secured.x, secured.y);
+        context.fillStyle = '#26343a';
+        context.strokeStyle = '#c7d0d4';
+        context.lineWidth = 1;
+        context.beginPath();
+        context.roundRect(clampX - 5, clampY - 3, 10, 6, 2);
+        context.fill();
+        context.stroke();
+      }
+    }
 
     // A single stroke joins the installed path, the moving end and the remaining coil.
     context.beginPath();
@@ -288,5 +273,7 @@
   addEventListener('scroll', schedule, {passive: true});
   new ResizeObserver(schedule).observe(stage);
   reducedMotion.addEventListener('change', schedule);
+  photo.addEventListener('load', schedule);
+  photo.src = officialImage;
   schedule();
 })();
