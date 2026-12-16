@@ -1,0 +1,31 @@
+name: String explorer tests
+on:
+  pull_request:
+    paths:
+      - 'modules/strings/**'
+      - 'data/strings/**'
+      - 'tests/string-explorer*'
+      - '.github/workflows/string-explorer-tests.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tests/string-explorer.mjs
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 &
+          node tests/string-explorer-browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: string-explorer-screenshots
+          path: restring-*.png
+          if-no-files-found: ignore
