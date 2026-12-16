@@ -6,24 +6,52 @@
 
   const width = 740;
   const height = 440;
-  const segments = 42;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const strings = [];
   const clamp = value => Math.max(0, Math.min(1, value));
   const mix = (a, b, amount) => a + (b - a) * amount;
   const smooth = value => value * value * (3 - 2 * value);
 
-  // Mains alternate about the centre, then crosses advance from head to throat.
-  for (let i = 0; i < 16; i++) {
-    const x = (Math.floor(i / 2) + .5) * 12 * (i % 2 === 0 ? -1 : 1);
-    const span = 132 * Math.sqrt(1 - (x / 104) ** 2);
-    strings.push([x, -span, x, span]);
+  const samplesPerPass = 36;
+
+  function threadRoute(passes) {
+    const points = [];
+    for (let index = 0; index < passes.length; index++) {
+      const [a, b] = passes[index];
+      if (index) {
+        const [, previous] = passes[index - 1];
+        // The turn runs outside the grommets before entering the next hole.
+        for (let step = 1; step <= 8; step++) {
+          const u = step / 8;
+          const bulge = 1 + .13 * Math.sin(Math.PI * u);
+          points.push({x: mix(previous[0], a[0], u) * bulge,
+            y: mix(previous[1], a[1], u) * bulge, pass: index - 1 + u});
+        }
+      }
+      for (let step = 0; step <= samplesPerPass; step++) {
+        const u = step / samplesPerPass;
+        points.push({x: mix(a[0], b[0], u), y: mix(a[1], b[1], u), pass: index + u});
+      }
+    }
+    return points;
   }
-  for (let i = -9; i <= 9; i++) {
-    const y = i * 13;
+
+  function mainHalf(side) {
+    return threadRoute(Array.from({length: 8}, (_, index) => {
+      const x = (index + .5) * 12 * side;
+      const span = 132 * Math.sqrt(1 - (x / 104) ** 2);
+      const direction = index % 2 ? -1 : 1;
+      return [[x, span * direction], [x, -span * direction]];
+    }));
+  }
+
+  const leftMains = mainHalf(-1);
+  const rightMains = mainHalf(1);
+  const crosses = threadRoute(Array.from({length: 19}, (_, index) => {
+    const y = (index - 9) * 13;
     const span = 104 * Math.sqrt(1 - (y / 132) ** 2);
-    strings.push([-span, y, span, y]);
-  }
+    const direction = index % 2 ? -1 : 1;
+    return [[-span * direction, y], [span * direction, y]];
+  }));
 
   function racketPoint(x, y) {
     const angle = .39;
@@ -119,10 +147,10 @@
   }
 
   const captions = [
-    ['Measure and cut', 'Cut separate lengths for the mains and crosses from the same set. Check the measurements for your frame.'],
+    ['Measure and cut', 'Measure two continuous lengths from the set. Gold is for the mains and teal is for the crosses.'],
     ['Mount the racket', 'Centre the frame on the machine, then bring the side supports into gentle contact.'],
-    ['String the mains', 'Start with the centre pair and alternate sides. Tension and clamp each main, follow the skip holes, then tie off both ends.'],
-    ['Weave the crosses', 'Work from head to throat. Alternate the over-under weave on each row, tension and clamp, then tie off the final cross.'],
+    ['String the mains', 'Start in the centre. The two ends of the same gold string alternate through top and bottom grommets as they work outward.'],
+    ['Weave the crosses', 'One teal string runs left and right through the side grommets, weaving over and under the mains from head to throat.'],
     ['Finish the racket', 'Trim the tails, release the clamps, unmount the frame and straighten the strings.']
   ];
   const stepTitle = scene.querySelector('[data-coil-step]');
@@ -148,31 +176,57 @@
     drawMount(smooth(clamp((progress - .14) / .12)) * (1 - smooth(clamp((progress - .98) / .02))));
     drawRacket();
 
-    strings.forEach(([x1, y1, x2, y2], index) => {
-      const main = index < 16;
-      const position = main ? index : index - 16;
-      const count = main ? 16 : 19;
-      const startTime = main ? .27 : .59;
-      const duration = main ? .26 : .35;
-      const move = smooth(clamp((progress - startTime - position * duration / count) / .065));
-      context.strokeStyle = main ? '#ffe9ac' : '#a9e3dc';
-      context.lineWidth = 1.65;
+    function pointOnStrand(point, fraction, angle, radius, startTime) {
+      const move = smooth(clamp((progress - startTime) / .088));
+      const [x, y] = racketPoint(point.x, point.y);
+      const bow = Math.sin(move * Math.PI) * Math.sin(fraction * Math.PI);
+      return [
+        mix(546 + radius * Math.cos(angle), x, move),
+        mix(228 + radius * Math.sin(angle), y, move) - bow * 45
+      ];
+    }
+
+    function mainsHalf(route, side) {
+      return route.map((point, index) => {
+        const fraction = index / (route.length - 1);
+        return pointOnStrand(point, fraction, -Math.PI / 2 + side * fraction * Math.PI * 4.5,
+          72 + side * 10 * fraction, .27 + point.pass * .026 + (side > 0 ? .012 : 0));
+      });
+    }
+
+    function strokeStrand(points, colour) {
       context.beginPath();
-      for (let sample = 0; sample <= segments; sample++) {
-        const point = sample / segments;
-        const [x, y] = racketPoint(mix(x1, x2, point), mix(y1, y2, point));
-        const fraction = (position + point) / count;
-        const separate = smooth(clamp(progress / .13));
-        const angle = fraction * Math.PI * 9 - Math.PI / 2 + (main ? 0 : Math.PI * 9 * (1 - separate));
-        const radius = mix(main ? 82 : 58, main ? 61 : 33, fraction);
-        const sweep = Math.sin(move * Math.PI) * Math.sin(point * Math.PI);
-        const newX = mix(546 + radius * Math.cos(angle), x, move) - sweep * 18;
-        const newY = mix(228 + radius * Math.sin(angle), y, move) - sweep * 60;
-        if (sample === 0) context.moveTo(newX, newY);
-        else context.lineTo(newX, newY);
-      }
+      context.moveTo(...points[0]);
+      for (const point of points.slice(1)) context.lineTo(...point);
+      context.strokeStyle = colour;
+      context.lineWidth = 2.2;
+      context.lineCap = 'round';
+      context.lineJoin = 'round';
       context.stroke();
-    });
+    }
+
+    const mainLeft = mainsHalf(leftMains, -1);
+    const mainRight = mainsHalf(rightMains, 1);
+    const centreBridge = pointOnStrand({x: 0, y: 146}, 0, -Math.PI / 2, 72, .27);
+    strokeStrand([...mainLeft.reverse(), centreBridge, ...mainRight], '#ffe9ac');
+    strokeStrand(crosses.map((point, index) => {
+      const fraction = index / (crosses.length - 1);
+      return pointOnStrand(point, fraction, fraction * Math.PI * 9 - Math.PI / 2,
+        mix(57, 27, fraction), .59 + point.pass * .016);
+    }), '#a9e3dc');
+
+    // Show the main above the cross at alternating intersections once seated.
+    for (let row = 0; row < 19; row++) {
+      if (progress < .678 + (row + 1) * .016) break;
+      const y = (row - 9) * 13;
+      const span = 104 * Math.sqrt(1 - (y / 132) ** 2);
+      for (let column = row % 2; column < 16; column += 2) {
+        const x = (column - 7.5) * 12;
+        if (Math.abs(x) < span - 2) {
+          strokeStrand([racketPoint(x, y - 2), racketPoint(x, y + 2)], '#ffe9ac');
+        }
+      }
+    }
   }
 
   const stage = scene.querySelector('.coil-stage');
