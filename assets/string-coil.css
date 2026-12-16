@@ -1,0 +1,27 @@
+section.string-coil {
+  min-height: 190svh;
+  padding: 0;
+}
+.coil-stage {
+  position: sticky;
+  top: 92px;
+  display: grid;
+  grid-template-columns: minmax(190px, .8fr) minmax(0, 1.9fr);
+  align-items: center;
+  gap: 18px;
+  border-radius: 24px;
+  padding: clamp(18px, 4vw, 48px);
+  background: radial-gradient(ellipse at 60% 32%, var(--surface, #24583b), var(--surface-deep, #123924));
+  color: #fbfaf0;
+}
+.coil-stage p, .coil-stage a { color: #fbfaf0; }
+.coil-stage canvas { display: block; width: 100%; aspect-ratio: 740 / 440; }
+@media (max-width: 700px) {
+  section.string-coil { min-height: 165svh; }
+  .coil-stage { top: 12px; grid-template-columns: 1fr; gap: 7px; }
+  .coil-stage h2, .coil-stage p { margin: 0 0 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  section.string-coil { min-height: 0; }
+  .coil-stage { position: relative; top: auto; }
+}
