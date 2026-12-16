@@ -1,0 +1,44 @@
+.climate-jumps{display:flex;flex-wrap:wrap;gap:8px;padding:18px 0 0}
+.climate-jumps a{display:inline-block;padding:7px 12px;border:1px solid var(--line);border-radius:30px;background:var(--card);color:var(--ink);font-size:13px;font-weight:700;text-decoration:none}
+.climate-jumps a:hover{border-color:var(--accent);color:var(--accent)}
+.climate section[id]{scroll-margin-top:125px}
+.world-map{position:relative;aspect-ratio:360/145;background:radial-gradient(ellipse at 50% 42%,#284d50,#132e3a);border-radius:14px;overflow:hidden;cursor:crosshair;isolation:isolate}
+.world-map img{position:absolute;inset:0;width:100%;height:100%;opacity:.78;pointer-events:none}
+.map-grid{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to right,#fff0 0,#fff0 calc(12.5% - 1px),#ffffff16 calc(12.5% - 1px),#ffffff16 12.5%),repeating-linear-gradient(to bottom,#fff0 0,#fff0 calc(20% - 1px),#ffffff13 calc(20% - 1px),#ffffff13 20%)}
+#map-pins{position:absolute;inset:0;pointer-events:none}
+.climate .map-pin{position:absolute;display:grid;place-items:center;transform:translate(-50%,-50%);width:19px;height:19px;min-width:0;min-height:0;padding:0;border-radius:50%;background:#d7fa81;border:2px solid #214444;box-shadow:0 0 0 2px #d7fa8133;pointer-events:auto;cursor:pointer}
+.climate .map-pin:hover,.climate .map-pin[aria-pressed="true"]{background:#fff;box-shadow:0 0 0 4px #e0fb9a88;z-index:4}
+.climate .map-pin:focus-visible{outline:2px solid white;outline-offset:3px;z-index:5}
+#custom-pin{position:absolute;width:20px;height:20px;border-radius:50%;border:2px solid white;transform:translate(-50%,-50%);box-shadow:0 0 0 4px #faaf4caa;background:#faaf4c;pointer-events:none;z-index:5}
+.map-caption{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:9px 2px;color:var(--muted);font-size:12px}
+.world-controls,.tour-selects,.tour-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:16px 0}
+.world-controls input,.world-controls select,.tour-selects select,.journal-card select,.journal-card input:not([type=file]),.community-card select{width:100%;margin-top:5px}
+.world-controls label,.journal-card label{margin-bottom:4px}
+.action-row{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:10px 0}
+.action-row input[type="search"]{flex:1;min-width:120px;margin-top:0}
+.action-row button{white-space:normal}
+.world-status{padding:12px 15px;background:var(--paper);border-left:3px solid var(--accent);border-radius:6px;font-size:14px;overflow-wrap:anywhere}
+.map-selection{font-weight:750}
+.weather-values,.tour-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
+.weather-values div,.tour-metrics div{padding:9px 10px;border:1px solid var(--line);border-radius:10px;min-width:0}
+.weather-values strong,.tour-metrics strong{font-size:clamp(18px,2.5vw,25px);display:block;line-height:1.2;font-variant-numeric:tabular-nums;color:var(--accent)}
+.weather-values small,.tour-metrics small{display:block}
+.tour-panel{min-width:0;border:1px solid var(--line);padding:18px;border-radius:12px;border-top:4px solid var(--tour-color,var(--accent))}
+.tour-panel p{font-size:14px}.tour-panel .tour-meta{font-weight:700;color:var(--muted)}
+.tour-panel button{margin-top:6px}
+.journal-card textarea{width:100%;resize:vertical;border:1px solid var(--line);border-radius:9px;color:var(--ink);background:var(--paper);padding:10px;font:inherit;margin-top:5px}
+.journal-fields{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.import-label{padding:8px 12px;border:1px solid var(--accent);border-radius:8px;color:var(--accent)!important;cursor:pointer}
+.import-label input{display:block;max-width:200px;font-size:12px;margin-top:5px}
+.personal-insight{padding:16px;background:var(--paper);border-radius:12px;border:1px solid var(--line);margin:16px 0}
+.session-list{display:grid;gap:12px;max-height:680px;overflow:auto;padding:3px}
+.session-card{border:1px solid var(--line);border-radius:12px;padding:14px;overflow-wrap:anywhere}
+.session-card h4{margin:0 0 5px;font-size:16px;color:var(--ink)}.session-card p{font-size:14px;margin:6px 0}
+.community-card hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+#report-preview{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border:1px solid var(--line);padding:14px;border-radius:8px;font-size:12px;color:var(--ink);max-height:360px;overflow:auto}
+#community-results .report-row{border-bottom:1px solid var(--line);padding:9px 0;font-size:14px}
+.climate button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:700px){.world-controls,.tour-selects,.tour-comparison{grid-template-columns:1fr;gap:10px}.climate .map-pin{width:14px;height:14px;border-width:1px}.tour-panel{padding:12px}.world-map{aspect-ratio:360/145}.climate section[id]{scroll-margin-top:155px}}
+@media(max-width:400px){.weather-values,.tour-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.action-row{align-items:stretch}.journal-card .action-row button,.import-label{width:100%}}
+.journal-card .check input,.community-card .check input{width:20px;flex:0 0 20px;margin:0}
+.climate [hidden]{display:none!important}

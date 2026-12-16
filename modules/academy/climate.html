@@ -2,12 +2,30 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Climate & strings | re.string Academy</title>
 <meta name="description" content="Understand how temperature, altitude and humidity affect your tennis strings and ball flight. Explore published string tests and compare climate scenarios.">
-<link rel="stylesheet" href="../../assets/site.css"><link rel="stylesheet" href="../../assets/court-theme.css"><link rel="stylesheet" href="climate.css">
+<link rel="stylesheet" href="../../assets/site.css"><link rel="stylesheet" href="../../assets/court-theme.css"><link rel="stylesheet" href="climate.css"><link rel="stylesheet" href="world.css">
 <script src="../../assets/court-theme.js" defer></script><script type="module" src="climate.mjs"></script></head>
 <body>
 <header><a class="logo" href="../../index.html" aria-label="re.string home">re<span class="ball" aria-hidden="true"></span>string</a><nav aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../academy.html" aria-current="page">Academy</a><a href="../strings/">Strings</a><a href="../../index.html#lab">Lab</a></nav></header>
 <main class="climate">
- <div class="climate-hero"><div><a class="breadcrumb" href="../../academy.html">← Stringing Academy</a><h1>Same racket.<br>Different <em>conditions.</em></h1><p>From a chilly morning in London to a humid court in Hong Kong or thin air in Denver. Learn what changes, what doesn't, and which strings are worth trialling.</p><a class="cta" href="#conditions">Explore your conditions ↓</a></div><div class="hero-pattern" aria-hidden="true"></div></div>
+ <div class="climate-hero"><div><a class="breadcrumb" href="../../academy.html">← Stringing Academy</a><h1>Same racket.<br>Different <em>conditions.</em></h1><p>From a chilly morning in London to a humid court in Hong Kong or thin air in Denver. Learn what changes, what doesn't, and which strings are worth trialling.</p><a class="cta" href="#world">Explore your conditions ↓</a></div><div class="hero-pattern" aria-hidden="true"></div></div>
+ <nav class="climate-jumps" aria-label="Explore climate tools"><a href="#world">World map & weather</a><a href="#conditions">Court conditions</a><a href="#tournaments">Tour comparison</a><a href="#finder">String finder</a><a href="#journal">My playing history</a><a href="#community">Community</a><a href="#evidence">Lab research</a></nav>
+ <section id="world" aria-labelledby="world-title">
+  <div class="section-top"><div><h2 id="world-title">Explore the world</h2><p>Choose a city on the map, click another location, or search for your own court region.</p></div></div>
+  <article class="world-card">
+   <div class="world-map" id="world-map" aria-label="World map. Select a city pin or use the location controls below.">
+    <img src="world-land.svg" alt="" width="360" height="145" draggable="false">
+    <div class="map-grid" aria-hidden="true"></div><div id="map-pins"></div><div id="custom-pin" hidden aria-hidden="true"></div>
+   </div>
+   <div class="map-caption"><span>● Teaching scenarios · click the map for another location</span><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Made with Natural Earth</a></div>
+   <div class="world-controls">
+    <div><label for="map-city">Choose a mapped city</label><select id="map-city"><option value="">Choose a city…</option></select><p id="map-selection" class="map-selection">No location selected</p><button id="get-weather" type="button" disabled>Get current weather</button></div>
+    <form id="place-form"><label for="place-query">Search any city worldwide</label><div class="action-row"><input id="place-query" type="search" minlength="2" maxlength="100" placeholder="e.g. Cape Town" required><button type="submit">Search</button></div><label for="place-results">Matching places</label><select id="place-results" disabled><option value="">Search for a location first</option></select></form>
+   </div>
+   <p id="weather-status" role="status" class="world-status">Map scenarios work offline. Weather is fetched only when you request it.</p>
+   <div id="weather-detail" hidden></div>
+   <p class="note">Current outdoor weather is a model estimate, not an on-court sensor measurement. Indoor, wet-string and storage conditions should be entered manually. On request, city searches or selected coordinates are sent to <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (place data: GeoNames). Non-commercial API preview; commercial access requires a licensed endpoint. No GPS permission is requested.</p>
+  </article>
+ </section>
  <section id="conditions" aria-labelledby="conditions-title">
   <div class="section-top"><div><h2 id="conditions-title">Where are you playing?</h2><p>Choose an example city scenario or enter your actual court conditions.</p></div><button class="quiet" id="reset">Reset to reference</button></div>
   <div class="climate-layout">
@@ -16,7 +34,7 @@
     <p class="note" id="scenario-note">Reference: sea level, 20°C and 60% relative humidity.</p>
     <div class="slider"><label for="temp">Air temperature <output id="temp-value" for="temp"></output></label><input id="temp" type="range" min="-10" max="50" step="1" value="20"><div class="range-ends"><span>−10°C</span><span>50°C</span></div></div>
     <div class="slider"><label for="rh">Relative humidity <output id="rh-value" for="rh"></output></label><input id="rh" type="range" min="0" max="100" step="1" value="60"><div class="range-ends"><span>Dry</span><span>100%</span></div></div>
-    <div class="slider"><label for="alt">Court elevation <output id="alt-value" for="alt"></output></label><input id="alt" type="range" min="-400" max="4500" step="10" value="0"><div class="range-ends"><span>−400 m</span><span>4,500 m</span></div></div>
+    <div class="slider"><label for="alt">Court elevation <output id="alt-value" for="alt"></output></label><input id="alt" type="range" min="-400" max="4500" step="5" value="0"><div class="range-ends"><span>−400 m</span><span>4,500 m</span></div></div>
     <div class="fields"><label>Playing environment<select id="venue"><option value="outdoor">Outdoor hard / grass</option><option value="clay">Outdoor clay</option><option value="indoor">Indoor court</option></select></label><label>Wind<select id="wind"><option value="calm">Calm / light wind</option><option value="strong">Strong or variable wind</option></select></label></div>
     <label class="check"><input type="checkbox" id="wet"> Wet balls or wet-string exposure</label><label class="check"><input type="checkbox" id="storage"> Racket exposed to heat after stringing</label>
    </article>
@@ -34,6 +52,14 @@
    </div>
   </div>
  </section>
+ <section id="tournaments" aria-labelledby="tour-title">
+  <div class="section-top"><div><h2 id="tour-title">Compare the tour</h2><p>Explore how Grand Slams and other tournament settings can differ. Examples use teaching conditions, not historical event readings.</p></div><a href="https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-intro-administration-tournament-updated.pdf#page=15" target="_blank" rel="noopener">ATP calendar sources ↗</a></div>
+  <article class="tour-card">
+   <div class="tour-selects"><label>Tournament A<select id="tour-a"></select></label><label>Tournament B<select id="tour-b"></select></label></div>
+   <div id="tour-comparison" class="tour-comparison" aria-live="polite"></div><p id="tour-delta" class="world-status"></p>
+   <p class="note">Air density is estimated from each example's weather and elevation. Surface, balls, roof use, actual weather and individual string choice can change results. No player-specific equipment claims.</p>
+  </article>
+ </section>
  <section id="finder" aria-labelledby="finder-title">
    <div class="section-top"><div><h2 id="finder-title">Find strings for your game</h2><p>Combine your conditions with your playing priorities, then explore individual models.</p></div><a href="../strings/#finder">Full string finder ↗</a></div>
    <article class="finder-box">
@@ -47,6 +73,46 @@
     <p id="model-status" class="note" role="status"></p><div id="model-detail" aria-live="polite"></div>
     <p><a href="../strings/#catalogue">Browse all strings, gauges and colours ↗</a></p>
    </article>
+ </section>
+ <section id="journal" aria-labelledby="journal-title">
+  <div class="section-top"><div><h2 id="journal-title">My playing history</h2><p>Record a session in your actual conditions. Compare similar setups to decide what to trial next.</p></div><button class="quiet" id="use-model" type="button">Use selected catalogue string</button></div>
+  <article class="journal-card">
+   <p id="journal-context" class="world-status" aria-live="polite"></p>
+   <form id="session-form">
+    <div class="fields journal-fields">
+     <label>Session date<input type="date" id="session-date" required></label>
+     <label>Your role<select id="session-role"><option value="player">Player</option><option value="coach">Coach</option><option value="stringer">Stringer</option></select></label>
+     <label>Racket (model & pattern)<input id="session-racket" maxlength="100" placeholder="e.g. Blade 98 16×19" required></label>
+     <label>Main string<select id="session-model" required disabled><option value="">Loading catalogue…</option></select></label>
+     <label>Main gauge (mm)<input id="session-gauge" type="number" min=".5" max="2" step=".01" placeholder="Unknown"></label>
+     <label>Tension unit<select id="session-unit"><option value="kg">kg</option><option value="lb">lb</option></select></label>
+     <label>Main reference tension<input id="session-tension" type="number" step=".1" min="5" max="40" required placeholder="e.g. 23"></label>
+     <label>Cross string<select id="session-cross" disabled><option value="">Same as mains · full bed</option></select></label>
+     <label>Cross gauge (mm)<input id="session-cross-gauge" type="number" min=".5" max="2" step=".01" placeholder="Unknown" disabled></label>
+     <label>Cross reference tension<input id="session-cross-tension" type="number" step=".1" min="5" max="40" placeholder="If hybrid or different" disabled></label>
+     <label>Hours played on this job<input id="session-hours" type="number" min="0" max="1000" step=".5" required value="1"></label>
+     <label>Response<select id="session-feel"><option value="balanced">Balanced</option><option value="firm">Too firm / low depth</option><option value="lively">Too lively / long</option></select></label>
+     <label>Satisfaction<select id="session-rating"><option value="5">5 — Excellent</option><option value="4">4 — Good</option><option value="3" selected>3 — Okay</option><option value="2">2 — Poor</option><option value="1">1 — Very poor</option></select></label>
+    </div>
+    <label for="session-notes">Private notes (optional)</label><textarea id="session-notes" maxlength="500" rows="3" placeholder="Ball type, court, wear, what felt different…"></textarea>
+    <label class="check"><input type="checkbox" id="session-actual"> These conditions reflect a real session I played or observed.</label><div class="action-row"><button type="submit" id="save-session" disabled>Save experience</button><button type="button" class="quiet" id="export-journal">Export private backup</button><label class="import-label">Import backup<input type="file" id="import-journal" accept=".json,application/json"></label></div>
+    <p class="note">Saved in this browser only, not an account. Export a backup before clearing browsing data. A full bed with different cross tension can be recorded by selecting the same model in the cross field.</p>
+    <p id="journal-status" role="status"></p>
+   </form>
+   <div class="personal-insight" id="personal-insight" aria-live="polite"></div>
+   <h3>Saved sessions</h3><div id="session-list" class="session-list"></div>
+  </article>
+ </section>
+ <section id="community" aria-labelledby="community-title">
+  <div class="section-top"><div><h2 id="community-title">Community experiences</h2><p>Learn from player, coach and stringer reports. These are self-reported observations, not controlled lab measurements.</p></div></div>
+  <article class="community-card">
+   <h3>Comparable reports</h3><label for="community-model">Filter by main string</label><select id="community-model"><option value="">All main strings</option></select><p id="community-conditions" class="note"></p><div id="community-results" aria-live="polite"></div>
+   <hr><h3>Contribute a session</h3><p>Choose a saved session, then preview its standardised report. Names, exact locations, dates, racket and private notes are excluded. Temperature, humidity and altitude are grouped into broad bands.</p>
+   <label for="report-session">Session to share</label><select id="report-session" disabled><option value="">Save a session first</option></select>
+   <pre id="report-preview" hidden></pre><label class="check"><input type="checkbox" id="report-consent" disabled> I understand the report is public and my GitHub username may appear with the submission.</label>
+   <div class="action-row"><button id="copy-report" type="button" class="quiet" disabled>Copy report</button><button type="button" id="submit-report" disabled>Open public submission ↗</button></div>
+   <p class="note">Submissions use the repository's public issue queue and require a GitHub account. Reports appear here only after review and integration. No account data or private session is uploaded automatically.</p><p id="report-status" role="status"></p>
+  </article>
  </section>
  <section id="evidence" aria-labelledby="evidence-title">
   <div class="section-top"><div><h2 id="evidence-title">Measured temperature response</h2><p>14 historical samples tested by Lindsey & Cross in 2016. Compare longitudinal stiffness change across measured spans.</p></div><a href="https://twu.tennis-warehouse.com/learning_center/temperature.php" target="_blank" rel="noopener">Original research ↗</a></div>
@@ -72,5 +138,5 @@
   <details><summary>Air-density calculation and assumptions</summary><p>Estimated atmospheric pressure follows the standard low-altitude pressure curve. Density is calculated from dry-air and water-vapour partial pressures at the selected temperature. Weather pressure deviations, wind, spin, balls and court dynamics are not modelled. This is a comparison tool, not a forecast.</p></details>
   <h3>Sources</h3><ol id="sources"></ol>
  </section>
-</main><footer>re.string · Educational guidance; follow manufacturer instructions. Scenario values are illustrative, not weather observations.</footer>
+</main><footer>re.string · Educational guidance; follow manufacturer instructions. Scenario values are illustrative; requested weather values are model estimates.</footer>
 </body></html>
