@@ -11,10 +11,12 @@ section.string-coil {
   gap: 18px;
   border-radius: 24px;
   padding: clamp(18px, 4vw, 48px);
-  background: radial-gradient(ellipse at 60% 32%, var(--surface, #24583b), var(--surface-deep, #123924));
-  color: #fbfaf0;
+  background: #f0f0f0;
+  border: 1px solid #d9dedc;
+  color: #172322;
 }
-.coil-stage p, .coil-stage a { color: #fbfaf0; }
+.coil-stage p { color: #43504d; }
+.coil-stage a { color: #24564e; }
 .coil-stage canvas { display: block; width: 100%; aspect-ratio: 740 / 440; }
 @media (max-width: 700px) {
   section.string-coil { min-height: 165svh; }
