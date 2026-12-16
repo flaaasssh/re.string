@@ -22,7 +22,7 @@
         // The turn runs outside the grommets before entering the next hole.
         for (let step = 1; step <= 8; step++) {
           const u = step / 8;
-          const bulge = 1 + .13 * Math.sin(Math.PI * u);
+          const bulge = 1 + .064 * Math.sin(Math.PI * u);
           points.push({x: mix(previous[0], a[0], u) * bulge,
             y: mix(previous[1], a[1], u) * bulge, pass: index - 1 + u});
         }
@@ -49,7 +49,7 @@
   }));
   const route = [
     ...mains,
-    {x: 104, y: -102}, {x: 121, y: -81}, {x: 113, y: -68},
+    {x: 97, y: -65}, {x: 84, y: -93}, {x: 63, y: -117},
     ...crosses.map(point => ({...point, z: 1.6 + 1.2 * Math.cos(Math.PI * ((point.x + 91.8) / 10.8 + Math.floor(point.pass)))}))
   ];
 
