@@ -47,122 +47,62 @@
     const direction = index % 2 ? -1 : 1;
     return [[span * direction, y], [-span * direction, y]];
   }));
-  // The two ends share the same turn around the upper-right rim.
   const mainEnd = [...mains].reverse();
-  const crossEnd = crosses.map(point => ({...point,
-    z: 1.6 + 1.2 * Math.cos(Math.PI * ((point.x + 91.8) / 10.8 + Math.floor(point.pass)))
-  }));
-  const rimTurn = [{x: 97, y: -65}, {x: 84, y: -93}, {x: 63, y: -117}];
+  const crossEnd = crosses;
 
   const photo = new Image();
   const officialImage = 'https://cdn-mdb.head.com/CDN3/D/231105/3/683x911/gravity-pro-2025.webp';
-  const frameOutline = new Path2D(
+  const silhouette =
     'M342 69 C429 69 497 150 497 250 C497 328 456 387 414 439 ' +
     'C388 480 363 542 359 609 L365 792 Q365 812 372 827 Q373 842 354 842 ' +
     'L331 842 Q314 842 317 826 Q324 808 323 790 L325 613 ' +
     'C321 553 296 489 269 444 C219 385 186 327 186 250 ' +
-    'C186 151 254 69 342 69 Z ' +
+    'C186 151 254 69 342 69 Z ';
+  const stringBed =
     'M342 87 C420 87 482 157 482 250 C482 325 446 384 404 425 ' +
     'C381 442 360 445 342 445 C319 445 299 439 279 425 ' +
-    'C232 380 201 324 201 250 C201 156 263 87 342 87 Z ' +
+    'C232 380 201 324 201 250 C201 156 263 87 342 87 Z ';
+  const throat =
     'M290 451 C318 465 366 465 394 451 C371 501 352 551 349 592 ' +
-    'Q342 601 335 593 C328 544 311 492 290 451 Z'
-  );
-  let yaw = -.24;
-  const roll = .29;
-  const left = 251;
-  const top = 142;
-  const photoScale = .51;
+    'Q342 601 335 593 C328 544 311 492 290 451 Z';
+  const frameOutline = new Path2D(silhouette + stringBed + throat);
+  const bedOutline = new Path2D(stringBed);
+  let angle = .33;
+  let photoScale = .50;
+  let top = 129;
+  const left = 368;
   const photoCentreX = 342;
   const photoCentreY = 266;
 
-  function project(x, y, depth = 0) {
-    const horizontal = (x * Math.cos(yaw) + depth * Math.sin(yaw)) * .69;
-    const vertical = y * .71;
-    return [left + horizontal * Math.cos(roll) - vertical * Math.sin(roll),
-      top + horizontal * Math.sin(roll) + vertical * Math.cos(roll)];
+  // Align the moving string with the frame in the official front-on photograph.
+  function project(x, y) {
+    const px = x * photoScale * 1.36;
+    const py = y * photoScale * 1.36;
+    return [left + px * Math.cos(angle) - py * Math.sin(angle),
+      top + px * Math.sin(angle) + py * Math.cos(angle)];
   }
 
-  function frameLine(points, depth, width, colour) {
-    context.beginPath();
-    for (const [index, point] of points.entries()) {
-      const [x, y] = project(...point, depth);
-      if (index === 0) context.moveTo(x, y);
-      else context.lineTo(x, y);
-    }
-    context.lineWidth = width;
-    context.strokeStyle = colour;
-    context.stroke();
+  function positionPhoto() {
+    context.translate(left, top);
+    context.rotate(angle);
+    context.scale(photoScale, photoScale);
+    context.translate(-photoCentreX, -photoCentreY);
   }
 
-  function polygon(points, fill) {
-    context.beginPath();
-    context.moveTo(...points[0]);
-    for (const point of points.slice(1)) context.lineTo(...point);
-    context.closePath();
-    context.fillStyle = fill;
-    context.fill();
-  }
-
-  function drawRacket() {
+  function drawPhoto(clip, opacity = 1) {
     if (!photo.complete || !photo.naturalWidth) return;
     context.save();
-    context.translate(left, top);
-    context.rotate(roll);
-    context.scale(photoScale * Math.cos(yaw), photoScale);
-    context.translate(-photoCentreX, -photoCentreY);
-    // Keep the photo's frame and grip. The live string path fills the open hoop.
-    context.clip(frameOutline, 'evenodd');
+    positionPhoto();
+    context.globalAlpha = opacity;
+    context.clip(clip, 'evenodd');
     context.drawImage(photo, 0, 0, 683, 911);
     context.restore();
   }
 
-  function packet(opacity) {
-    context.save();
-    context.globalAlpha = opacity;
-    context.fillStyle = '#17231f';
-    context.strokeStyle = '#a8b9aa';
-    context.lineWidth = 2;
-    context.beginPath();
-    context.roundRect(421, 43, 250, 338, 14);
-    context.fill();
-    context.stroke();
-    context.fillStyle = '#e8eee3';
-    context.font = 'bold 29px system-ui';
-    context.fillText('re.string', 445, 87);
-    context.fillStyle = '#b4c3b6';
-    context.font = '13px system-ui';
-    context.fillText('TENNIS STRING · SINGLE SET', 445, 107);
-    context.fillStyle = '#263931';
-    context.beginPath();
-    context.roundRect(438, 123, 216, 211, 8);
-    context.fill();
-    context.strokeStyle = '#536c5d';
-    context.stroke();
-    context.strokeStyle = '#65786b';
-    context.beginPath();
-    context.moveTo(435, 359);
-    context.lineTo(657, 359);
-    context.stroke();
-    context.restore();
-  }
-
-  function drawMount(opacity) {
-    context.save();
-    context.globalAlpha = opacity * .72;
-    const rail = [[-142, -154], [142, -154], [142, 156], [-142, 156], [-142, -154]];
-    frameLine(rail, -23, 5, '#73808a');
-    for (const [x, y] of [[0, -148], [0, 148], [-106, -84], [106, -84], [-106, 84], [106, 84]]) {
-      polygon([project(x - 12, y - 6, -3), project(x + 12, y - 6, -3),
-        project(x + 12, y + 6, -3), project(x - 12, y + 6, -3)], '#a4a8b3');
-    }
-    context.restore();
-  }
-
   const captions = [
-    ['One continuous string', 'Scroll to watch the string bed take shape.'],
-    ['Mains and crosses together', 'The vertical mains and horizontal crosses fill at the same time.'],
-    ['Finished string bed', 'The completed 18 × 20 pattern sits flush to the frame.']
+    ['Before the restring', 'The frame is ready for a new set of strings.'],
+    ['The string bed takes shape', 'Follow the mains and crosses as they fill the hoop.'],
+    ['HEAD Gravity Pro 2025', 'The finished 18 × 20 string bed.']
   ];
 
   function visiblePath(route, progress) {
@@ -197,46 +137,41 @@
       stepDetail.textContent = captions[step][1];
     }
 
-    yaw = mix(-.30, .17, smooth(progress));
+    const zoom = Math.sin(progress * Math.PI);
+    photoScale = .50 + zoom * .09;
+    angle = mix(.38, .23, smooth(progress));
+    top = 129 + zoom * 18;
+    const shadow = context.createRadialGradient(320, 407, 1, 320, 407, 122);
+    shadow.addColorStop(0, '#25303726');
+    shadow.addColorStop(1, '#25303700');
+    context.save();
+    context.translate(0, 343);
+    context.scale(1, .16);
+    context.fillStyle = shadow;
+    context.fillRect(198, 285, 244, 244);
+    context.restore();
 
-    packet(1 - .55 * smooth(clamp((progress - .08) / .15)));
-    drawMount(smooth(clamp((progress - .14) / .12)) * (1 - smooth(clamp((progress - .98) / .02))));
-    drawRacket();
-
-    const travel = clamp((progress - .17) / .82);
-    const remaining = 1 - smooth(clamp(progress / .24));
-    if (remaining > 0) {
+    drawPhoto(frameOutline);
+    const travel = clamp((progress - .17) / .78);
+    const finish = smooth(clamp((progress - .82) / .17));
+    if (travel > 0 && finish < 1) {
       context.save();
-      context.globalAlpha = remaining;
-      context.beginPath();
-      for (let point = 0; point <= 280; point++) {
-        const fraction = point / 280;
-        const angle = -Math.PI / 2 + fraction * Math.PI * 12;
-        const radius = mix(80, 27, fraction);
-        const x = 546 + radius * Math.cos(angle);
-        const y = 228 + radius * Math.sin(angle);
-        if (point === 0) context.moveTo(x, y);
-        else context.lineTo(x, y);
+      positionPhoto();
+      context.clip(bedOutline);
+      context.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
+      context.globalAlpha = 1 - finish;
+      context.strokeStyle = '#444b4d';
+      context.lineWidth = 1.05;
+      context.lineCap = 'round';
+      for (const points of [visiblePath(mainEnd, travel), visiblePath(crossEnd, travel)]) {
+        context.beginPath();
+        context.moveTo(...project(points[0].x, points[0].y));
+        for (const point of points.slice(1)) context.lineTo(...project(point.x, point.y));
+        context.stroke();
       }
-      context.strokeStyle = '#ffe9ac';
-      context.lineWidth = 2.4;
-      context.stroke();
       context.restore();
     }
-
-    if (travel > 0) {
-      const visible = [...visiblePath(mainEnd, travel).reverse(),
-        ...rimTurn, ...visiblePath(crossEnd, travel)];
-      const [first, ...rest] = visible.map(point => project(point.x, point.y, point.z ?? 1));
-      context.beginPath();
-      context.moveTo(...first);
-      for (const point of rest) context.lineTo(...point);
-      context.strokeStyle = '#ffe9ac';
-      context.lineWidth = 2.4;
-      context.lineCap = 'round';
-      context.lineJoin = 'round';
-      context.stroke();
-    }
+    if (finish > 0) drawPhoto(bedOutline, finish);
   }
 
   const stage = scene.querySelector('.coil-stage');
