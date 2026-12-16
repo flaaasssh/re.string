@@ -35,14 +35,14 @@
     return points;
   }
 
-  const mains = threadRoute(Array.from({length: 16}, (_, index) => {
-    const x = (index - 7.5) * 12;
+  const mains = threadRoute(Array.from({length: 18}, (_, index) => {
+    const x = (index - 8.5) * 10.8;
     const span = 132 * Math.sqrt(1 - (x / 104) ** 2);
     const direction = index % 2 ? 1 : -1;
     return [[x, span * direction], [x, -span * direction]];
   }));
-  const crosses = threadRoute(Array.from({length: 19}, (_, index) => {
-    const y = (index - 9) * 13;
+  const crosses = threadRoute(Array.from({length: 20}, (_, index) => {
+    const y = (index - 9.5) * 12.3;
     const span = 104 * Math.sqrt(1 - (y / 132) ** 2);
     const direction = index % 2 ? -1 : 1;
     return [[span * direction, y], [-span * direction, y]];
@@ -50,50 +50,101 @@
   const route = [
     ...mains,
     {x: 104, y: -102}, {x: 121, y: -81}, {x: 113, y: -68},
-    ...crosses
-  ].map(point => racketPoint(point.x, point.y));
+    ...crosses.map(point => ({...point, z: 1.6 + 1.2 * Math.cos(Math.PI * ((point.x + 91.8) / 10.8 + Math.floor(point.pass)))}))
+  ];
 
-  function racketPoint(x, y) {
-    const angle = .39;
-    return [231 + x * Math.cos(angle) - y * Math.sin(angle),
-      185 + x * Math.sin(angle) + y * Math.cos(angle)];
+  let yaw = -.55;
+  let pitch = .12;
+  function project(x, y, z = 0) {
+    const horizontal = x * Math.cos(yaw) + z * Math.sin(yaw);
+    const depth = z * Math.cos(yaw) - x * Math.sin(yaw);
+    const vertical = y * Math.cos(pitch) - depth * Math.sin(pitch);
+    const cameraDepth = y * Math.sin(pitch) + depth * Math.cos(pitch);
+    const scale = 680 / (680 - cameraDepth);
+    const roll = .32;
+    return [
+      245 + (horizontal * Math.cos(roll) - vertical * Math.sin(roll)) * scale,
+      165 + (horizontal * Math.sin(roll) + vertical * Math.cos(roll)) * scale,
+      cameraDepth
+    ];
+  }
+
+  const hoop = Array.from({length: 97}, (_, i) => {
+    const angle = i / 96 * Math.PI * 2;
+    return [111 * Math.cos(angle), 139 * Math.sin(angle)];
+  });
+
+  function polygon(points, fill) {
+    context.beginPath();
+    context.moveTo(points[0][0], points[0][1]);
+    for (const [x, y] of points.slice(1)) context.lineTo(x, y);
+    context.closePath();
+    context.fillStyle = fill;
+    context.fill();
+  }
+
+  function frameLine(points, z, width, colour) {
+    context.beginPath();
+    const first = project(...points[0], z);
+    context.moveTo(first[0], first[1]);
+    for (const point of points.slice(1)) {
+      const [x, y] = project(...point, z);
+      context.lineTo(x, y);
+    }
+    context.lineWidth = width;
+    context.strokeStyle = colour;
+    context.stroke();
   }
 
   function drawRacket() {
     context.save();
-    context.translate(231, 185);
-    context.rotate(.39);
     context.lineCap = 'round';
     context.lineJoin = 'round';
-    context.strokeStyle = '#111b19';
-    context.lineWidth = 18;
-    context.beginPath();
-    context.ellipse(0, 0, 111, 139, 0, 0, 2 * Math.PI);
-    context.stroke();
-    context.strokeStyle = '#879c91';
-    context.lineWidth = 3;
-    context.stroke();
-    context.beginPath();
-    context.moveTo(-49, 123);
-    context.lineTo(0, 182);
-    context.lineTo(49, 123);
-    context.strokeStyle = '#192822';
-    context.lineWidth = 16;
-    context.stroke();
-    context.beginPath();
-    context.moveTo(0, 182);
-    context.lineTo(0, 244);
-    context.strokeStyle = '#17201d';
-    context.lineWidth = 24;
-    context.stroke();
-    context.strokeStyle = '#afbbb0';
-    context.lineWidth = 2;
-    for (let y = 186; y <= 246; y += 8) {
-      context.beginPath();
-      context.moveTo(-9, y);
-      context.lineTo(9, y + 4);
-      context.stroke();
+
+    const shaft = [[-57, 117], [-41, 143], [-23, 167], [-7, 202], [7, 202], [23, 167], [41, 143], [57, 117]];
+    for (let depth = -10; depth <= 10; depth += 2) {
+      frameLine(shaft, depth, 13, depth < 7 ? '#15131a' : '#3e2c53');
+      frameLine([[0, 193], [0, 260]], depth, 25, depth < 7 ? '#393532' : '#eee8df');
     }
+    frameLine([[-12, 260], [12, 260]], 11, 5, '#202026');
+    for (let y = 201; y < 257; y += 6) {
+      frameLine([[-10, y], [10, y + 4]], 12, 1, '#a7a095');
+    }
+
+    // Extrude the cross-section around the hoop and paint the mesh back to front.
+    const rings = hoop.map(([x, y]) => Array.from({length: 10}, (_, i) => {
+      const angle = i / 10 * Math.PI * 2;
+      const bevel = 1 + Math.cos(angle) * .072;
+      return project(x * bevel, y * bevel, 12 * Math.sin(angle));
+    }));
+    const faces = [];
+    for (let i = 1; i < rings.length; i++) {
+      for (let j = 0; j < rings[i].length; j++) {
+        const next = (j + 1) % rings[i].length;
+        const vertices = [rings[i - 1][j], rings[i][j], rings[i][next], rings[i - 1][next]];
+        const purple = i > 53 && i < 90;
+        const light = 8 + Math.round(15 * (1 + Math.sin(j * Math.PI / 5 + i / 17)));
+        faces.push({vertices, depth: vertices.reduce((sum, point) => sum + point[2], 0) / 4,
+          colour: purple ? `rgb(${light + 39}, ${light + 13}, ${light + 58})` :
+            `rgb(${light}, ${light - 2}, ${light + 6})`});
+      }
+    }
+    faces.sort((a, b) => a.depth - b.depth);
+    for (const face of faces) polygon(face.vertices, face.colour);
+
+    frameLine(hoop, 12.5, 1.25, '#b29abe');
+    for (let i = 0; i < hoop.length - 1; i += 2) {
+      const [x, y] = project(hoop[i][0] * .966, hoop[i][1] * .966, 9);
+      context.beginPath();
+      context.ellipse(x, y, 2.15, 1.45, 0, 0, 2 * Math.PI);
+      context.fillStyle = '#100e14';
+      context.fill();
+    }
+
+    const [labelX, labelY] = project(-7, 185, 13);
+    context.fillStyle = '#ded0e7';
+    context.font = 'bold 10px system-ui';
+    context.fillText('HEAD', labelX - 12, labelY);
     context.restore();
   }
 
@@ -129,19 +180,12 @@
 
   function drawMount(opacity) {
     context.save();
-    context.globalAlpha = opacity;
-    context.translate(231, 185);
-    context.rotate(.39);
-    context.strokeStyle = '#82948a';
-    context.fillStyle = '#24332e';
-    context.lineWidth = 6;
-    context.beginPath();
-    context.roundRect(-135, -158, 270, 316, 28);
-    context.fill();
-    context.stroke();
+    context.globalAlpha = opacity * .72;
+    const rail = [[-142, -154], [142, -154], [142, 156], [-142, 156], [-142, -154]];
+    frameLine(rail, -23, 5, '#73808a');
     for (const [x, y] of [[0, -148], [0, 148], [-106, -84], [106, -84], [-106, 84], [106, 84]]) {
-      context.fillStyle = '#b5c2b8';
-      context.fillRect(x - 12, y - 6, 24, 12);
+      polygon([project(x - 12, y - 6, -3), project(x + 12, y - 6, -3),
+        project(x + 12, y + 6, -3), project(x - 12, y + 6, -3)], '#a4a8b3');
     }
     context.restore();
   }
@@ -172,6 +216,10 @@
       stepDetail.textContent = captions[step][1];
     }
 
+    yaw = mix(-.60, .36, smooth(progress));
+    pitch = mix(.16, -.065, smooth(progress));
+    const projectedRoute = route.map(point => project(point.x, point.y, point.z ?? 1).slice(0, 2));
+
     packet(1 - .55 * smooth(clamp((progress - .08) / .15)));
     drawMount(smooth(clamp((progress - .14) / .12)) * (1 - smooth(clamp((progress - .98) / .02))));
     drawRacket();
@@ -179,8 +227,8 @@
     const travel = clamp((progress - .17) / .82);
     const position = travel * (route.length - 1);
     const index = Math.floor(position);
-    const [x, y] = route[index];
-    const [nextX, nextY] = route[Math.min(index + 1, route.length - 1)];
+    const [x, y] = projectedRoute[index];
+    const [nextX, nextY] = projectedRoute[Math.min(index + 1, route.length - 1)];
     const lead = smooth(clamp((progress - .08) / .09));
     const coilStart = [546, 148];
     const tip = [mix(coilStart[0], mix(x, nextX, position - index), lead),
@@ -189,8 +237,8 @@
     // A single stroke joins the installed path, the moving end and the remaining coil.
     context.beginPath();
     if (lead === 1) {
-      context.moveTo(...route[0]);
-      for (let point = 1; point <= index; point++) context.lineTo(...route[point]);
+      context.moveTo(...projectedRoute[0]);
+      for (let point = 1; point <= index; point++) context.lineTo(...projectedRoute[point]);
       context.lineTo(...tip);
     } else {
       context.moveTo(...tip);
