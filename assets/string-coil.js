@@ -68,6 +68,7 @@
   const frameOutline = new Path2D(silhouette + stringBed + throat);
   const bedOutline = new Path2D(stringBed);
   let angle = .33;
+  let turnScale = 1;
   let photoScale = .50;
   let top = 129;
   const left = 368;
@@ -76,7 +77,7 @@
 
   // Align the moving string with the frame in the official front-on photograph.
   function project(x, y) {
-    const px = x * photoScale * 1.36;
+    const px = x * photoScale * 1.36 * turnScale;
     const py = y * photoScale * 1.36;
     return [left + px * Math.cos(angle) - py * Math.sin(angle),
       top + px * Math.sin(angle) + py * Math.cos(angle)];
@@ -85,7 +86,7 @@
   function positionPhoto() {
     context.translate(left, top);
     context.rotate(angle);
-    context.scale(photoScale, photoScale);
+    context.scale(photoScale * turnScale, photoScale);
     context.translate(-photoCentreX, -photoCentreY);
   }
 
@@ -139,7 +140,8 @@
 
     const zoom = Math.sin(progress * Math.PI);
     photoScale = .50 + zoom * .09;
-    angle = mix(.38, .23, smooth(progress));
+    angle = mix(.42, .23, smooth(progress)) + .18 * Math.sin(progress * Math.PI * 2);
+    turnScale = 1 - .20 * Math.sin(progress * Math.PI) ** 2;
     top = 129 + zoom * 18;
     const shadow = context.createRadialGradient(320, 407, 1, 320, 407, 122);
     shadow.addColorStop(0, '#25303726');
@@ -174,26 +176,60 @@
     if (finish > 0) drawPhoto(bedOutline, finish);
   }
 
-  const stage = scene.querySelector('.coil-stage');
-  let scheduled = false;
-  function update() {
-    scheduled = false;
-    const travel = Math.max(1, scene.offsetHeight - stage.offsetHeight);
-    const top = parseFloat(getComputedStyle(stage).top) || 0;
-    const progress = clamp((top - scene.getBoundingClientRect().top) / travel);
+  const replay = scene.querySelector('[data-coil-replay]');
+  let progress = 0;
+  let animationFrame = 0;
+  let visible = false;
+  let started = false;
+  let lastTime;
+
+  function render() {
+    replay.hidden = reducedMotion.matches;
     draw(reducedMotion.matches ? 1 : progress);
   }
 
-  function schedule() {
-    if (scheduled) return;
-    scheduled = true;
-    requestAnimationFrame(update);
+  function tick(time) {
+    animationFrame = 0;
+    if (lastTime !== undefined) progress = clamp(progress + Math.min(time - lastTime, 50) / 4400);
+    lastTime = time;
+    render();
+    if (progress < 1) animationFrame = requestAnimationFrame(tick);
   }
 
-  addEventListener('scroll', schedule, {passive: true});
-  new ResizeObserver(schedule).observe(stage);
-  reducedMotion.addEventListener('change', schedule);
-  photo.addEventListener('load', schedule);
+  function start() {
+    if (!visible || !photo.naturalWidth || reducedMotion.matches || progress >= 1 || animationFrame) return;
+    started = true;
+    lastTime = undefined;
+    animationFrame = requestAnimationFrame(tick);
+  }
+
+  function stop() {
+    cancelAnimationFrame(animationFrame);
+    animationFrame = 0;
+  }
+
+  const observer = new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    if (visible) start();
+    else stop();
+  }, {threshold: .22});
+  observer.observe(canvas);
+  replay.addEventListener('click', () => {
+    stop();
+    progress = 0;
+    render();
+    start();
+  });
+  new ResizeObserver(render).observe(canvas.parentElement);
+  reducedMotion.addEventListener('change', () => {
+    stop();
+    render();
+    if (started || visible) start();
+  });
+  photo.addEventListener('load', () => {
+    render();
+    start();
+  });
   photo.src = officialImage;
-  schedule();
+  render();
 })();
