@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Climate & strings | re.string Academy</title>
+<meta name="description" content="Understand how temperature, altitude and humidity affect your tennis strings and ball flight. Explore published string tests and compare climate scenarios.">
+<link rel="stylesheet" href="../../assets/site.css"><link rel="stylesheet" href="../../assets/court-theme.css"><link rel="stylesheet" href="climate.css">
+<script src="../../assets/court-theme.js" defer></script><script type="module" src="climate.mjs"></script></head>
+<body>
+<header><a class="logo" href="../../index.html" aria-label="re.string home">re<span class="ball" aria-hidden="true"></span>string</a><nav aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../academy.html" aria-current="page">Academy</a><a href="../strings/">Strings</a><a href="../../index.html#lab">Lab</a></nav></header>
+<main class="climate">
+ <div class="climate-hero"><div><a class="breadcrumb" href="../../academy.html">← Stringing Academy</a><h1>Same racket.<br>Different <em>conditions.</em></h1><p>From a chilly morning in London to a humid court in Hong Kong or thin air in Denver. Learn what changes, what doesn't, and which strings are worth trialling.</p><a class="cta" href="#conditions">Explore your conditions ↓</a></div><div class="hero-pattern" aria-hidden="true"></div></div>
+ <section id="conditions" aria-labelledby="conditions-title">
+  <div class="section-top"><div><h2 id="conditions-title">Where are you playing?</h2><p>Choose an example city scenario or enter your actual court conditions.</p></div><button class="quiet" id="reset">Reset to reference</button></div>
+  <div class="climate-layout">
+   <article class="controls">
+    <label for="city">Location scenario</label><select id="city"><option value="">Custom / reference conditions</option></select>
+    <p class="note" id="scenario-note">Reference: sea level, 20°C and 60% relative humidity.</p>
+    <div class="slider"><label for="temp">Air temperature <output id="temp-value" for="temp"></output></label><input id="temp" type="range" min="-10" max="50" step="1" value="20"><div class="range-ends"><span>−10°C</span><span>50°C</span></div></div>
+    <div class="slider"><label for="rh">Relative humidity <output id="rh-value" for="rh"></output></label><input id="rh" type="range" min="0" max="100" step="1" value="60"><div class="range-ends"><span>Dry</span><span>100%</span></div></div>
+    <div class="slider"><label for="alt">Court elevation <output id="alt-value" for="alt"></output></label><input id="alt" type="range" min="-400" max="4500" step="10" value="0"><div class="range-ends"><span>−400 m</span><span>4,500 m</span></div></div>
+    <div class="fields"><label>Playing environment<select id="venue"><option value="outdoor">Outdoor hard / grass</option><option value="clay">Outdoor clay</option><option value="indoor">Indoor court</option></select></label><label>Wind<select id="wind"><option value="calm">Calm / light wind</option><option value="strong">Strong or variable wind</option></select></label></div>
+    <label class="check"><input type="checkbox" id="wet"> Wet balls or wet-string exposure</label><label class="check"><input type="checkbox" id="storage"> Racket exposed to heat after stringing</label>
+   </article>
+   <div class="readout" aria-live="polite">
+    <article class="density">
+     <div class="subheading">Estimated air density</div><div class="density-line"><strong id="density">—</strong><span>kg/m³</span></div>
+     <p id="density-delta"></p><div class="density-meter" aria-hidden="true"><div class="density-reference"></div><div id="density-marker" class="density-marker"></div></div><div class="range-ends"><span>Thin air</span><span>Reference</span><span>Dense air</span></div><p id="flight"></p><small>Physics estimate against sea level, 20°C, 60% RH. Not a prediction of shot distance.</small>
+    </article>
+    <div class="impact-grid">
+      <article><h3>🌡 Temperature</h3><p id="thermal"></p></article>
+      <article><h3>💧 Moisture</h3><p id="moisture"></p></article>
+      <article><h3>⛰ Altitude</h3><p id="altitude"></p></article>
+      <article><h3>🎾 Storage & court</h3><p id="storage-info"></p><p id="venue-info"></p><p id="wind-info"></p></article>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section id="finder" aria-labelledby="finder-title">
+   <div class="section-top"><div><h2 id="finder-title">Find strings for your game</h2><p>Combine your conditions with your playing priorities, then explore individual models.</p></div><a href="../strings/#finder">Full string finder ↗</a></div>
+   <article class="finder-box">
+    <div class="fields finder-fields"><label>Playing level<select id="player-level"><option value="beginner">Beginner</option><option value="club" selected>Club / recreational</option><option value="advanced">Competitive / advanced</option></select></label><label>Main priority<select id="goal"><option value="balanced">All-round feel</option><option value="comfort">Comfort</option><option value="power">Power / depth</option><option value="control">Control</option><option value="spin">Spin</option><option value="durability">Durability</option></select></label><label>Current response<select id="feel"><option value="fine">Feels fine / unsure</option><option value="firm">Too firm</option><option value="lively">Too lively</option></select></label></div>
+    <div class="finder-results"><div><h3>Material families to trial</h3><div id="family-picks"></div><p class="note">Educational trial order, not lab-scored recommendations or a guarantee of suitability.</p></div><div><h3>What to discuss with your stringer</h3><ul id="trial-advice"></ul></div></div>
+    <h3>Examples from the re.string catalogue</h3><div id="shortlist" class="model-cards" aria-live="polite"><p>Loading models…</p></div>
+   </article>
+   <article class="model-box">
+    <h3>Investigate any catalogue string</h3><p>Inspect the evidence for the particular product, rather than assuming every polyester or multifilament behaves identically.</p>
+    <div class="fields"><label>Search brand or model<input type="search" id="model-search" placeholder="e.g. Luxilon, RPM Blast"></label><label>Material filter<select id="model-family"><option value="">All materials</option></select></label><label>Choose a model<select id="model" disabled><option>Loading catalogue…</option></select></label></div>
+    <p id="model-status" class="note" role="status"></p><div id="model-detail" aria-live="polite"></div>
+    <p><a href="../strings/#catalogue">Browse all strings, gauges and colours ↗</a></p>
+   </article>
+ </section>
+ <section id="evidence" aria-labelledby="evidence-title">
+  <div class="section-top"><div><h2 id="evidence-title">Measured temperature response</h2><p>14 historical samples tested by Lindsey & Cross in 2016. Compare longitudinal stiffness change across measured spans.</p></div><a href="https://twu.tennis-warehouse.com/learning_center/temperature.php" target="_blank" rel="noopener">Original research ↗</a></div>
+  <article class="chart-box">
+   <div class="fields"><label>Temperature span<select id="span"><option value="20-40">20°C → 40°C (warm to hot)</option><option value="0-20">0°C → 20°C (cold to mild)</option><option value="0-40">0°C → 40°C (cold to hot)</option></select></label><label>Test material<select id="test-family"><option value="all">All samples</option><option>Polyester</option><option>Nylon</option><option>Natural gut</option><option>Aramid (Kevlar)</option><option>Nylon/polyolefin</option></select></label></div>
+   <div class="chart-legend"><span>← Softer at higher temperature</span><span>Firmer →</span></div>
+   <p id="chart-summary" class="note"></p><div id="chart" class="chart" aria-label="Reported relative changes in stiffness"></div>
+   <p id="chart-note" class="note">Single-string test, not racket stringbed stiffness or percentage tension loss. The measured values are reported only at the published spans; no intermediate-temperature interpolation.</p>
+   <details><summary>How to interpret this experiment</summary><p>In one test, researchers stretched individual samples in a temperature-controlled rig and calculated stiffness after a relaxation period. A separate post-stringing heating experiment found substantially greater relaxation after heat exposure. These are not match-play measurements, and changing tension by the same percentage is not justified. Product formulations may have changed since 2016. The article's narrative and table conflict about some cold readings and V-Torque's material classification; those are retained as reported, with warnings.</p></details>
+  </article>
+ </section>
+ <section id="materials" aria-labelledby="materials-title">
+  <h2 id="materials-title">How the materials compare</h2><p>Read the response of each string family in heat, cold, moisture and at elevation. Exact performance differs by construction, gauge and age.</p><div id="materials-grid" class="material-grid"></div>
+ </section>
+ <section id="research" aria-labelledby="research-title">
+  <h2 id="research-title">Research & limitations</h2>
+  <div class="research-grid">
+   <article><h3>Heat history matters</h3><p>TWU's separate 40°C heating protocol after stabilisation recorded 30–76% more <em>tension loss relative to room-temperature loss</em> depending on sample. This is not a 30–76% reduction from reference tension. Keeping heat exposure consistent matters.</p></article>
+   <article><h3>Humidity evidence is incomplete</h3><p>Natural gut is moisture sensitive even though modern coatings offer protection. Nylon can take up moisture; polyester generally takes up less. A 2025 exploratory study reported material-dependent changes under combined heat and humidity, but the conditions are confounded and not a validated model-level prediction. Harp-string research supports the gut mechanism only, not tennis-specific percentages.</p></article>
+   <article><h3>Ball ≠ string</h3><p>Higher temperature affects ball rubber and gas; moisture affects felt. Lower pressure at elevation changes pressurised-ball rebound. The ITF specifies high-altitude balls for use above 1,219 m; Type 3 balls are also recommended there. Neither rule establishes a required string tension increase.</p></article>
+   <article><h3>What we still need</h3><p>Matched tests across humidity, temperature, gauge, coating, ageing and racket type; on-court validation at different elevations; and contemporary matched models. No product receives a made-up climate score or tension adjustment.</p></article>
+  </div>
+  <details><summary>Air-density calculation and assumptions</summary><p>Estimated atmospheric pressure follows the standard low-altitude pressure curve. Density is calculated from dry-air and water-vapour partial pressures at the selected temperature. Weather pressure deviations, wind, spin, balls and court dynamics are not modelled. This is a comparison tool, not a forecast.</p></details>
+  <h3>Sources</h3><ol id="sources"></ol>
+ </section>
+</main><footer>re.string · Educational guidance; follow manufacturer instructions. Scenario values are illustrative, not weather observations.</footer>
+</body></html>
