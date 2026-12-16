@@ -1,1 +1,118 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>re.string — Tennis intelligence</title><style>*{box-sizing:border-box}body{margin:0;background:#191a19;color:#eee;font:16px system-ui}header,main{max-width:1200px;margin:auto;padding:25px}header{display:flex;gap:24px;align-items:center;flex-wrap:wrap}b.logo{font-size:32px;letter-spacing:-2px}.ball{display:inline-block;width:12px;height:12px;border-radius:50%;background:#d6fa49;position:relative;overflow:hidden}.ball:after{content:'';position:absolute;border:1px solid #64752b;border-radius:50%;width:12px;height:18px;left:-6px;top:-3px}button,input,select{font:inherit;padding:12px;background:#292c29;color:#eee;border:1px solid #555;border-radius:8px}button{cursor:pointer}button:hover{border-color:#d6fa49}section{padding:30px 0}h1{font-size:clamp(48px,8vw,100px);line-height:1;letter-spacing:-.06em;margin:20px 0}h2{font-size:32px}p,small{color:#b4bab4}.accent{color:#d6fa49}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}article{background:#242724;border:1px solid #3a403a;border-radius:12px;padding:22px}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:12px;border-bottom:1px solid #393d39} .scroll{overflow:auto}nav{display:flex;gap:12px;flex-wrap:wrap}a{color:#d6fa49}input[type=range]{width:100%}</style><header><b class="logo">re<span class="ball"></span>string</b><nav><a href="#tour">Pro tour</a><a href="#strings">Strings</a><a href="#lab">Lab</a><a href="#locker">My locker</a></nav></header><main><section><small class="accent">THE TENNIS STRING INTELLIGENCE PLATFORM</small><h1>Every string.<br><span class="accent">Every advantage.</span></h1><p>Explore professional setups, understand materials and track your own equipment.</p><a href="#tour">Explore the tour →</a></section><section id="tour"><h2>Pro tour directory</h2><p>Starter player index. Rankings and equipment observations require dated sources; unknown values are not estimated.</p><input id="search" placeholder="Search player" aria-label="Search player"><button id="go">Search</button> <select id="tourFilter" aria-label="Tour"><option>All</option><option>ATP</option><option>WTA</option><option>Legends</option></select><p id="count"></p><div class="scroll"><table><thead><tr><th>Player</th><th>Tour</th><th>World rank</th><th>String setup</th></tr></thead><tbody id="rows"></tbody></table></div></section><section id="strings"><h2>String explorer</h2><div class="grid" id="catalog"></div></section><section id="lab"><h2>Tension lab</h2><article><label for="tension">Reference tension</label><h2 id="reading"></h2><input id="tension" type="range" min="10" max="35" step=".5" value="23"><p id="guide"></p><small>General guidance, not measured string-bed stiffness. Follow racket manufacturer limits.</small></article></section><section id="locker"><h2>My locker</h2><p>Saved on this browser only.</p><form id="job"><input name="racket" placeholder="Racket" required><input name="string" placeholder="String" required><input name="kg" type="number" min="5" max="40" step=".5" placeholder="Tension kg" required><button>Save setup</button></form><div id="jobs"></div></section><section><h2>Professional stringers</h2><p>Verified directory planned. No unverified profiles are published.</p><h2>Academy</h2><div class="grid"><article><h3>Polyester</h3>Typically firmer, suited to players seeking control and spin.</article><article><h3>Multifilament</h3>Typically softer, with more comfort and power.</article><article><h3>Natural gut</h3>Elastic, comfortable and generally excellent tension retention.</article><article><h3>Hybrids</h3>Different mains and crosses combine material characteristics.</article></div></section></main><script>const groups={ATP:'Carlos Alcaraz,Jannik Sinner,Novak Djokovic,Daniil Medvedev,Alexander Zverev,Taylor Fritz,Ben Shelton,Jack Draper,Holger Rune,Andrey Rublev,Stefanos Tsitsipas,Frances Tiafoe,Tommy Paul,Alex de Minaur,Casper Ruud,Grigor Dimitrov,Adrian Mannarino,Karen Khachanov,Lorenzo Musetti,Hubert Hurkacz',WTA:'Aryna Sabalenka,Iga Swiatek,Coco Gauff,Elena Rybakina,Jessica Pegula,Madison Keys,Jasmine Paolini,Qinwen Zheng,Emma Raducanu,Naomi Osaka,Ons Jabeur,Karolina Muchova,Mirra Andreeva,Emma Navarro,Elina Svitolina',Legends:'Roger Federer,Rafael Nadal,Serena Williams,Andre Agassi,Pete Sampras,Steffi Graf,Andy Murray,Martina Navratilova,Chris Evert,Bjorn Borg'};const players=Object.entries(groups).flatMap(([tour,names])=>names.split(',').map(name=>({tour,name})));const $=id=>document.getElementById(id);function render(){const q=$('search').value.toLowerCase(),t=$('tourFilter').value;const p=players.filter(x=>x.name.toLowerCase().includes(q)&&(t==='All'||x.tour===t));$('count').textContent=p.length+' players';$('rows').innerHTML=p.map(x=>'<tr><td>'+x.name+'</td><td>'+x.tour+'</td><td>—</td><td>Awaiting verification</td></tr>').join('')} $('search').oninput=render;$('go').onclick=render;$('tourFilter').onchange=render;render();const strings=[['Luxilon ALU Power','Polyester'],['Luxilon 4G','Polyester'],['Babolat RPM Blast','Polyester'],['Babolat VS Touch','Natural gut'],['Yonex Poly Tour Pro','Polyester'],['HEAD Lynx Tour','Polyester'],['Tecnifibre X-One Biphase','Multifilament'],['Wilson NXT','Multifilament'],['Solinco Hyper-G','Polyester']];$('catalog').innerHTML=strings.map(s=>'<article><h3>'+s[0]+'</h3><p>'+s[1]+'</p></article>').join('');function tension(){let v=+$('tension').value;$('reading').textContent=v+' kg / '+(v*2.20462).toFixed(1)+' lbs';$('guide').textContent=v<21?'Lower reference tension generally increases comfort and launch.':v>26?'Higher reference tension generally gives a firmer response.':'Moderate reference tension; adjust to material and racket.'}$('tension').oninput=tension;tension();let jobs=[];try{jobs=JSON.parse(localStorage.getItem('restring-jobs')||'[]')}catch{}function show(){ $('jobs').replaceChildren(...jobs.map(j=>{let p=document.createElement('p');p.textContent=j.racket+' · '+j.string+' · '+j.kg+' kg';return p}))} $('job').onsubmit=e=>{e.preventDefault();jobs.push(Object.fromEntries(new FormData(e.target)));localStorage.setItem('restring-jobs',JSON.stringify(jobs));show();e.target.reset()};show();</script></html>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Re.string — Tennis strings, setups and restring history</title><meta name="description" content="Find a tennis string to try, compare pro setups and keep a restring history for every racket."><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/court-theme.css"><link rel="stylesheet" href="assets/opening.css"><script src="assets/court-theme.js" defer></script><header><b class="logo">re<span class="ball"></span>string</b><nav><a href="#tour">Pro tour</a><a href="modules/strings/">Strings</a><a href="academy.html">Academy</a><a href="#lab">Lab</a><a href="#locker">My locker</a><a href="stringers/">Stringers</a></nav></header><main>
+<section class="opening" aria-labelledby="opening-title">
+  <div class="bag-heading">
+    <div class="bag-heading-copy">
+      <h1 id="opening-title">Find the strings<br>that fit your game.</h1>
+      <p>More depth, a firmer response or a softer feel? Start with what you want to change. Find a string to try, then keep a record of how it plays in your racket.</p>
+      <div class="opening-actions">
+        <a class="cta" href="#setup">Find my setup →</a>
+        <a href="#bag">Open my racket bag</a>
+      </div>
+    </div>
+    <div class="court-lines" aria-hidden="true"></div>
+  </div>
+  <div class="opening-paths">
+    <a href="modules/strings/"><strong>Compare strings</strong><span>Filter by material, gauge and colour.</span></a>
+    <a href="#tour"><strong>See what the pros use</strong><span>Compare their reported mains and crosses with yours.</span></a>
+    <a href="stringers/"><strong>Find a stringer</strong><span>Browse local services and arrange your next restring.</span></a>
+  </div>
+</section>
+<section id="string-guide" aria-labelledby="guide-title">
+  <div class="section-heading">
+    <div><h2 id="guide-title">What would you change about your setup?</h2>
+    <p>The string bed is where the ball meets the racket. Start with one change so you can tell what made the difference.</p></div>
+    <a class="hero-link" href="academy.html">Explore the Stringing Academy →</a>
+  </div>
+  <div class="guide-grid">
+    <details><summary>It feels too firm</summary><p>Consider a multifilament if you’d like a softer response. If you’re keeping the same string, ask your stringer whether a small drop in tension within your racket’s range would suit you.</p><a href="#lab">Explore tension →</a></details>
+    <details><summary>I break strings too often</summary><p>Try a thicker version of your current string before switching materials. Log the restring and note how long it lasts and whether you still like the feel.</p><a href="modules/strings/">Compare gauges →</a></details>
+    <details><summary>I’m curious about hybrids</summary><p>A hybrid uses different strings in the mains and crosses. See which combinations are reported on tour, then log both strings and tensions if you try one.</p><a href="#tour">Explore pro setups →</a></details>
+  </div>
+  <details class="guide-sources"><summary>Further reading on tennis strings</summary>
+    <ul>
+      <li><a href="https://www.stringersworld.com/tennis-string-advice/">Stringers’ World · Tennis string advice</a></li>
+      <li><a href="https://www.forbes.com/sites/timnewcomb/2022/12/05/understanding-tennis-string-construction-and-why-it-matters/">Forbes · Understanding tennis string construction</a></li>
+      <li><a href="https://www.wilson.com/en-gb/blogs/blog/how-to-choose-a-tennis-string">Wilson · How to choose a tennis string</a></li>
+      <li><a href="https://twu.tennis-warehouse.com/learning_center/stringstiffness.php">Tennis Warehouse University · String stiffness</a></li>
+    </ul>
+  </details>
+</section>
+<section id="bag" aria-labelledby="bag-title">
+  <div class="bag-heading">
+    <div class="bag-heading-copy"><h2 id="bag-title">Your racket bag<span class="accent">.</span></h2>
+    <p>See what’s strung, what’s due and who did the job.</p>
+    <a class="cta" href="#locker">Log a restring →</a></div>
+    <div class="court-lines" aria-hidden="true"></div>
+  </div>
+  <p id="bag-example-label" class="example-label" hidden>Example racket bag</p>
+  <div id="bag-example" class="bag-grid" hidden>
+    <article class="history-panel"><h3>Racket history</h3>
+      <div class="bag-entry"><strong>Match racket</strong><p>Hyper-G / VS Touch · 23/24 kg</p><small>8 November · “Good touch at net”</small></div>
+      <div class="bag-entry"><strong>Backup racket</strong><p>Poly Tour Pro · 22 kg</p><small>24 October · “Softer on returns”</small></div>
+    </article>
+    <article class="reminder-panel"><h3>Restring reminders</h3>
+      <div class="bag-entry"><strong>Match racket</strong><p class="due-status">Due in 8 days</p></div>
+      <div class="bag-entry"><strong>Backup racket</strong><p class="due-status overdue">4 days overdue</p></div>
+    </article>
+    <article class="stringer-panel"><h3>Your stringers</h3>
+      <div class="bag-entry"><strong>Club stringer</strong><p>2 logged restrings</p><small>Last visit 8 November</small></div>
+      <a href="stringers/">Find a local stringer →</a>
+    </article>
+  </div>
+  <div id="bag-live" class="bag-grid">
+    <article class="history-panel"><h3>Racket history</h3><p class="bag-stats" id="bag-stats"></p><div id="bag-history"></div></article>
+    <article class="reminder-panel"><h3>Restring reminders</h3><div id="bag-reminders"></div></article>
+    <article class="stringer-panel"><h3>Your stringers</h3><div id="bag-stringers"></div><a href="stringers/">Find a local stringer →</a></article>
+  </div>
+</section>
+<section class="hero setup-hero" aria-labelledby="headline">
+  <div>
+    <h2 id="headline">Find your<br><span class="accent">string setup.</span></h2>
+    <p>Choose a priority and get a starting point to try on court.</p>
+    <a class="hero-link" href="#locker">Open My Locker ↓</a>
+  </div>
+  <form id="setup" class="setup-card">
+    <h2>Build your setup</h2>
+    <label>What do you want more of?
+      <select name="goal"><option>Comfort</option><option>Control</option><option>Spin</option><option>Power</option><option>Durability</option></select>
+    </label>
+    <label>Current string material
+      <select name="material"><option value="">Unsure or first setup</option><option>Polyester</option><option>Multifilament</option><option>Natural gut</option><option>Synthetic gut</option><option>Hybrid</option></select>
+    </label>
+    <label>Current tension in kg (optional)
+      <input name="reference" type="number" min="5" max="40" step="0.1" inputmode="decimal" placeholder="e.g. 23">
+    </label>
+    <button type="submit">Find a string →</button>
+    <div id="setup-result" aria-live="polite"></div>
+  </form>
+</section>
+<section id="tour">
+  <div class="section-heading">
+    <div><h2>Pro Tour</h2><p>Explore ATP, WTA, legends and UTR Pro Tennis Tour players. Open a player to see their ranking and setup sources.</p></div>
+    <a class="hero-link" href="pro-tour/">Full player directory →</a>
+  </div>
+  <div class="tour-filters">
+    <label>Player<input id="search" type="search" placeholder="Search by name"></label>
+    <label>Tour<select id="tourFilter"><option value="">All tours</option><option>ATP</option><option>WTA</option><option>Legends</option><option value="UTR PTT">UTR Pro Tennis Tour</option></select></label>
+    <label class="checkbox"><input id="known" type="checkbox" checked> Documented setups only</label>
+  </div>
+  <p id="count" role="status">Loading players…</p>
+  <div class="tour-grid" id="rows"></div>
+</section>
+<section id="strings"><h2>String database</h2><p><a href="modules/strings/">Browse and compare the full string catalogue →</a></p><div class="grid" id="catalog"></div></section><section id="lab"><h2>Tension lab</h2><article><label for="tension">Reference tension</label><h2 id="reading"></h2><input id="tension" type="range" min="10" max="35" step=".5" value="23"><p id="guide"></p><small>General guidance, not measured string-bed stiffness. Follow racket manufacturer limits.</small></article></section><section id="locker">
+  <h2>My Locker</h2><p>Log a restring. Your history is saved on this browser.</p>
+  <form id="job" class="locker-form">
+    <label>Racket name<input name="racket" maxlength="100" placeholder="e.g. Match racket" required></label>
+    <label>Mains string<input name="string" maxlength="100" required></label>
+    <label>Mains tension (kg)<input name="kg" type="number" min="5" max="40" step="any" required></label>
+    <label>Crosses string (optional)<input name="crosses" maxlength="100"></label>
+    <label>Crosses tension (kg)<input name="crossKg" type="number" min="5" max="40" step="any"></label>
+    <label>Date strung<input name="strungAt" type="date" required></label>
+    <label>Remind after (days)<input name="interval" type="number" min="1" max="730"></label>
+    <label>Cost (£)<input name="cost" type="number" min="0" max="999" step=".01"></label>
+    <label>Stringer<input name="stringer" maxlength="100"></label>
+    <label>Notes<input name="notes" maxlength="300" placeholder="How did it play?"></label>
+    <button type="submit">Save restring</button>
+  </form>
+  <p id="job-status" role="status"></p><div id="jobs"></div>
+</section><section><h2 id="stringers">Professional stringers</h2><p><a href="stringers/">Find a local tennis stringer →</a></p><h2 id="academy">Stringing Academy</h2><p><a href="academy.html">Open lessons and knowledge checks →</a></p><div class="grid"><article><h3>Polyester</h3>Typically firmer, suited to players seeking control and spin.</article><article><h3>Multifilament</h3>Typically softer, with more comfort and power.</article><article><h3>Natural gut</h3>Elastic, comfortable and generally excellent tension retention.</article><article><h3>Hybrids</h3>Different mains and crosses combine material characteristics.</article></div></section></main><footer>re.string — Independent tennis equipment intelligence. Data coverage is evolving.</footer><script src="assets/data.js"></script><script src="assets/site.js"></script><script src="assets/locker.js"></script><script src="assets/setup.js"></script><script src="assets/tour.js"></script></html>

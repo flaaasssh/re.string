@@ -1,0 +1,2 @@
+const $ = id => document.getElementById(id);
+$('catalog').innerHTML=strings.map(s=>'<article><h3>'+s[0]+'</h3><p>'+s[1]+'</p></article>').join('');function tension(){let v=+$('tension').value;$('reading').textContent=v+' kg / '+(v*2.20462).toFixed(1)+' lbs';$('guide').textContent=v<21?'Lower reference tension generally increases comfort and launch.':v>26?'Higher reference tension generally gives a firmer response.':'Moderate reference tension; adjust to material and racket.'}$('tension').oninput=tension;tension();

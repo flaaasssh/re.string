@@ -1,0 +1,172 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f5ef;
+  --card: #fffdf9;
+  --ink: #20312b;
+  --muted: #505e54;
+  --line: #d7ded4;
+  --court: #dfead9;
+  --accent: #046a38;
+  --secondary: #582c83;
+  --wash: #eee6f1;
+}
+:root[data-court="roland-garros"] {
+  --paper: #f1f3f4;
+  --card: #fffaf6;
+  --ink: #3c2b25;
+  --muted: #6d5146;
+  --line: #e9d4c1;
+  --court: color-mix(in srgb, #e3783b 28%, #f1f3f4);
+  --accent: #c23b22;
+  --secondary: #8b3519;
+  --wash: color-mix(in srgb, #cb5223 17%, #f1f3f4);
+}
+:root[data-court="australian-open"] {
+  --paper: #e8f7ff;
+  --card: #fcfeff;
+  --ink: #142e43;
+  --muted: #425e72;
+  --line: #bad8ea;
+  --court: color-mix(in srgb, #1e8fd5 27%, #e8f7ff);
+  --accent: #005b85;
+  --secondary: #235584;
+  --wash: color-mix(in srgb, #377db8 18%, #e8f7ff);
+  --court-edge: #377db8;
+  --court-mark: #1e8fd5;
+}
+:root[data-court="us-open"] {
+  --paper: #f2f5f2;
+  --card: #fcfdfa;
+  --ink: #202c3c;
+  --muted: #4c5865;
+  --line: #d3dfd0;
+  --court: color-mix(in srgb, #3c638e 23%, #f2f5f2);
+  --accent: #3c638e;
+  --secondary: #405b35;
+  --wash: color-mix(in srgb, #6c935c 23%, #f2f5f2);
+  --court-mark: #6c935c;
+}
+body { background: var(--paper); color: var(--ink); }
+header { background: var(--paper); color: var(--ink); border-color: var(--line); flex-wrap: wrap; gap: 12px; }
+nav a, p, small, footer, .modules span { color: var(--muted); }
+a, nav a:hover, summary, .accent, .topic span:last-child { color: var(--accent); }
+.ball { background: var(--accent); }
+article, .tour-grid a, .setup-card, dialog, .compare-dialog, .modules a { background: var(--card); color: var(--ink); border-color: var(--line); }
+section:not(.hero), footer, td, .bag-entry, .scroll { border-color: var(--line); }
+input, select, button { background: var(--card); color: var(--ink); border-color: var(--line); }
+input:focus, select:focus, a:focus-visible, button:focus-visible { outline-color: var(--accent); }
+input[type="range"] { accent-color: var(--accent); }
+button:hover, .tour-grid a:hover { border-color: var(--accent); }
+.cta, button[type="submit"] { background: var(--accent); color: white; border-color: var(--accent); }
+.bag-entry button, .compare-button, .setup-card .setup-save { color: var(--accent); border-color: var(--line); }
+.tour-grid strong { color: var(--ink); }
+th, tr:nth-child(even), tr:hover { background: var(--court); color: var(--ink); }
+.setup-hero { background: var(--card); border-color: var(--line); min-height: auto; margin-top: 30px; padding: clamp(24px, 4vw, 54px); }
+.setup-hero h2#headline { font-size: clamp(36px, 5vw, 72px); line-height: 1; }
+.setup-card { background: var(--paper); }
+#catalog article::before { background: repeating-linear-gradient(135deg, transparent 0 6px, var(--line) 7px 8px), var(--court); }
+.court-picker { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+.court-picker select { width: auto; padding: 7px 10px; }
+#bag { padding-top: 0; }
+.bag-heading { position: relative; overflow: hidden; isolation: isolate; padding: clamp(26px, 5vw, 72px); border-radius: 24px; background: var(--court); }
+.bag-heading-copy { position: relative; z-index: 1; }
+.bag-heading h1 { margin: 0 0 14px; font-size: clamp(42px, 7vw, 90px); }
+.bag-heading p { font-size: clamp(15px, 2vw, 20px); margin: 0 0 22px; }
+.court-lines { position: absolute; right: -5%; top: -27%; width: 48%; height: 155%; transform: rotate(-24deg); border: 2px solid var(--card); opacity: .8; background: linear-gradient(90deg, transparent 13%, var(--card) 13% 14%, transparent 14% 86%, var(--card) 86% 87%, transparent 87%), linear-gradient(0deg, transparent 49%, var(--card) 49% 50%, transparent 50%); }
+.court-lines::after { content: ""; position: absolute; inset: 24% 14%; border: 2px solid var(--card); background: linear-gradient(90deg, transparent 49%, var(--card) 49% 50%, transparent 50%); }
+.bag-grid { margin-top: 16px; grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr)); }
+.bag-grid article { border-top: 4px solid var(--line); padding: clamp(16px, 2.5vw, 26px); border-radius: 16px; }
+.bag-grid .history-panel { border-top-color: var(--accent); }
+.bag-grid .reminder-panel { border-top-color: var(--secondary); }
+.bag-grid .stringer-panel { border-top-color: var(--muted); }
+.bag-stats, .example-label, .due-status { font-size: 13px; font-weight: 700; }
+.example-label { margin: 18px 0 -7px; }
+.due-status { display: inline-block; border-radius: 20px; background: var(--wash); color: var(--secondary); padding: 4px 9px; }
+.due-status.overdue { background: #f8e1dc; color: #842e23; }
+.reminder-panel .bag-entry button { display: block; }
+[hidden] { display: none !important; }
+@media (max-width: 800px) {
+  .bag-grid { grid-template-columns: 1fr; }
+  .court-lines { opacity: .48; }
+}
+
+:root[data-court="australian-open"] .bag-heading {
+  border: 1px solid var(--court-edge);
+}
+:root[data-court="australian-open"] .bag-grid .history-panel {
+  border-top-color: var(--court-mark);
+}
+
+:root[data-court="us-open"] .bag-grid .history-panel {
+  border-top-color: var(--court-mark);
+}
+
+/* Court surfaces carry the tournament colours; cards keep text easy to read. */
+:root {
+  --paper: #d0dccb;
+  --card: #f1f3e9;
+  --surface: #24583b;
+  --surface-deep: #123924;
+  --court-line: #f0efdc;
+  --court-copy: #fbfaf0;
+}
+:root[data-court="roland-garros"] {
+  --paper: #e4bda6;
+  --card: #fff1e5;
+  --surface: #a3462a;
+  --surface-deep: #75321f;
+  --court-line: #fff1d8;
+}
+:root[data-court="australian-open"] {
+  --paper: #b5d5e9;
+  --card: #eff8fc;
+  --surface: #2675aa;
+  --surface-deep: #12456e;
+  --court-line: #edf8ff;
+}
+:root[data-court="us-open"] {
+  --paper: #bdced6;
+  --card: #eef4f4;
+  --surface: #3c638e;
+  --surface-deep: #213e5f;
+  --court-line: #eff5ed;
+}
+header { border-bottom: 3px solid var(--surface); }
+.bag-heading {
+  background:
+    repeating-radial-gradient(circle at 37% 61%, #ffffff14 0 1px, transparent 1px 4px) 0 0 / 7px 7px,
+    repeating-radial-gradient(circle at 73% 28%, #00000019 0 1px, transparent 1px 5px) 0 0 / 11px 11px,
+    linear-gradient(115deg, var(--surface-deep) 4%, var(--surface) 76%);
+  color: var(--court-copy);
+  border: 1px solid var(--surface-deep);
+}
+.bag-heading h1 .accent, .bag-heading p { color: var(--court-copy); }
+.bag-heading .cta { background: var(--court-copy); color: var(--surface-deep); }
+.court-lines {
+  border-color: var(--court-line);
+  background:
+    linear-gradient(90deg, transparent 13%, var(--court-line) 13% 14%, transparent 14% 86%, var(--court-line) 86% 87%, transparent 87%),
+    linear-gradient(0deg, transparent 49%, var(--court-line) 49% 50%, transparent 50%);
+}
+.court-lines::after {
+  border-color: var(--court-line);
+  background: linear-gradient(90deg, transparent 49%, var(--court-line) 49% 50%, transparent 50%);
+}
+:root[data-court="roland-garros"] .bag-heading {
+  background:
+    repeating-radial-gradient(circle at 28% 54%, #ffc69729 0 .8px, transparent 1px 3px) 0 0 / 5px 7px,
+    repeating-radial-gradient(circle at 61% 38%, #35120845 0 .7px, transparent 1px 4px) 2px 1px / 9px 11px,
+    radial-gradient(ellipse at 86% 16%, #cb5223 0%, transparent 55%),
+    linear-gradient(116deg, var(--surface-deep), var(--surface));
+}
+@media (max-width: 800px) {
+  .court-lines { opacity: .27; }
+}
+
+@keyframes logo-ball-bounce {
+  0%, 100% { transform: translateY(0) scale(1.16, .84); animation-timing-function: cubic-bezier(.18, .65, .45, 1); }
+  50% { transform: translateY(-8px) scale(1); animation-timing-function: cubic-bezier(.55, 0, .82, .35); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .logo .ball { animation: logo-ball-bounce .85s infinite; transform-origin: center bottom; }
+}
