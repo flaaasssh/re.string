@@ -47,11 +47,12 @@
     const direction = index % 2 ? -1 : 1;
     return [[span * direction, y], [-span * direction, y]];
   }));
-  const route = [
-    ...mains,
-    {x: 97, y: -65}, {x: 84, y: -93}, {x: 63, y: -117},
-    ...crosses.map(point => ({...point, z: 1.6 + 1.2 * Math.cos(Math.PI * ((point.x + 91.8) / 10.8 + Math.floor(point.pass)))}))
-  ];
+  // The two ends share the same turn around the upper-right rim.
+  const mainEnd = [...mains].reverse();
+  const crossEnd = crosses.map(point => ({...point,
+    z: 1.6 + 1.2 * Math.cos(Math.PI * ((point.x + 91.8) / 10.8 + Math.floor(point.pass)))
+  }));
+  const rimTurn = [{x: 97, y: -65}, {x: 84, y: -93}, {x: 63, y: -117}];
 
   const photo = new Image();
   const officialImage = 'https://cdn-mdb.head.com/CDN3/D/231105/3/683x911/gravity-pro-2025.webp';
@@ -159,12 +160,24 @@
   }
 
   const captions = [
-    ['One continuous string', 'Follow the free end as it feeds from the coil and through the frame.'],
-    ['Thread the mains', 'Feed through a grommet, pull tension, then clamp before starting the next main.'],
-    ['Turn into the crosses', 'Follow the strand as it turns around the outside of the frame.'],
-    ['Weave the crosses', 'Weave across the mains, pull tension and clamp. Reverse the weave on the next row.'],
-    ['Finish the racket', 'The string bed is complete. In the video, the stringer ties off, trims the tail and releases the frame.']
+    ['One continuous string', 'Scroll to watch the string bed take shape.'],
+    ['Mains and crosses together', 'The vertical mains and horizontal crosses fill at the same time.'],
+    ['Finished string bed', 'The completed 18 × 20 pattern sits flush to the frame.']
   ];
+
+  function visiblePath(route, progress) {
+    const position = progress * (route.length - 1);
+    const index = Math.floor(position);
+    const points = route.slice(0, index + 1);
+    if (index < route.length - 1) {
+      const current = route[index];
+      const next = route[index + 1];
+      const fraction = position - index;
+      points.push({x: mix(current.x, next.x, fraction), y: mix(current.y, next.y, fraction),
+        z: mix(current.z ?? 1, next.z ?? 1, fraction)});
+    }
+    return points;
+  }
   const stepTitle = scene.querySelector('[data-coil-step]');
   const stepDetail = scene.querySelector('[data-coil-detail]');
 
@@ -178,79 +191,51 @@
     }
     context.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
     context.clearRect(0, 0, width, height);
-    const step = progress < .17 ? 0 : progress < .515 ? 1 : progress < .54 ? 2 : progress < .99 ? 3 : 4;
+    const step = progress < .17 ? 0 : progress < .99 ? 1 : 2;
     if (stepTitle.textContent !== captions[step][0]) {
       stepTitle.textContent = captions[step][0];
       stepDetail.textContent = captions[step][1];
     }
 
     yaw = mix(-.30, .17, smooth(progress));
-    const projectedRoute = route.map(point => project(point.x, point.y, point.z ?? 1).slice(0, 2));
 
     packet(1 - .55 * smooth(clamp((progress - .08) / .15)));
     drawMount(smooth(clamp((progress - .14) / .12)) * (1 - smooth(clamp((progress - .98) / .02))));
     drawRacket();
 
     const travel = clamp((progress - .17) / .82);
-    const position = travel * (route.length - 1);
-    const index = Math.floor(position);
-    const [x, y] = projectedRoute[index];
-    const [nextX, nextY] = projectedRoute[Math.min(index + 1, route.length - 1)];
-    const lead = smooth(clamp((progress - .08) / .09));
-    const coilStart = [546, 148];
-    const tip = [mix(coilStart[0], mix(x, nextX, position - index), lead),
-      mix(coilStart[1], mix(y, nextY, position - index), lead)];
-
-    const tail = route[index];
-    const installed = tail.pass;
-    if (lead === 1 && travel < 1 && Number.isFinite(installed)) {
-      const phaseRoute = index < mains.length ? mains : crosses;
-      const lastPass = Math.floor(installed);
-      const secured = phaseRoute.find(point => point.pass === lastPass);
-      if (secured && lastPass > 0) {
-        const [clampX, clampY] = project(secured.x, secured.y);
-        context.fillStyle = '#26343a';
-        context.strokeStyle = '#c7d0d4';
-        context.lineWidth = 1;
-        context.beginPath();
-        context.roundRect(clampX - 5, clampY - 3, 10, 6, 2);
-        context.fill();
-        context.stroke();
-      }
-    }
-
-    // A single stroke joins the installed path, the moving end and the remaining coil.
-    context.beginPath();
-    if (lead === 1) {
-      context.moveTo(...projectedRoute[0]);
-      for (let point = 1; point <= index; point++) context.lineTo(...projectedRoute[point]);
-      context.lineTo(...tip);
-    } else {
-      context.moveTo(...tip);
-    }
-    if (travel < 1) {
-      const loose = smooth(clamp((1 - travel) / .08));
-      const join = [mix(tip[0], coilStart[0], loose), mix(tip[1], coilStart[1], loose)];
-      context.quadraticCurveTo(mix(tip[0], join[0], .55), Math.min(tip[1], join[1]) - 24 * loose, ...join);
-      const samples = Math.ceil(280 * (1 - travel));
-      for (let point = 1; point <= samples; point++) {
+    const remaining = 1 - smooth(clamp(progress / .24));
+    if (remaining > 0) {
+      context.save();
+      context.globalAlpha = remaining;
+      context.beginPath();
+      for (let point = 0; point <= 280; point++) {
         const fraction = point / 280;
         const angle = -Math.PI / 2 + fraction * Math.PI * 12;
         const radius = mix(80, 27, fraction);
-        context.lineTo(mix(tip[0], 546 + radius * Math.cos(angle), loose),
-          mix(tip[1], 228 + radius * Math.sin(angle), loose));
+        const x = 546 + radius * Math.cos(angle);
+        const y = 228 + radius * Math.sin(angle);
+        if (point === 0) context.moveTo(x, y);
+        else context.lineTo(x, y);
       }
+      context.strokeStyle = '#ffe9ac';
+      context.lineWidth = 2.4;
+      context.stroke();
+      context.restore();
     }
-    context.strokeStyle = '#ffe9ac';
-    context.lineWidth = 2.4;
-    context.lineCap = 'round';
-    context.lineJoin = 'round';
-    context.stroke();
-    if (travel < 1 && lead > 0) {
-      context.fillStyle = '#fff8dc';
+
+    if (travel > 0) {
+      const visible = [...visiblePath(mainEnd, travel).reverse(),
+        ...rimTurn, ...visiblePath(crossEnd, travel)];
+      const [first, ...rest] = visible.map(point => project(point.x, point.y, point.z ?? 1));
       context.beginPath();
-      context.arc(...tip, 3.6, 0, Math.PI * 2);
-      context.fill();
+      context.moveTo(...first);
+      for (const point of rest) context.lineTo(...point);
+      context.strokeStyle = '#ffe9ac';
+      context.lineWidth = 2.4;
+      context.lineCap = 'round';
+      context.lineJoin = 'round';
+      context.stroke();
     }
   }
 
