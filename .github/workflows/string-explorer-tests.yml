@@ -2,6 +2,11 @@ name: String explorer tests
 on:
   pull_request:
     paths:
+      - 'assets/court-theme.css'
+      - 'assets/court-theme.js'
+      - 'assets/site.css'
+      - 'index.html'
+      - 'tests/sticky-header-browser.cjs'
       - 'modules/strings/**'
       - 'data/strings/**'
       - 'tests/string-explorer*'
@@ -23,6 +28,7 @@ jobs:
       - run: |
           python3 -m http.server 8765 --bind 127.0.0.1 &
           node tests/string-explorer-browser.cjs
+          node tests/sticky-header-browser.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -170,3 +170,34 @@ header { border-bottom: 3px solid var(--surface); }
 @media (prefers-reduced-motion: no-preference) {
   .logo .ball { animation: logo-ball-bounce .85s infinite; transform-origin: center bottom; }
 }
+
+
+/* Keep the shared site header pinned above every module, including on phones. */
+html { scroll-padding-top: calc(var(--site-header-height, 100px) + 12px); }
+body > header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background: var(--paper);
+}
+body > header .logo { white-space: nowrap; }
+@media (max-width: 700px) {
+  body > header { padding: 12px 16px; gap: 8px; }
+  body > header .logo { font-size: 25px; }
+  body > header .court-picker { margin-left: auto; max-width: 100%; }
+  body > header .court-picker select { min-width: 0; max-width: 100%; }
+  body > header nav {
+    flex: 1 0 100%;
+    order: 3;
+    min-width: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 2px 6px;
+  }
+  body > header nav a { padding: 6px 4px; font-size: 12px; }
+}

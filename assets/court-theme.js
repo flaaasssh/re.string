@@ -25,5 +25,24 @@
     try { localStorage.setItem(key, select.value); } catch {}
   });
   label.append(select);
-  document.querySelector('header')?.append(label);
+  const header = document.querySelector('body > header');
+  if (!header) return;
+  header.append(label);
+  // Match anchor spacing to the real header height, including wrapped navigation.
+  function updateHeaderHeight() {
+    document.documentElement.style.setProperty('--site-header-height', Math.ceil(header.getBoundingClientRect().height) + 'px');
+  }
+  updateHeaderHeight();
+  if ('ResizeObserver' in window) new ResizeObserver(updateHeaderHeight).observe(header);
+  else window.addEventListener('resize', updateHeaderHeight);
+  // A bookmarked section can be positioned before the header's controls load.
+  window.addEventListener('load', () => {
+    if (!location.hash) return;
+    let target;
+    try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { return; }
+    if (!target) return;
+    const top = target.getBoundingClientRect().top;
+    const bottom = header.getBoundingClientRect().bottom;
+    if (top < bottom && top >= -bottom) target.scrollIntoView({behavior:'instant', block:'start'});
+  }, {once:true});
 })();
