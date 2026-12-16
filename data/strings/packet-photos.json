@@ -531,6 +531,13 @@
     "format": "individual-set",
     "verification": "source-image-match"
   },
+  "isospeed-professional": {
+    "imageUrl": "https://erakiety.com/hpeciai/b23759dbc910d79f9f26cbd19d66235c/eng_pl_Naciag-tenis-Isospeed-Professional-1-20-mm-Set-12m-20774_1.jpg",
+    "sourceUrl": "https://erakiety.com/product-eng-20774-Naciag-tenis-Isospeed-Professional-1-20-mm-Set-12m.html",
+    "observedAt": "2026-12-16",
+    "format": "individual-set",
+    "verification": "source-image-match"
+  },
   "isospeed-professional-classic": {
     "imageUrl": "https://www.templeducordage.com/cdn/shop/files/cordage-isospeed-professional-classic-1-20mm_97fdf315-ad1f-4643-ba13-cd88fe5cf012.jpg?v=1753197261",
     "sourceUrl": "https://www.templeducordage.com/products/cordage-isospeed-professional-classic",
@@ -646,6 +653,13 @@
   "klip-legend-tour": {
     "imageUrl": "https://image1.shopserve.jp/amuse161.jp/pic-labo/llimg/030369999.jpg",
     "sourceUrl": "https://www.amuse161.jp/SHOP/030369999.html",
+    "observedAt": "2026-12-16",
+    "format": "individual-set",
+    "verification": "source-image-match"
+  },
+  "l-tec-premium-4s": {
+    "imageUrl": "https://www.extreme-tennis.fr/26428-large_default/cordage-l-tec-4s-jaune-12m.jpg",
+    "sourceUrl": "https://www.extreme-tennis.fr/fr/cordages-l-tec/16668-cordage-l-tec-4s-jaune-12m.html",
     "observedAt": "2026-12-16",
     "format": "individual-set",
     "verification": "source-image-match"
@@ -1108,6 +1122,13 @@
   "signum-pro-poly-plasma": {
     "imageUrl": "https://imgcentauro-a.akamaihd.net/1300x1300/M0JOUZ11A3.jpg",
     "sourceUrl": "https://www.centauro.com.br/corda-signum-pro-poly-plasma-1-23mm-laranja---set-individual-m0jouz-mktp.html",
+    "observedAt": "2026-12-16",
+    "format": "individual-set",
+    "verification": "source-image-match"
+  },
+  "signum-pro-poly-plasma-pure": {
+    "imageUrl": "https://cdn11.bigcommerce.com/s-iiwjfnucrp/images/stencil/1280x1280/products/6564/10269/signum-pro-plasma-pure-16-1-28mm-set__02650__72928.1698772766.jpg?c=1",
+    "sourceUrl": "https://www.apolloleisure.co.uk/signum-pro-plasma-pure-16-1-28mm-set/",
     "observedAt": "2026-12-16",
     "format": "individual-set",
     "verification": "source-image-match"
@@ -1864,6 +1885,20 @@
   "ytex-protour": {
     "imageUrl": "https://www.ytexstrings.com/cdn/shop/products/pyellow_16L_40ft.jpg?v=1601542216&width=1100",
     "sourceUrl": "https://www.ytexstrings.com/products/protour-yellow",
+    "observedAt": "2026-12-16",
+    "format": "individual-set",
+    "verification": "source-image-match"
+  },
+  "ytex-quadro-twist": {
+    "imageUrl": "https://ytexcanada.ca/cdn/shop/products/QuadroTwistPolyesterTennisStringSet_2048x.jpg?v=1666322039",
+    "sourceUrl": "https://ytexcanada.ca/products/quadro-twist",
+    "observedAt": "2026-12-16",
+    "format": "individual-set",
+    "verification": "source-image-match"
+  },
+  "ytex-square-x": {
+    "imageUrl": "https://www.ytexstrings.com/cdn/shop/products/squarex_bk_40ft.jpg?v=1601542616&width=1445",
+    "sourceUrl": "https://www.ytexstrings.com/products/square-x-black",
     "observedAt": "2026-12-16",
     "format": "individual-set",
     "verification": "source-image-match"
