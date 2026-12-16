@@ -1,4 +1,6 @@
 import {presets,reference,families,sources} from './climate-data.mjs';
+import {initWorld} from './world.mjs';
+import {initJournal} from './journal.mjs';
 import {airDensity,conditions,materialOrder,trialAdvice,sampleRows,linkedSamples,shortlist,familyText} from './climate-core.mjs';
 const $=id=>document.getElementById(id);
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
@@ -8,18 +10,23 @@ const signed=(n,digits=1)=>n===null?'Not reported':(n>0?'+':'')+Number(n.toFixed
 const inputs=['temp','rh','alt','venue','wind','wet','storage'];
 let models=[],catalogueState='loading',activeModel=new URLSearchParams(location.search).get('model')||'';
 const current=()=>({temp:Number($('temp').value),rh:Number($('rh').value),alt:Number($('alt').value),venue:$('venue').value,wind:$('wind').value,wet:$('wet').checked,storage:$('storage').checked});
+let context={kind:'manual',location:'',weatherAt:null};
+let world,journal;
 const profile=()=>({goal:$('goal').value,level:$('player-level').value,feel:$('feel').value});
 presets.forEach(([name],i)=>$('city').add(new Option(name,String(i))));
 function setConditions(c) {
  for(const k of inputs){if(typeof c[k]==='boolean')$(k).checked=c[k];else $(k).value=c[k];}
 }
 $('city').onchange=()=>{
- if(!$('city').value){setConditions(reference);$('scenario-note').textContent='Reference conditions. Adjust to match your actual court.'}
- else {const [name,temp,rh,alt]=presets[Number($('city').value)];setConditions({...reference,temp,rh,alt});$('scenario-note').textContent=name+' — illustrative values, not live weather or exact court elevation.'}
+ if(!$('city').value){context={kind:'manual',location:'',weatherAt:null};setConditions(reference);$('scenario-note').textContent='Reference conditions. Adjust to match your actual court.';world?.clear()}
+ else {const [name,temp,rh,alt]=presets[Number($('city').value)];context={kind:'scenario',location:name,weatherAt:null};setConditions({...reference,temp,rh,alt});$('scenario-note').textContent=name+' — illustrative values, not live weather or exact court elevation.';world?.fromPreset(Number($('city').value))}
  refresh(true);
 };
-$('reset').onclick=()=>{$('city').value='';setConditions(reference);$('scenario-note').textContent='Reference: sea level, 20°C and 60% relative humidity.';refresh(true)};
-for(const k of inputs)$(k).addEventListener('input',()=>{$('city').value='';$('scenario-note').textContent='Custom conditions. Enter the actual temperature, humidity and elevation at your court.';refresh(k==='temp')});
+$('reset').onclick=()=>{context={kind:'manual',location:'',weatherAt:null};world?.clear();$('city').value='';setConditions(reference);$('scenario-note').textContent='Reference: sea level, 20°C and 60% relative humidity.';refresh(true)};
+for(const k of inputs)$(k).addEventListener('input',()=>{$('city').value='';context={...context,kind:context.kind==='manual'?'manual':'edited',weatherAt:null};$('scenario-note').textContent=(context.location?context.location+' — ':'')+'Custom conditions. Enter actual court measurements; values are no longer the original scenario or weather estimate.';world?.markEdited();refresh(k==='temp')});
+function applyConditions(c,origin){context={kind:origin.kind,location:origin.location||'',weatherAt:origin.weatherAt||null};$('city').value='';setConditions(c);$('scenario-note').textContent=origin.note||'Custom conditions.';refresh(true)}
+world=initWorld({current,apply:applyConditions,choosePreset:i=>{$('city').value=String(i);$('city').dispatchEvent(new Event('change'))}});
+journal=initJournal({getContext:()=>({...context}),getCurrent:current,getSelected:()=>activeModel,apply:(c,o)=>{world.clear();applyConditions(c,o)}});
 for(const k of ['player-level','goal','feel'])$(k).addEventListener('change',renderFinder);
 function refresh(changeSpan=false) {
  const c=current(),k=conditions(c);
@@ -30,7 +37,7 @@ function refresh(changeSpan=false) {
  for(const id of ['thermal','moisture','altitude','flight'])$(id).textContent=k[id];
  $('storage-info').textContent=k.storage;$('venue-info').textContent=k.venue;$('wind-info').textContent=k.wind;
  if(changeSpan){$('span').value=c.temp<20?'0-20':'20-40'}
- renderFinder();renderChart();renderModel();renderMaterials();
+ renderFinder();renderChart();renderModel();renderMaterials();journal?.contextChanged();
 }
 function renderFinder(){
  const c=current(),p=profile();
@@ -111,10 +118,10 @@ async function loadCatalogue(){
   if(!models.length)throw Error('Empty catalogue');
   catalogueState='ready';
   [...new Set(models.map(m=>m.material))].sort().forEach(f=>$('model-family').add(new Option(f,f)));
-  filterModels();renderFinder();
+  filterModels();renderFinder();journal?.setModels(models);
   if(activeModel&&location.hash==='#model-detail')requestAnimationFrame(()=>$('model-detail').scrollIntoView({block:'start'}));
  }catch{
-  catalogueState='failed';$('model-status').textContent='Catalogue could not be loaded. Use the materials and published sample comparisons below.';$('model').replaceChildren(new Option('Catalogue unavailable',''));renderFinder();
+  catalogueState='failed';$('model-status').textContent='Catalogue could not be loaded. Use the materials and published sample comparisons below.';$('model').replaceChildren(new Option('Catalogue unavailable',''));renderFinder();journal?.setModels([]);
  }
 }
 refresh();loadCatalogue();

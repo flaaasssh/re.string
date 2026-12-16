@@ -23,9 +23,11 @@ jobs:
         with:
           node-version: 22
       - run: node tests/academy-climate.mjs
+      - run: node tests/academy-climate-world.mjs
       - run: npm install --no-save --package-lock=false playwright
       - run: npx playwright install --with-deps chromium
       - run: |
           python3 -m http.server 8200 --bind 127.0.0.1 &
           sleep 1
           node tests/academy-climate-browser.cjs
+          node tests/academy-climate-world-browser.cjs

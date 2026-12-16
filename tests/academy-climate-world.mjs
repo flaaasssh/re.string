@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {cityPoints,tournaments} from '../modules/academy/world-data.mjs';
+import {presets,reference} from '../modules/academy/climate-data.mjs';
+import {weatherUrl,geocodeUrl,parseWeather,parsePlaces,projectPoint,mapPoint,compareTournaments} from '../modules/academy/world-core.mjs';
+import {validateEntry,sanitizeEntry,readBackup,mergeEntries,personalTrials,publicReport,validateReport,communityMatches,toKg} from '../modules/academy/journal-core.mjs';
+const models=JSON.parse(readFileSync(new URL('../data/strings/models.json',import.meta.url)));
+const modelIds=new Set(models.map(m=>m.id));
+assert.equal(cityPoints.length,17);assert.equal(tournaments.length,14);assert.equal(new Set(tournaments.map(t=>t.id)).size,14);
+for(const p of cityPoints){assert.ok(presets[p.preset][0].startsWith(p.name));const {x,y}=projectPoint(p);const inverse=mapPoint(x/100,y/100);assert.ok(Math.abs(inverse.lat-p.lat)<.01);assert.ok(Math.abs(inverse.lon-p.lon)<.01)}
+assert.ok(compareTournaments(tournaments.find(t=>t.id==='rg'),tournaments.find(t=>t.id==='madrid')).densityChange<0);
+assert.equal(compareTournaments(tournaments[0],tournaments[0]).densityChange,0);
+assert.match(weatherUrl({lat:51.51,lon:-.13}),/current=temperature_2m%2Crelative_humidity_2m/);
+assert.throws(()=>weatherUrl({lat:NaN,lon:0}));
+assert.match(geocodeUrl('Cape Town'),/name=Cape\+Town/);
+assert.throws(()=>geocodeUrl(' '));
+assert.deepEqual(parsePlaces({results:[{name:'Cape Town',admin1:'Western Cape',country:'South Africa',latitude:-33.9,longitude:18.4},{name:'invalid',latitude:null,longitude:0}]}),[{name:'Cape Town, Western Cape, South Africa',lat:-33.9,lon:18.4}]);
+const weather={current:{time:'2026-12-16T13:00',temperature_2m:18.2,relative_humidity_2m:65,wind_speed_10m:26,precipitation:0},current_units:{temperature_2m:'°C',relative_humidity_2m:'%',wind_speed_10m:'km/h',precipitation:'mm'},elevation:31};
+assert.deepEqual(parseWeather(weather),{temp:18.2,rh:65,wind:26,precip:0,alt:31,observedAt:'2026-12-16T13:00:00.000Z'});
+for(const invalid of [{...weather,elevation:null},{...weather,current:{...weather.current,temperature_2m:null}},{...weather,current:{...weather.current,relative_humidity_2m:110}},{...weather,current_units:{}},{...weather,current:{...weather.current,time:'unknown'}}])assert.throws(()=>parseWeather(invalid));
+assert.ok(Math.abs(toKg(50,'lb')-22.6796185)<1e-7);
+const e={id:'session-test',day:'2026-12-16',modelId:'luxilon-4g-rough',modelName:'Luxilon 4G Rough',crossModelId:'wilson-natural-gut',crossModelName:'Wilson Natural Gut',crossGauge:1.3,crossKg:24,gauge:1.25,kg:23.1,hours:6,role:'player',racket:'Private racket',location:'Private location',notes:'private note',rating:5,feel:'balanced',conditions:{...reference},provenance:'manual',weatherAt:null,actualConfirmed:true};
+assert.ok(validateEntry(e));assert.equal(validateEntry({...e,actualConfirmed:undefined}),false);assert.equal(validateEntry({...e,kg:null}),false);assert.equal(validateEntry({...e,crossKg:null}),false);
+assert.deepEqual(readBackup({version:1,entries:[{...e,secret:'not retained'}]}),[e]);assert.throws(()=>readBackup({version:1,entries:[{...e,rating:6}]}));assert.equal(mergeEntries([e],[e]).length,1);
+assert.equal(personalTrials([e],e.modelId,reference,e.racket,e.gauge,e.crossModelId,e.crossGauge).length,1);assert.equal(personalTrials([e],e.modelId,reference,e.racket,e.gauge).length,0);assert.equal(personalTrials([e],e.modelId,{...reference,temp:50,wet:true},e.racket,e.gauge,e.crossModelId,e.crossGauge).length,0);
+const report=publicReport(e);assert.ok(validateReport(report));assert.ok(!JSON.stringify(report).includes('private'));assert.ok(!('day'in report));assert.ok(!('location'in report));assert.ok(!('racket'in report));assert.equal(report.tensionKg,23);
+assert.equal(validateReport({...report,notes:'private'}),false);assert.equal(communityMatches([report],e.modelId,reference).length,1);assert.equal(communityMatches([report],e.modelId,{...reference,temp:35}).length,0);
+assert.equal(publicReport({...e,actualConfirmed:false}).conditionBasis,'illustrative');assert.equal(publicReport({...e,provenance:'scenario'}).conditionBasis,'illustrative');
+assert.equal(communityMatches([publicReport({...e,actualConfirmed:false})],e.modelId,reference).length,0);
+const feed=JSON.parse(readFileSync(new URL('../modules/academy/community-reports.json',import.meta.url)));assert.equal(feed.version,1);assert.ok(Array.isArray(feed.reports));for(const r of feed.reports){assert.ok(validateReport(r));assert.notEqual(r.conditionBasis,'illustrative');assert.ok(modelIds.has(r.modelId));assert.ok(r.crossModelId===null||modelIds.has(r.crossModelId))}
+console.log('World map, tournament data, weather validation, journal privacy and community reports passed.');
