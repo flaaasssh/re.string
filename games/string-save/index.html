@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>String Save | re.string</title>
+<style>
+:root{color-scheme:light;--paper:#f3eee1;--ink:#153329;--muted:#4c6257;--line:#c9cfc0;--ball:#eaf65c}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px system-ui,sans-serif}
+main{width:min(100% - 32px,820px);margin:auto;padding:22px 0 28px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}
+.wordmark{font-weight:900;letter-spacing:-.07em;font-size:22px}
+.wordmark em{display:inline-block;width:11px;height:11px;background:var(--ball);border:1px solid var(--ink);border-radius:50%;margin:0 1px}
+header span:last-child{color:var(--muted);font-size:13px}
+h1{font-family:Georgia,serif;font-weight:400;letter-spacing:-.07em;font-size:clamp(49px,9vw,88px);line-height:1;margin:18px 0 5px}
+.intro{margin:0 0 14px;color:var(--muted)}
+.scoreboard{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-bottom:0;background:#fffaf0}
+.scoreboard div{padding:8px 12px}.scoreboard div+div{border-left:1px solid var(--line)}
+.scoreboard strong{font-size:23px;display:block;line-height:1.1;font-variant-numeric:tabular-nums}.scoreboard span{font-size:12px;color:var(--muted)}
+.court{position:relative;background:#235044;overflow:hidden}
+canvas{width:100%;display:block;aspect-ratio:3/2;touch-action:none}
+.panel{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;background:#0e2927cf;color:#fcf7e7;padding:14px}
+.panel h2{font-family:Georgia,serif;font-size:clamp(23px,5.5vw,52px);font-weight:400;margin:0 0 6px;letter-spacing:-.044em}
+.panel p{color:#f4f1d9;font-size:clamp(12px,2vw,16px);max-width:34ch;margin:0 0 12px}
+button{font:inherit;font-weight:750;background:var(--ball);color:#192f20;border:0;border-radius:4px;padding:10px 18px;cursor:pointer}
+button:focus-visible,canvas:focus-visible{outline:3px solid #51afff;outline-offset:-3px}
+[hidden]{display:none!important}
+.controls{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:8px}
+.controls p{margin:0;color:var(--muted);font-size:13px}.controls button{background:transparent;border:1px solid var(--line);font-size:13px;padding:5px 10px}
+</style>
+</head>
+<body>
+<main>
+<header><span class="wordmark">re<em></em>string</span><span id="challenge">Daily rally</span></header>
+<h1>String Save</h1>
+<p class="intro">Keep the rally alive as your strings fall apart.</p>
+<div class="scoreboard" aria-label="Scoreboard">
+  <div><strong id="returns">0</strong><span>Returns</span></div>
+  <div><strong id="clock">30s</strong><span>Time left</span></div>
+  <div><strong id="best">0</strong><span>Today’s best</span></div>
+</div>
+<div class="court">
+  <canvas width="720" height="480" tabindex="0" aria-label="Tennis court. Use left and right arrow keys to move the racket."></canvas>
+  <div class="panel" id="panel">
+    <h2 id="message">Ready to rally?</h2>
+    <p id="detail">Move your racket to return the ball. Land three sweet-spot hits in a row to repair a broken section.</p>
+    <button type="button" id="play">Play rally</button>
+  </div>
+</div>
+<div class="controls">
+  <p>Move with your finger, mouse or arrow keys.</p>
+  <button type="button" id="pause" hidden>Pause</button>
+</div>
+</main>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const canvas = document.querySelector('canvas');
+  const ctx = canvas.getContext('2d');
+  const W = 720, H = 480, targetY = 374, racketHalf = 64, roundLength = 30;
+  const challenge = new Intl.DateTimeFormat('en-GB', {
+    timeZone:'Europe/London', day:'2-digit', month:'short', year:'numeric'
+  }).format(new Date());
+  const key = 'restring-string-save:' + challenge;
+  $('challenge').textContent = 'Daily rally · ' + challenge;
+  let best = 0;
+  try { best = Number(localStorage.getItem(key)) || 0; } catch {}
+  $('best').textContent = best;
+
+  const clamp = (number, min, max) => Math.max(min, Math.min(max, number));
+  const pressed = new Set();
+  const damage = [false, false, false, false, false];
+  let state = 'ready', score = 0, streak = 0, elapsed = 0, lastFrame;
+  let racket = W / 2, aim = racket, seed, ball, message = '', messageUntil = 0;
+
+  function random() {
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    return seed / 4294967296;
+  }
+
+  function serve() {
+    const end = score === 0 ? W / 2 : 82 + random() * (W - 164);
+    const start = clamp(end + (random() - .5) * 240, 30, W - 30);
+    ball = {start, end, age:0, duration:Math.max(.51, 1.66 - score * .052), x:start, y:43};
+  }
+
+  function showPanel(title, detail, action) {
+    $('message').textContent = title;
+    $('detail').textContent = detail;
+    $('play').textContent = action;
+    $('panel').hidden = false;
+    $('pause').hidden = true;
+  }
+
+  function resume() {
+    state = 'play';
+    lastFrame = undefined;
+    $('panel').hidden = true;
+    $('pause').hidden = false;
+    canvas.focus({preventScroll:true});
+    requestAnimationFrame(frame);
+  }
+
+  function start() {
+    score = streak = elapsed = 0;
+    damage.fill(false);
+    racket = aim = W / 2;
+    seed = Array.from(challenge).reduce((value, letter) => Math.imul(value, 31) + letter.charCodeAt(0), 17) >>> 0;
+    pressed.clear();
+    message = '';
+    $('returns').textContent = '0';
+    $('clock').textContent = '30s';
+    serve();
+    resume();
+  }
+
+  function finish(reason) {
+    state = 'over';
+    if (score > best) {
+      best = score;
+      $('best').textContent = best;
+      try { localStorage.setItem(key, String(best)); } catch {}
+    }
+    showPanel(score + (score === 1 ? ' return' : ' returns'), reason, 'Play again');
+  }
+
+  function say(text) {
+    message = text;
+    messageUntil = elapsed + .85;
+  }
+
+  function returnBall() {
+    const hit = ball.end - racket;
+    if (Math.abs(hit) > racketHalf) return finish('Just wide of the racket.');
+    const section = clamp(Math.floor((hit + racketHalf) / (2 * racketHalf / damage.length)), 0, damage.length - 1);
+    if (damage[section]) return finish('The ball slipped through a broken section.');
+    score++;
+    $('returns').textContent = score;
+    streak = Math.abs(hit) <= 18 ? streak + 1 : 0;
+    if (streak === 3) {
+      const broken = damage.indexOf(true);
+      if (broken !== -1) damage[broken] = false;
+      say(broken === -1 ? 'Sweet-spot streak!' : 'String patched');
+      streak = 0;
+    } else if (score % 3 === 0) {
+      const available = damage.map((broken, index) => broken ? -1 : index).filter(index => index !== -1 && index !== 2 && index !== section);
+      if (available.length && damage.filter(Boolean).length < 3) {
+        damage[available[Math.floor(random() * available.length)]] = true;
+        say('String snapped!');
+      }
+    } else if (streak) {
+      say('Sweet spot ' + streak + '/3');
+    }
+    serve();
+  }
+
+  function frame(now) {
+    if (state !== 'play') return;
+    const dt = lastFrame === undefined ? 0 : Math.min(.05, (now - lastFrame) / 1000);
+    lastFrame = now;
+    elapsed += dt;
+    const direction = Number(pressed.has('ArrowRight')) - Number(pressed.has('ArrowLeft'));
+    if (direction) aim = clamp(aim + direction * 650 * dt, racketHalf, W - racketHalf);
+    racket += (aim - racket) * Math.min(1, dt * 24);
+    $('clock').textContent = Math.max(0, Math.ceil(roundLength - elapsed)) + 's';
+    if (elapsed >= roundLength) {
+      finish('Time. You kept the rally alive for 30 seconds.');
+      return;
+    }
+    ball.age += dt;
+    const flight = clamp(ball.age / ball.duration, 0, 1);
+    ball.x = ball.start + (ball.end - ball.start) * flight;
+    ball.y = 43 + (targetY - 43) * flight;
+    if (flight >= 1) returnBall();
+    paint();
+    if (state === 'play') requestAnimationFrame(frame);
+  }
+
+  function paint() {
+    ctx.fillStyle = '#245347';
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = '#386c57';
+    ctx.fillRect(68, 21, 584, 436);
+    ctx.strokeStyle = '#c9d6b3';
+    ctx.lineWidth = 2;
+    ctx.strokeRect(69, 22, 582, 434);
+    ctx.strokeRect(120, 22, 480, 434);
+    ctx.beginPath();
+    ctx.moveTo(69, 205);ctx.lineTo(651, 205);
+    ctx.moveTo(120, 106);ctx.lineTo(600, 106);
+    ctx.moveTo(120, 302);ctx.lineTo(600, 302);
+    ctx.moveTo(360, 106);ctx.lineTo(360, 302);
+    ctx.stroke();
+
+    ctx.save();
+    ctx.translate(racket, targetY);
+    ctx.strokeStyle = '#142c25';
+    ctx.lineWidth = 11;
+    ctx.beginPath();
+    ctx.moveTo(-27, 20);ctx.lineTo(0, 46);ctx.lineTo(27, 20);
+    ctx.moveTo(0, 44);ctx.lineTo(0, 76);ctx.stroke();
+    ctx.fillStyle = '#163127';
+    ctx.beginPath();ctx.ellipse(0, 0, 66, 34, 0, 0, 2 * Math.PI);ctx.fill();
+    ctx.save();
+    ctx.clip();
+    const laneWidth = 128 / damage.length;
+    for (let lane = 0; lane < damage.length; lane++) {
+      const left = -64 + lane * laneWidth;
+      ctx.fillStyle = damage[lane] ? '#203d34' : lane === 2 ? '#66804c' : '#3e6c57';
+      ctx.fillRect(left, -35, laneWidth + 1, 70);
+      ctx.strokeStyle = damage[lane] ? '#9eab92' : '#d6dbb3';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      for (let x = left + 4; x < left + laneWidth; x += 5) {
+        ctx.moveTo(x, -34);ctx.lineTo(x, damage[lane] ? -14 : 34);
+        if (damage[lane]) {ctx.moveTo(x + 3, 15);ctx.lineTo(x + 3, 34);}
+      }
+      for (let y = -27; y <= 30; y += 6) {
+        if (damage[lane] && Math.abs(y) < 16) continue;
+        ctx.moveTo(left, y);ctx.lineTo(left + laneWidth, y);
+      }
+      ctx.stroke();
+    }
+    ctx.restore();
+    ctx.strokeStyle = '#e2e4b3';
+    ctx.lineWidth = 3;
+    ctx.beginPath();ctx.ellipse(0, 0, 66, 34, 0, 0, 2 * Math.PI);ctx.stroke();
+    ctx.restore();
+
+    if (ball) {
+      const radius = 9 + 7 * (ball.y / targetY);
+      const shine = ctx.createRadialGradient(ball.x - 4, ball.y - 5, 1, ball.x, ball.y, radius);
+      shine.addColorStop(0, '#fcffa4');shine.addColorStop(1, '#b0cb26');
+      ctx.fillStyle = shine;
+      ctx.beginPath();ctx.arc(ball.x, ball.y, radius, 0, Math.PI * 2);ctx.fill();
+      ctx.strokeStyle = '#fcffd9';ctx.lineWidth = 1.4;
+      ctx.beginPath();ctx.ellipse(ball.x, ball.y, radius * .42, radius * .92, .5, 0, 2 * Math.PI);ctx.stroke();
+    }
+    if (message && elapsed < messageUntil) {
+      ctx.font = 'bold 20px system-ui';ctx.textAlign = 'center';ctx.fillStyle = '#f6f3c4';
+      ctx.fillText(message, 360, 67);
+    }
+  }
+
+  function aimPointer(event) {
+    if (state !== 'play') return;
+    const bounds = canvas.getBoundingClientRect();
+    aim = clamp((event.clientX - bounds.left) * W / bounds.width, racketHalf, W - racketHalf);
+  }
+  canvas.addEventListener('pointermove', aimPointer);
+  canvas.addEventListener('pointerdown', event => {
+    canvas.setPointerCapture(event.pointerId);
+    aimPointer(event);
+  });
+  canvas.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+    event.preventDefault();pressed.add(event.key);
+  });
+  canvas.addEventListener('keyup', event => pressed.delete(event.key));
+  canvas.addEventListener('blur', () => pressed.clear());
+  $('play').addEventListener('click', () => state === 'paused' ? resume() : start());
+  function pause() {
+    if (state !== 'play') return;
+    state = 'paused';
+    pressed.clear();
+    showPanel('Rally paused', 'Pick up where you left off.', 'Resume');
+  }
+  $('pause').addEventListener('click', pause);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
+  paint();
+})();
+</script>
+</body>
+</html>
