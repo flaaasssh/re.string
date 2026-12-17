@@ -120,8 +120,8 @@
     context.clip(bedOutline);
     context.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
     context.globalAlpha = opacity;
-    context.strokeStyle = '#444b4d';
-    context.lineWidth = 1.05;
+    context.strokeStyle = '#263238';
+    context.lineWidth = 1.45;
     context.lineCap = 'round';
     for (const points of [visiblePath(mainEnd, travel), visiblePath(crossEnd, travel)]) {
       context.beginPath();
