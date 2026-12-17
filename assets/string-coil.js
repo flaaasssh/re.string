@@ -4,7 +4,7 @@
   const context = canvas.getContext('2d');
   if (!context) return;
 
-  const width = 740;
+  const width = 520;
   const height = 440;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const clamp = value => Math.max(0, Math.min(1, value));
@@ -71,7 +71,7 @@
   let turnScale = 1;
   let photoScale = .50;
   let top = 129;
-  const left = 368;
+  const left = 260;
   const photoCentreX = 342;
   const photoCentreY = 266;
 
@@ -100,12 +100,6 @@
     context.restore();
   }
 
-  const captions = [
-    ['Before the restring', 'The frame is ready for a new set of strings.'],
-    ['The string bed takes shape', 'Follow the mains and crosses as they fill the hoop.'],
-    ['HEAD Gravity Pro 2025', 'The finished 18 × 20 string bed.']
-  ];
-
   function visiblePath(route, progress) {
     const position = progress * (route.length - 1);
     const index = Math.floor(position);
@@ -119,10 +113,92 @@
     }
     return points;
   }
-  const stepTitle = scene.querySelector('[data-coil-step]');
-  const stepDetail = scene.querySelector('[data-coil-detail]');
+  function drawStringPaths(travel, opacity, snapped = false) {
+    if (travel <= 0 || opacity <= 0) return;
+    context.save();
+    positionPhoto();
+    context.clip(bedOutline);
+    context.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
+    context.globalAlpha = opacity;
+    context.strokeStyle = '#444b4d';
+    context.lineWidth = 1.05;
+    context.lineCap = 'round';
+    for (const points of [visiblePath(mainEnd, travel), visiblePath(crossEnd, travel)]) {
+      context.beginPath();
+      let penDown = false;
+      for (const point of points) {
+        if (snapped && Math.hypot(point.x, point.y) < 29) {
+          penDown = false;
+          continue;
+        }
+        const xy = project(point.x, point.y);
+        if (penDown) context.lineTo(...xy);
+        else context.moveTo(...xy);
+        penDown = true;
+      }
+      context.stroke();
+    }
+    context.restore();
+  }
 
-  function draw(progress) {
+  function drawBall(time) {
+    const incoming = clamp((time - 1.4) / .52);
+    const rebound = clamp((time - 1.92) / .63);
+    const [impactX, impactY] = project(0, 0);
+    const x = mix(556, impactX, incoming) + rebound * 287;
+    const y = mix(260, impactY, incoming) - rebound * 154;
+    const radius = mix(25, 16, incoming) + 7 * rebound;
+    const light = context.createRadialGradient(x - 6, y - 8, 1, x, y, radius);
+    light.addColorStop(0, '#f8ff9b');
+    light.addColorStop(.65, '#d5e642');
+    light.addColorStop(1, '#829128');
+    context.save();
+    context.translate(x,y);
+    context.scale(1 - .26 * Math.max(0, 1 - Math.abs(time - 1.92) / .085), 1);
+    context.translate(-x,-y);
+    context.beginPath();
+    context.arc(x, y, radius, 0, Math.PI * 2);
+    context.fillStyle = light;
+    context.fill();
+    context.strokeStyle = '#fffbe0';
+    context.lineWidth = 1.7;
+    context.beginPath();
+    context.ellipse(x - radius * .57, y, radius * .53, radius * .78, -.35, -1.8, 1.8);
+    context.moveTo(x + radius * .65, y - radius * .77);
+    context.quadraticCurveTo(x - radius * .05, y, x + radius * .64, y + radius * .73);
+    context.stroke();
+    context.restore();
+  }
+
+  function drawCutters(time) {
+    const cut = clamp((time - 2.58) / .95);
+    const slide = Math.sin(cut * Math.PI);
+    const [x, y] = project(0, 0);
+    context.save();
+    context.translate(x + (1 - slide) * 240, y + (1 - slide) * 100);
+    context.rotate(.47);
+    const spread = 5 + 12 * Math.abs(Math.cos(cut * Math.PI * 6));
+    for (const side of [-1, 1]) {
+      context.beginPath();
+      context.moveTo(-18, side * spread * .75);
+      context.lineTo(10, 0);
+      context.lineTo(67, side * spread);
+      context.strokeStyle = '#707c81';
+      context.lineWidth = 6;
+      context.lineCap = 'round';
+      context.stroke();
+      context.beginPath();
+      context.moveTo(31, side * spread * .4);
+      context.lineTo(72, side * spread);
+      context.strokeStyle = '#233c40';
+      context.lineWidth = 10;
+      context.stroke();
+    }
+    context.restore();
+  }
+
+  const duration = 8;
+  function draw(time, still = false) {
     const ratio = Math.min(devicePixelRatio || 1, 2);
     const renderWidth = Math.round(canvas.clientWidth * ratio);
     if (!renderWidth) return;
@@ -132,73 +208,52 @@
     }
     context.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
     context.clearRect(0, 0, width, height);
-    const step = progress < .17 ? 0 : progress < .99 ? 1 : 2;
-    if (stepTitle.textContent !== captions[step][0]) {
-      stepTitle.textContent = captions[step][0];
-      stepDetail.textContent = captions[step][1];
-    }
-
-    const zoom = Math.sin(progress * Math.PI);
-    photoScale = .50 + zoom * .09;
-    angle = mix(.42, .23, smooth(progress)) + .18 * Math.sin(progress * Math.PI * 2);
-    turnScale = 1 - .20 * Math.sin(progress * Math.PI) ** 2;
-    top = 129 + zoom * 18;
-    const shadow = context.createRadialGradient(320, 407, 1, 320, 407, 122);
-    shadow.addColorStop(0, '#25303726');
-    shadow.addColorStop(1, '#25303700');
-    context.save();
-    context.translate(0, 343);
-    context.scale(1, .16);
-    context.fillStyle = shadow;
-    context.fillRect(198, 285, 244, 244);
-    context.restore();
-
+    const motion = still ? 0 : time / duration * Math.PI * 2;
+    const impact = still ? 0 : Math.max(0, 1 - Math.abs(time - 1.92) / .22);
+    photoScale = .51 + .035 * Math.sin(motion) - .035 * impact;
+    angle = .26 + .33 * Math.sin(motion) + .23 * impact;
+    turnScale = 1 - .24 * Math.sin(motion + .5) ** 2;
+    top = 132 - impact * 8;
     drawPhoto(frameOutline);
-    const travel = clamp((progress - .17) / .78);
-    const finish = smooth(clamp((progress - .82) / .17));
-    if (travel > 0 && finish < 1) {
-      context.save();
-      positionPhoto();
-      context.clip(bedOutline);
-      context.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
-      context.globalAlpha = 1 - finish;
-      context.strokeStyle = '#444b4d';
-      context.lineWidth = 1.05;
-      context.lineCap = 'round';
-      for (const points of [visiblePath(mainEnd, travel), visiblePath(crossEnd, travel)]) {
-        context.beginPath();
-        context.moveTo(...project(points[0].x, points[0].y));
-        for (const point of points.slice(1)) context.lineTo(...project(point.x, point.y));
-        context.stroke();
-      }
-      context.restore();
+
+    if (still || time < 1.92 || time >= 7.7) {
+      drawPhoto(bedOutline);
+    } else if (time < 3.52) {
+      const cut = smooth(clamp((time - 2.95) / .57));
+      drawStringPaths(1 - cut, 1 - cut * .65, true);
+      if (time >= 2.58) drawCutters(time);
+    } else if (time >= 3.76) {
+      const fill = clamp((time - 3.76) / 3.85);
+      const finish = smooth(clamp((time - 7.28) / .42));
+      drawStringPaths(fill, 1 - finish);
+      if (finish > 0) drawPhoto(bedOutline, finish);
     }
-    if (finish > 0) drawPhoto(bedOutline, finish);
+    if (!still && time >= 1.4 && time < 2.55) drawBall(time);
   }
 
-  const replay = scene.querySelector('[data-coil-replay]');
-  let progress = 0;
+  const control = scene.querySelector('[data-coil-play]');
+  let time = 0;
   let animationFrame = 0;
   let visible = false;
-  let started = false;
+  let paused = false;
   let lastTime;
 
   function render() {
-    replay.hidden = reducedMotion.matches;
-    draw(reducedMotion.matches ? 1 : progress);
+    control.hidden = reducedMotion.matches;
+    control.textContent = paused ? 'Play animation' : 'Pause animation';
+    draw(time, reducedMotion.matches);
   }
 
-  function tick(time) {
+  function tick(timestamp) {
     animationFrame = 0;
-    if (lastTime !== undefined) progress = clamp(progress + Math.min(time - lastTime, 50) / 4400);
-    lastTime = time;
+    if (lastTime !== undefined) time = (time + Math.min(timestamp - lastTime, 50) / 1000) % duration;
+    lastTime = timestamp;
     render();
-    if (progress < 1) animationFrame = requestAnimationFrame(tick);
+    animationFrame = requestAnimationFrame(tick);
   }
 
   function start() {
-    if (!visible || !photo.naturalWidth || reducedMotion.matches || progress >= 1 || animationFrame) return;
-    started = true;
+    if (!visible || !photo.naturalWidth || reducedMotion.matches || paused || animationFrame) return;
     lastTime = undefined;
     animationFrame = requestAnimationFrame(tick);
   }
@@ -214,9 +269,9 @@
     else stop();
   }, {threshold: .22});
   observer.observe(canvas);
-  replay.addEventListener('click', () => {
+  control.addEventListener('click', () => {
+    paused = !paused;
     stop();
-    progress = 0;
     render();
     start();
   });
@@ -224,7 +279,7 @@
   reducedMotion.addEventListener('change', () => {
     stop();
     render();
-    if (started || visible) start();
+    start();
   });
   photo.addEventListener('load', () => {
     render();
