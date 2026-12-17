@@ -39,6 +39,19 @@ body.title-mode{background:#1a2040;min-height:100svh;display:grid;align-items:ce
 .title-mode .panel h2{font-family:Impact,"Arial Black",system-ui,sans-serif;font-size:clamp(45px,10vw,112px);font-weight:950;text-transform:uppercase;letter-spacing:-.075em;line-height:.8;color:#fff0a8;text-shadow:3px 3px #9a4065,6px 6px #412847,9px 9px #191b36;max-width:4.8em;margin:0 0 19px;transform:skew(-7deg)}
 .title-mode .panel p{font-family:monospace;font-weight:700;text-shadow:2px 2px #191b36;color:#fff8e1;margin-bottom:15px}
 .title-mode #play{background:#f5f281;color:#1d2345;text-transform:uppercase;font-family:monospace;font-weight:900;letter-spacing:.12em;border-radius:0;border:2px solid #fff9b6;box-shadow:4px 4px #1d2345}
+
+body:not(.title-mode){background:#1a2040;color:#fff1b7}
+body:not(.title-mode) header{border-color:#545e8a}
+body:not(.title-mode) header span:last-child,body:not(.title-mode) .controls p{color:#d6d6eb}
+body:not(.title-mode) .intro{color:#d6d6eb}
+body:not(.title-mode) .scoreboard{border-color:#7886ad;background:#2a2c54}
+body:not(.title-mode) .scoreboard div+div{border-color:#7886ad}
+body:not(.title-mode) .scoreboard strong{color:#f6ef78;font-family:monospace}
+body:not(.title-mode) .scoreboard span{color:#e9dfec;text-transform:uppercase;letter-spacing:.06em}
+body:not(.title-mode) .court{border:1px solid #7886ad}
+body:not(.title-mode) .controls button{color:#fff1b7;border-color:#7886ad}
+body:not(.title-mode) main > h1{font-family:Impact,"Arial Black",system-ui,sans-serif;font-weight:950;text-transform:uppercase;letter-spacing:-.055em;font-size:clamp(32px,6vw,59px);text-shadow:2px 2px #9a4065}
+canvas{image-rendering:pixelated}
 </style>
 </head>
 <body class="title-mode">
@@ -52,7 +65,7 @@ body.title-mode{background:#1a2040;min-height:100svh;display:grid;align-items:ce
   <div><strong id="best">0</strong><span>Today’s best</span></div>
 </div>
 <div class="court">
-  <canvas width="720" height="480" tabindex="0" aria-label="Tennis court. Use left and right arrow keys to move the racket."></canvas>
+  <canvas width="360" height="240" tabindex="0" aria-label="Tennis court. Use left and right arrow keys to move the racket."></canvas>
   <div class="panel" id="panel">
     <h2 id="message">Super Saver</h2>
     <p id="detail">A 30-second tennis rally</p>
@@ -189,56 +202,111 @@ body.title-mode{background:#1a2040;min-height:100svh;display:grid;align-items:ce
     if (state === 'play') requestAnimationFrame(frame);
   }
 
-  function paint() {
-    ctx.fillStyle = '#245347';
-    ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = '#386c57';
-    ctx.fillRect(68, 21, 584, 436);
-    ctx.strokeStyle = '#c9d6b3';
-    ctx.lineWidth = 2;
-    ctx.strokeRect(69, 22, 582, 434);
-    ctx.strokeRect(120, 22, 480, 434);
+  function drawCourt() {
+    for (const [y, end, colour] of [[0,36,'#312b66'],[36,66,'#584580'],[66,92,'#956080'],[92,114,'#d07b76']]) {
+      ctx.fillStyle = colour;
+      ctx.fillRect(0, y, W, end - y);
+    }
+    ctx.fillStyle = '#ffc57e';
+    for (let y = -31; y <= 31; y += 4) {
+      const extent = Math.floor(Math.sqrt(32 ** 2 - y ** 2) / 2) * 2;
+      ctx.fillRect(360 - extent, 69 + y, extent * 2, y > 0 ? 2 : 4);
+    }
+    ctx.fillStyle = '#282b52';
+    for (let i = 0; i < 36; i++) {
+      const rise = 8 + ((i * 13) % 27);
+      ctx.fillRect(i * 20, 114 - rise, 20, rise);
+    }
+    ctx.fillStyle = '#173c48';
+    ctx.fillRect(0, 114, W, H - 114);
+    ctx.fillStyle = '#286b62';
     ctx.beginPath();
-    ctx.moveTo(69, 205);ctx.lineTo(651, 205);
-    ctx.moveTo(120, 106);ctx.lineTo(600, 106);
-    ctx.moveTo(120, 302);ctx.lineTo(600, 302);
-    ctx.moveTo(360, 106);ctx.lineTo(360, 302);
+    ctx.moveTo(194, 116);ctx.lineTo(526, 116);ctx.lineTo(718, 480);ctx.lineTo(2, 480);
+    ctx.closePath();ctx.fill();
+    for (let y = 140; y < H; y += 18) {
+      ctx.fillStyle = '#d2e9ab0d';
+      ctx.fillRect(0, y, W, 2);
+    }
+    ctx.strokeStyle = '#f3e4ab';
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.moveTo(194, 116);ctx.lineTo(2, 480);ctx.moveTo(526, 116);ctx.lineTo(718, 480);
+    ctx.moveTo(226, 116);ctx.lineTo(70, 480);ctx.moveTo(494, 116);ctx.lineTo(650, 480);
+    ctx.moveTo(162, 175);ctx.lineTo(558, 175);
+    ctx.moveTo(91, 310);ctx.lineTo(629, 310);
+    ctx.moveTo(360, 175);ctx.lineTo(360, 310);
     ctx.stroke();
+    ctx.fillStyle = '#151d39';
+    ctx.fillRect(139, 214, 442, 17);
+    ctx.fillStyle = '#e5ca9a';
+    ctx.fillRect(139, 213, 442, 3);
+    ctx.fillStyle = '#697c82';
+    for (let x = 142; x < 579; x += 8) ctx.fillRect(x, 218, 2, 11);
+    for (const x of [139,577]) {
+      ctx.fillStyle = '#e0c18b';ctx.fillRect(x, 207, 4, 26);
+    }
+  }
 
+  function drawRacket() {
     ctx.save();
     ctx.translate(racket, targetY);
-    ctx.strokeStyle = '#142c25';
-    ctx.lineWidth = 11;
-    ctx.beginPath();
-    ctx.moveTo(-27, 20);ctx.lineTo(0, 46);ctx.lineTo(27, 20);
-    ctx.moveTo(0, 44);ctx.lineTo(0, 76);ctx.stroke();
-    ctx.fillStyle = '#163127';
-    ctx.beginPath();ctx.ellipse(0, 0, 66, 34, 0, 0, 2 * Math.PI);ctx.fill();
+    ctx.fillStyle = '#13273788';
+    ctx.beginPath();ctx.ellipse(8, 57, 62, 28, .22, 0, 2 * Math.PI);ctx.fill();
+
+    ctx.lineCap = 'round';ctx.lineJoin = 'round';
+    ctx.strokeStyle = '#151a33';
+    ctx.lineWidth = 15;
+    ctx.beginPath();ctx.moveTo(-39, 17);ctx.lineTo(0, 52);ctx.lineTo(39, 17);ctx.stroke();
+    ctx.strokeStyle = '#e5ae70';ctx.lineWidth = 8;
+    ctx.stroke();
+    ctx.strokeStyle = '#5a4678';ctx.lineWidth = 4;
+    ctx.stroke();
+    ctx.strokeStyle = '#141a31';ctx.lineWidth = 19;
+    ctx.beginPath();ctx.moveTo(0, 47);ctx.lineTo(0, 77);ctx.stroke();
+    ctx.strokeStyle = '#bb7b69';ctx.lineWidth = 11;ctx.stroke();
+    ctx.strokeStyle = '#794d5d';ctx.lineWidth = 2;
+    for (let y = 51; y <= 76; y += 5) {
+      ctx.beginPath();ctx.moveTo(-5, y);ctx.lineTo(5, y + 2);ctx.stroke();
+    }
+    ctx.fillStyle = '#ebc38b';ctx.fillRect(-8, 78, 16, 5);
+
+    ctx.fillStyle = '#151a33';
+    ctx.beginPath();ctx.ellipse(0, -1, 68, 36, 0, 0, 2 * Math.PI);ctx.fill();
     ctx.save();
-    ctx.clip();
+    ctx.beginPath();ctx.ellipse(0, -3, 62, 29, 0, 0, 2 * Math.PI);ctx.clip();
     const laneWidth = 128 / damage.length;
     for (let lane = 0; lane < damage.length; lane++) {
       const left = -64 + lane * laneWidth;
-      ctx.fillStyle = damage[lane] ? '#203d34' : lane === 2 ? '#66804c' : '#3e6c57';
+      const broken = damage[lane];
+      ctx.fillStyle = broken ? '#183945' : lane === 2 ? '#557b62' : '#305b61';
       ctx.fillRect(left, -35, laneWidth + 1, 70);
-      ctx.strokeStyle = damage[lane] ? '#9eab92' : '#d6dbb3';
-      ctx.lineWidth = 1;
+      ctx.strokeStyle = broken ? '#ffab74' : lane === 2 ? '#f8ee9e' : '#e4c999';
+      ctx.lineWidth = 1.8;
       ctx.beginPath();
       for (let x = left + 4; x < left + laneWidth; x += 5) {
-        ctx.moveTo(x, -34);ctx.lineTo(x, damage[lane] ? -14 : 34);
-        if (damage[lane]) {ctx.moveTo(x + 3, 15);ctx.lineTo(x + 3, 34);}
+        ctx.moveTo(x, -34);ctx.lineTo(x, broken ? -13 : 34);
+        if (broken) {ctx.lineTo(x + 3, -10);ctx.moveTo(x + 3, 15);ctx.lineTo(x, 19);ctx.lineTo(x, 34);}
       }
       for (let y = -27; y <= 30; y += 6) {
-        if (damage[lane] && Math.abs(y) < 16) continue;
+        if (broken && Math.abs(y) < 17) continue;
         ctx.moveTo(left, y);ctx.lineTo(left + laneWidth, y);
       }
       ctx.stroke();
     }
     ctx.restore();
-    ctx.strokeStyle = '#e2e4b3';
-    ctx.lineWidth = 3;
-    ctx.beginPath();ctx.ellipse(0, 0, 66, 34, 0, 0, 2 * Math.PI);ctx.stroke();
+    ctx.beginPath();ctx.ellipse(0, -3, 64, 31, 0, 0, 2 * Math.PI);
+    ctx.strokeStyle = '#9e5671';ctx.lineWidth = 6;ctx.stroke();
+    ctx.beginPath();ctx.ellipse(0, -4, 64, 30, 0, Math.PI, Math.PI * 2);
+    ctx.strokeStyle = '#ffd58b';ctx.lineWidth = 3;ctx.stroke();
+    ctx.beginPath();ctx.ellipse(0, -2, 64, 31, 0, 0, Math.PI);
+    ctx.strokeStyle = '#ee9a73';ctx.lineWidth = 3;ctx.stroke();
     ctx.restore();
+  }
+
+  function paint() {
+    ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
+    drawCourt();
+    drawRacket();
 
     if (ball) {
       const radius = 9 + 7 * (ball.y / targetY);
@@ -250,8 +318,9 @@ body.title-mode{background:#1a2040;min-height:100svh;display:grid;align-items:ce
       ctx.beginPath();ctx.ellipse(ball.x, ball.y, radius * .42, radius * .92, .5, 0, 2 * Math.PI);ctx.stroke();
     }
     if (message && elapsed < messageUntil) {
-      ctx.font = 'bold 20px system-ui';ctx.textAlign = 'center';ctx.fillStyle = '#f6f3c4';
-      ctx.fillText(message, 360, 67);
+      ctx.font = 'bold 21px monospace';ctx.textAlign = 'center';
+      ctx.fillStyle = '#1b2039';ctx.fillText(message, 362, 272);
+      ctx.fillStyle = '#f7ee7b';ctx.fillText(message, 360, 270);
     }
   }
 
