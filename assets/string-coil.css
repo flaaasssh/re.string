@@ -23,8 +23,8 @@ section.string-coil {
 
 .coil-stage [data-coil-replay] { margin-top: 8px; }
 
-.hero-racket-loop {
-  background: radial-gradient(ellipse at 44% 37%, #f7f7f4, #e2e6e4);
+.editorial-photo.hero-racket-loop {
+  background: radial-gradient(ellipse at 44% 37%, #fffefa, #edf1ef);
   display: grid;
   align-items: center;
 }
