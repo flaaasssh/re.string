@@ -205,3 +205,27 @@ body > header .logo { white-space: nowrap; }
 
 body { font-family: "DM Sans", system-ui, sans-serif; }
 main h1, main h2 { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; letter-spacing: -.028em; }
+
+/* Match ball with seams and rim in the selected Slam colour. */
+.logo .ball {
+  width: 14px;
+  height: 14px;
+  box-sizing: border-box;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: #eaf44c;
+  vertical-align: baseline;
+}
+.logo .ball::before, .logo .ball::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 7px;
+  height: 9px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: transparent;
+  transform: rotate(-23deg);
+}
+.logo .ball::before { top: -1px; left: -4px; }
+.logo .ball::after { top: 3px; left: 8px; }
