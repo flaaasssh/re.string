@@ -55,3 +55,26 @@
   .journey-links a + a { padding-left: 0; border-left: 0; }
   .editorial-resources { grid-template-columns: 1fr; }
 }
+
+@media (min-width: 520px) and (max-width: 900px) {
+  .editorial-intro {
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+    min-height: 360px;
+  }
+  .editorial-copy { padding: clamp(17px, 3.1vw, 32px); }
+  .editorial-copy h1 {
+    font-size: clamp(46px, 8.85vw, 80px);
+    margin-bottom: 14px;
+  }
+  .editorial-copy p { font-size: clamp(14px, 2vw, 17px); margin-bottom: 18px; }
+  .editorial-actions { gap: 10px 14px; }
+  .editorial-actions .cta { padding: 10px 13px; }
+  .hero-racket-loop canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-racket-loop figcaption { bottom: 35px; padding: 5px 8px; }
+}
