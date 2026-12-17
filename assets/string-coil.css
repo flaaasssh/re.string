@@ -1,10 +1,8 @@
 section.string-coil {
-  min-height: 190svh;
   padding: 0;
+  margin: 12px 0 32px;
 }
 .coil-stage {
-  position: sticky;
-  top: 92px;
   display: grid;
   grid-template-columns: minmax(190px, .8fr) minmax(0, 1.9fr);
   align-items: center;
@@ -19,11 +17,8 @@ section.string-coil {
 .coil-stage a { color: #24564e; }
 .coil-stage canvas { display: block; width: 100%; aspect-ratio: 740 / 440; }
 @media (max-width: 700px) {
-  section.string-coil { min-height: 165svh; }
-  .coil-stage { top: 12px; grid-template-columns: 1fr; gap: 7px; }
+  .coil-stage { grid-template-columns: 1fr; gap: 7px; }
   .coil-stage h2, .coil-stage p { margin: 0 0 8px; }
 }
-@media (prefers-reduced-motion: reduce) {
-  section.string-coil { min-height: 0; }
-  .coil-stage { position: relative; top: auto; }
-}
+
+.coil-stage [data-coil-replay] { margin-top: 8px; }
