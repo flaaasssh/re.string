@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>String Save | re.string</title>
+<title>Super Saver | re.string</title>
 <style>
 :root{color-scheme:light;--paper:#f3eee1;--ink:#153329;--muted:#4c6257;--line:#c9cfc0;--ball:#eaf65c}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px system-ui,sans-serif}
@@ -27,12 +27,24 @@ button:focus-visible,canvas:focus-visible{outline:3px solid #51afff;outline-offs
 [hidden]{display:none!important}
 .controls{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:8px}
 .controls p{margin:0;color:var(--muted);font-size:13px}.controls button{background:transparent;border:1px solid var(--line);font-size:13px;padding:5px 10px}
+
+body.title-mode{background:#1a2040;min-height:100svh;display:grid;align-items:center}
+.title-mode main{padding:12px 0}
+.title-mode header,.title-mode main > h1,.title-mode .intro,.title-mode .scoreboard,.title-mode .controls{display:none}
+.title-mode .court{border:4px solid #7886ad;box-shadow:0 0 0 5px #101427;background:#372c67}
+.title-mode canvas{min-height:300px}
+.title-mode .panel{isolation:isolate;background:linear-gradient(#242451 0%,#614681 46%,#de7967 70%,#243e4c 71%);overflow:hidden}
+.title-mode .panel::before{content:"";position:absolute;z-index:-2;left:50%;top:44%;width:150px;height:150px;transform:translate(-50%,-50%);border-radius:50%;background:repeating-linear-gradient(#ffbf72 0 11px,#ec946d 11px 14px)}
+.title-mode .panel::after{content:"";position:absolute;z-index:-1;inset:69% 0 0;background:repeating-linear-gradient(0deg,#277c72 0 15px,#3b9987 16px 18px);clip-path:polygon(31% 0,69% 0,100% 100%,0 100%)}
+.title-mode .panel h2{font-family:Impact,"Arial Black",system-ui,sans-serif;font-size:clamp(45px,10vw,112px);font-weight:950;text-transform:uppercase;letter-spacing:-.075em;line-height:.8;color:#fff0a8;text-shadow:3px 3px #9a4065,6px 6px #412847,9px 9px #191b36;max-width:4.8em;margin:0 0 19px;transform:skew(-7deg)}
+.title-mode .panel p{font-family:monospace;font-weight:700;text-shadow:2px 2px #191b36;color:#fff8e1;margin-bottom:15px}
+.title-mode #play{background:#f5f281;color:#1d2345;text-transform:uppercase;font-family:monospace;font-weight:900;letter-spacing:.12em;border-radius:0;border:2px solid #fff9b6;box-shadow:4px 4px #1d2345}
 </style>
 </head>
-<body>
+<body class="title-mode">
 <main>
 <header><span class="wordmark">re<em></em>string</span><span id="challenge">Daily rally</span></header>
-<h1>String Save</h1>
+<h1>Super Saver</h1>
 <p class="intro">Keep the rally alive as your strings fall apart.</p>
 <div class="scoreboard" aria-label="Scoreboard">
   <div><strong id="returns">0</strong><span>Returns</span></div>
@@ -42,9 +54,9 @@ button:focus-visible,canvas:focus-visible{outline:3px solid #51afff;outline-offs
 <div class="court">
   <canvas width="720" height="480" tabindex="0" aria-label="Tennis court. Use left and right arrow keys to move the racket."></canvas>
   <div class="panel" id="panel">
-    <h2 id="message">Ready to rally?</h2>
-    <p id="detail">Move your racket to return the ball. Land three sweet-spot hits in a row to repair a broken section.</p>
-    <button type="button" id="play">Play rally</button>
+    <h2 id="message">Super Saver</h2>
+    <p id="detail">A 30-second tennis rally</p>
+    <button type="button" id="play">Press Start</button>
   </div>
 </div>
 <div class="controls">
@@ -102,6 +114,7 @@ button:focus-visible,canvas:focus-visible{outline:3px solid #51afff;outline-offs
   }
 
   function start() {
+    document.body.classList.remove('title-mode');
     score = streak = elapsed = 0;
     damage.fill(false);
     racket = aim = W / 2;
@@ -266,6 +279,12 @@ button:focus-visible,canvas:focus-visible{outline:3px solid #51afff;outline-offs
     showPanel('Rally paused', 'Pick up where you left off.', 'Resume');
   }
   $('pause').addEventListener('click', pause);
+  document.addEventListener('keydown', event => {
+    if (state === 'ready' && event.key === 'Enter') {
+      event.preventDefault();
+      start();
+    }
+  });
   document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
   paint();
 })();
