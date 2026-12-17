@@ -22,3 +22,20 @@ section.string-coil {
 }
 
 .coil-stage [data-coil-replay] { margin-top: 8px; }
+
+.hero-racket-loop {
+  background: radial-gradient(ellipse at 44% 37%, #f7f7f4, #e2e6e4);
+  display: grid;
+  align-items: center;
+}
+.hero-racket-loop canvas { display: block; width: 100%; aspect-ratio: 520 / 440; }
+.hero-racket-loop [data-coil-play] {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  font-size: 12px;
+  padding: 6px 10px;
+}
+@media (max-width: 760px) {
+  .hero-racket-loop { min-height: 240px; }
+}
