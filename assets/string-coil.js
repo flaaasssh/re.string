@@ -113,7 +113,7 @@
     }
     return points;
   }
-  function drawStringPaths(travel, opacity, snapped = false) {
+  function drawStringPaths(travel, opacity, {snap = 0, cut = 0} = {}) {
     if (travel <= 0 || opacity <= 0) return;
     context.save();
     positionPhoto();
@@ -127,11 +127,16 @@
       context.beginPath();
       let penDown = false;
       for (const point of points) {
-        if (snapped && Math.hypot(point.x, point.y) < 29) {
+        const distance = Math.hypot(point.x, point.y);
+        const tear = 12 + snap * 18 + cut * 132;
+        if ((snap > 0 || cut > 0) && distance < tear) {
           penDown = false;
           continue;
         }
-        const xy = project(point.x, point.y);
+        // Loose ends pull away from the break while the outer runs stay anchored.
+        const looseness = snap * Math.max(0, 1 - distance / 105);
+        const curl = Math.sin(point.x * .16 + point.y * .13) * looseness * 7;
+        const xy = project(point.x + curl, point.y + looseness * 8);
         if (penDown) context.lineTo(...xy);
         else context.moveTo(...xy);
         penDown = true;
@@ -142,12 +147,12 @@
   }
 
   function drawBall(time) {
-    const incoming = clamp((time - 1.4) / .52);
-    const rebound = clamp((time - 1.92) / .63);
+    const incoming = clamp((time - 1.34) / .58) ** 1.65;
+    const rebound = 1 - (1 - clamp((time - 1.92) / .69)) ** 2;
     const [impactX, impactY] = project(0, 0);
     const x = mix(556, impactX, incoming) + rebound * 287;
     const y = mix(260, impactY, incoming) - rebound * 154;
-    const radius = mix(25, 16, incoming) + 7 * rebound;
+    const radius = mix(22, 17, incoming) + 8 * rebound;
     const light = context.createRadialGradient(x - 6, y - 8, 1, x, y, radius);
     light.addColorStop(0, '#f8ff9b');
     light.addColorStop(.65, '#d5e642');
@@ -160,6 +165,9 @@
     context.arc(x, y, radius, 0, Math.PI * 2);
     context.fillStyle = light;
     context.fill();
+    context.translate(x, y);
+    context.rotate(time * 10);
+    context.translate(-x, -y);
     context.strokeStyle = '#fffbe0';
     context.lineWidth = 1.7;
     context.beginPath();
@@ -171,13 +179,13 @@
   }
 
   function drawCutters(time) {
-    const cut = clamp((time - 2.58) / .95);
-    const slide = Math.sin(cut * Math.PI);
+    const cut = clamp((time - 2.68) / 1.35);
+    const slide = smooth(clamp(cut / .23)) * (1 - smooth(clamp((cut - .75) / .25)));
     const [x, y] = project(0, 0);
     context.save();
-    context.translate(x + (1 - slide) * 240, y + (1 - slide) * 100);
+    context.translate(x + (1 - slide) * 240 + 19, y + (1 - slide) * 100 + mix(-13, 19, cut));
     context.rotate(.47);
-    const spread = 5 + 12 * Math.abs(Math.cos(cut * Math.PI * 6));
+    const spread = 3 + 14 * Math.abs(Math.cos(cut * Math.PI * 4)) ** 2;
     for (const side of [-1, 1]) {
       context.beginPath();
       context.moveTo(-18, side * spread * .75);
@@ -197,7 +205,7 @@
     context.restore();
   }
 
-  const duration = 8;
+  const duration = 9.6;
   function draw(time, still = false) {
     const ratio = Math.min(devicePixelRatio || 1, 2);
     const renderWidth = Math.round(canvas.clientWidth * ratio);
@@ -209,26 +217,29 @@
     context.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
     context.clearRect(0, 0, width, height);
     const motion = still ? 0 : time / duration * Math.PI * 2;
-    const impact = still ? 0 : Math.max(0, 1 - Math.abs(time - 1.92) / .22);
+    const hit = Math.max(0, time - 1.92);
+    const impact = still || time < 1.92 ? 0 : Math.exp(-hit * 12) * Math.cos(hit * 36);
     photoScale = .51 + .035 * Math.sin(motion) - .035 * impact;
-    angle = .26 + .33 * Math.sin(motion) + .23 * impact;
+    angle = .26 + .27 * Math.sin(motion) + .14 * impact;
     turnScale = 1 - .24 * Math.sin(motion + .5) ** 2;
-    top = 132 - impact * 8;
+    top = 132 - impact * 10;
     drawPhoto(frameOutline);
 
-    if (still || time < 1.92 || time >= 7.7) {
+    if (still || time < 1.92 || time >= 8.55) {
       drawPhoto(bedOutline);
-    } else if (time < 3.52) {
-      const cut = smooth(clamp((time - 2.95) / .57));
-      drawStringPaths(1 - cut, 1 - cut * .65, true);
-      if (time >= 2.58) drawCutters(time);
-    } else if (time >= 3.76) {
-      const fill = clamp((time - 3.76) / 3.85);
-      const finish = smooth(clamp((time - 7.28) / .42));
+    } else if (time < 4.03) {
+      const snap = smooth(clamp(hit / .24));
+      const cut = smooth(clamp((time - 3.04) / .8));
+      drawStringPaths(1, 1 - cut * .72, {snap, cut});
+      if (hit < .16) drawPhoto(bedOutline, 1 - smooth(clamp(hit / .16)));
+      if (time >= 2.68) drawCutters(time);
+    } else if (time >= 4.26) {
+      const fill = clamp((time - 4.26) / 3.8);
+      const finish = smooth(clamp((time - 8.02) / .53));
       drawStringPaths(fill, 1 - finish);
       if (finish > 0) drawPhoto(bedOutline, finish);
     }
-    if (!still && time >= 1.4 && time < 2.55) drawBall(time);
+    if (!still && time >= 1.34 && time < 2.61) drawBall(time);
   }
 
   const control = scene.querySelector('[data-coil-play]');
