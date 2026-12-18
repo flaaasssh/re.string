@@ -1,5 +1,5 @@
 import {presets,reference,families,sources} from './climate-data.mjs';
-import {initWorld} from './world.mjs';
+import {initWorld} from './world.mjs?v=20261218-slam';
 import {initJournal} from './journal.mjs';
 import {airDensity,conditions,materialOrder,trialAdvice,sampleRows,linkedSamples,shortlist,familyText} from './climate-core.mjs';
 const $=id=>document.getElementById(id);

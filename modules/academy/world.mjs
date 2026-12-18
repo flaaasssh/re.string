@@ -1,4 +1,4 @@
-import {cityPoints,tournaments,tournamentSources,grandSlams} from './world-data.mjs';
+import {cityPoints,tournaments,tournamentSources,grandSlams} from './world-data.mjs?v=20261218-slam';
 import {weatherUrl,geocodeUrl,parseWeather,parsePlaces,projectPoint,mapPoint,tournamentConditions,compareTournaments,WEATHER_SOURCE} from './world-core.mjs';
 import {presets} from './climate-data.mjs';
 import {densityDifference} from './climate-core.mjs';
