@@ -1,12 +1,12 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {cityPoints,tournaments} from '../modules/academy/world-data.mjs';
+import {cityPoints,tournaments,grandSlams} from '../modules/academy/world-data.mjs';
 import {presets,reference} from '../modules/academy/climate-data.mjs';
 import {weatherUrl,geocodeUrl,parseWeather,parsePlaces,projectPoint,mapPoint,compareTournaments} from '../modules/academy/world-core.mjs';
 import {validateEntry,sanitizeEntry,readBackup,mergeEntries,personalTrials,publicReport,validateReport,communityMatches,toKg} from '../modules/academy/journal-core.mjs';
 const models=JSON.parse(readFileSync(new URL('../data/strings/models.json',import.meta.url)));
 const modelIds=new Set(models.map(m=>m.id));
-assert.equal(cityPoints.length,17);assert.equal(tournaments.length,14);assert.equal(new Set(tournaments.map(t=>t.id)).size,14);
+assert.equal(cityPoints.length,17);assert.deepEqual(grandSlams.map(t=>t.id),['ao','rg','wim','uso']);assert.equal(new Set(grandSlams.map(t=>t.cityPreset)).size,4);for(const t of grandSlams){assert.ok(cityPoints.some(p=>p.preset===t.cityPreset));assert.equal(t.lat,tournaments.find(e=>e.id===t.id).lat);assert.equal(t.lon,tournaments.find(e=>e.id===t.id).lon);assert.match(t.colour,/^#[0-9a-f]{6}$/i);}assert.equal(tournaments.length,14);assert.equal(new Set(tournaments.map(t=>t.id)).size,14);
 for(const p of cityPoints){assert.ok(presets[p.preset][0].startsWith(p.name));const {x,y}=projectPoint(p);const inverse=mapPoint(x/100,y/100);assert.ok(Math.abs(inverse.lat-p.lat)<.01);assert.ok(Math.abs(inverse.lon-p.lon)<.01)}
 assert.ok(compareTournaments(tournaments.find(t=>t.id==='rg'),tournaments.find(t=>t.id==='madrid')).densityChange<0);
 assert.equal(compareTournaments(tournaments[0],tournaments[0]).densityChange,0);

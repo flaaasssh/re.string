@@ -13,6 +13,23 @@ const weather={current:{time:'2026-12-16T13:00',temperature_2m:31.2,relative_hum
    await page.goto(base+'/modules/academy/climate.html');
    await page.waitForFunction(()=>document.querySelector('#model-status').textContent.includes('catalogue models'));
    assert.equal(weatherRequests,0);assert.equal(await page.locator('.map-pin').count(),17);
+   assert.equal(await page.locator('.slam-pin').count(),4);
+   assert.deepEqual(await page.locator('.slam-key-button').evaluateAll(els=>els.map(e=>e.dataset.slam)),['ao','rg','wim','uso']);
+   for(const [name,id,temp,rh,venue] of [['Australian Open','ao','35','35','outdoor'],['Roland-Garros','rg','18','65','clay'],['Wimbledon','wim','24','55','outdoor'],['US Open','uso','30','75','outdoor']]){
+    // Physical click, including the separated European badges at mobile sizes.
+    const pin=page.getByRole('button',{name:'Explore '+name,exact:true});await pin.click();
+    assert.equal(await pin.getAttribute('aria-pressed'),'true');assert.equal(await page.locator('#map-city').inputValue(),'slam:'+id);
+    assert.equal(await page.locator('#temp').inputValue(),temp);assert.equal(await page.locator('#rh').inputValue(),rh);assert.equal(await page.locator('#venue').inputValue(),venue);
+    assert.match(await page.locator('#slam-detail').textContent(),new RegExp(name));assert.match(await page.locator('#slam-detail').textContent(),/not live or historical match-day weather/);
+    assert.equal(await page.locator('.slam-key-button[aria-pressed="true"]').count(),1);
+   }
+   assert.equal(weatherRequests,0);
+   await page.getByRole('button',{name:'Select Wimbledon',exact:true}).click();assert.equal(await page.locator('#map-city').inputValue(),'slam:wim');
+   await page.getByRole('button',{name:'Compare on tour',exact:false}).click();assert.equal(await page.locator('#tour-a').inputValue(),'wim');
+   await page.selectOption('#map-city','slam:rg');assert.equal(await page.locator('#venue').inputValue(),'clay');
+   await page.selectOption('#map-city','0');assert.equal(await page.locator('#city').inputValue(),'0');assert.equal(await page.locator('#slam-detail').isVisible(),false);
+   await page.click('#reset');assert.equal(await page.locator('.slam-key-button[aria-pressed="true"]').count(),0);
+
    await page.selectOption('#map-city','5');assert.equal(await page.locator('#temp').inputValue(),'32');assert.equal(await page.locator('#city').inputValue(),'5');
    await page.click('#get-weather');await page.waitForFunction(()=>document.querySelector('#weather-status').textContent.includes('Weather loaded'));
    assert.equal(await page.locator('#temp').inputValue(),'31');assert.equal(await page.locator('#rh').inputValue(),'81');assert.equal(await page.locator('#wind').inputValue(),'strong');assert.equal(await page.locator('#wet').isChecked(),false);assert.equal(weatherRequests,1);

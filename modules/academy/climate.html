@@ -10,15 +10,17 @@
  <div class="climate-hero"><div><a class="breadcrumb" href="../../academy.html">← Stringing Academy</a><h1>Same racket.<br>Different <em>conditions.</em></h1><p>From a chilly morning in London to a humid court in Hong Kong or thin air in Denver. Learn what changes, what doesn't, and which strings are worth trialling.</p><a class="cta" href="#world">Explore your conditions ↓</a></div><div class="hero-pattern" aria-hidden="true"></div></div>
  <nav class="climate-jumps" aria-label="Explore climate tools"><a href="#world">World map & weather</a><a href="#conditions">Court conditions</a><a href="#tournaments">Tour comparison</a><a href="#finder">String finder</a><a href="#journal">My playing history</a><a href="#community">Community</a><a href="#evidence">Lab research</a></nav>
  <section id="world" aria-labelledby="world-title">
-  <div class="section-top"><div><h2 id="world-title">Explore the world</h2><p>Choose a city on the map, click another location, or search for your own court region.</p></div></div>
+  <div class="section-top"><div><h2 id="world-title">Explore the world</h2><p>Explore the four Grand Slams, select another city on the map, or search for your own court region.</p></div></div>
   <article class="world-card">
-   <div class="world-map" id="world-map" aria-label="World map. Select a city pin or use the location controls below.">
+   <div class="world-map" id="world-map" aria-label="World map. Select a Grand Slam landmark or another city pin, or use the location controls below.">
     <img src="world-land.svg" alt="" width="360" height="145" draggable="false">
     <div class="map-grid" aria-hidden="true"></div><div id="map-pins"></div><div id="custom-pin" hidden aria-hidden="true"></div>
    </div>
-   <div class="map-caption"><span>● Teaching scenarios · click the map for another location</span><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Made with Natural Earth</a></div>
+   <div class="map-caption"><span><span class="map-legend-dot" aria-hidden="true"></span> City scenarios · select a coloured Grand Slam or click anywhere on the map</span><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Made with Natural Earth</a></div>
+   <div id="slam-key" class="slam-key" role="group" aria-label="Grand Slam landmarks"></div>
+   <div id="slam-detail" class="slam-detail" aria-live="polite" hidden></div>
    <div class="world-controls">
-    <div><label for="map-city">Choose a mapped city</label><select id="map-city"><option value="">Choose a city…</option></select><p id="map-selection" class="map-selection">No location selected</p><button id="get-weather" type="button" disabled>Get current weather</button></div>
+    <div><label for="map-city">Choose a mapped location</label><select id="map-city"><option value="">Choose a location…</option></select><p id="map-selection" class="map-selection">No location selected</p><button id="get-weather" type="button" disabled>Get current weather</button></div>
     <form id="place-form"><label for="place-query">Search any city worldwide</label><div class="action-row"><input id="place-query" type="search" minlength="2" maxlength="100" placeholder="e.g. Cape Town" required><button type="submit">Search</button></div><label for="place-results">Matching places</label><select id="place-results" disabled><option value="">Search for a location first</option></select></form>
    </div>
    <p id="weather-status" role="status" class="world-status">Map scenarios work offline. Weather is fetched only when you request it.</p>

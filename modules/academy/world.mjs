@@ -1,4 +1,4 @@
-import {cityPoints,tournaments,tournamentSources} from './world-data.mjs';
+import {cityPoints,tournaments,tournamentSources,grandSlams} from './world-data.mjs';
 import {weatherUrl,geocodeUrl,parseWeather,parsePlaces,projectPoint,mapPoint,tournamentConditions,compareTournaments,WEATHER_SOURCE} from './world-core.mjs';
 import {presets} from './climate-data.mjs';
 import {densityDifference} from './climate-core.mjs';
@@ -6,7 +6,7 @@ const $=id=>document.getElementById(id);
 const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e};
 const add=(e,...nodes)=>{e.append(...nodes);return e};
 const signed=(v,d=0)=> (v>0?'+':'')+Number(v.toFixed(d));
-const colour={ao:'#308cc8',rg:'#c97648',wim:'#37824f',uso:'#3472c3'};
+const colour=Object.fromEntries(grandSlams.map(t=>[t.id,t.colour]));
 const stat=(name,value)=>add(el('div'),el('small',name),el('strong',value));
 const button=(label,click)=>{const b=el('button',label);b.type='button';b.onclick=click;return b};
 async function request(url){
@@ -21,9 +21,13 @@ export function initWorld({current,apply,choosePreset}){
  const clearWeather=()=>{$('weather-detail').hidden=true;$('weather-detail').replaceChildren()};
  const setPoint=(point,preset=null,{note=true}={})=>{
   weatherToken++;selected=point?{...point}:null;$('get-weather').disabled=!point;
-  $('map-city').value=preset===null?'':String(preset);
-  for(const pin of $('map-pins').children)pin.setAttribute('aria-pressed',String(!!point&&pin.dataset.preset===String(preset)));
-  const custom=$('custom-pin');custom.hidden=!point||preset!==null||point.lat>85||point.lat< -60;
+  const slam=grandSlams.find(t=>t.id===point?.slam);
+  $('map-city').value=slam?'slam:'+slam.id:preset===null?'':String(preset);
+  for(const pin of $('map-pins').querySelectorAll('.map-pin'))pin.setAttribute('aria-pressed',String(!!point&&(slam?pin.dataset.slam===slam.id:pin.dataset.preset===String(preset))));
+  for(const key of $('slam-key').children)key.setAttribute('aria-pressed',String(!!slam&&key.dataset.slam===slam.id));
+  const detail=$('slam-detail');detail.hidden=!slam;detail.replaceChildren();
+  if(slam)renderSlamDetail(slam,detail);
+  const custom=$('custom-pin');custom.hidden=!point||preset!==null||!!slam||point.lat>85||point.lat< -60;
   if(!custom.hidden){const {x,y}=projectPoint(point);custom.style.left=x+'%';custom.style.top=y+'%'}
   $('map-selection').textContent=point?point.name:'No location selected';clearWeather();
   if(note)status(point?'Location selected. Current weather is not loaded. Select Get current weather, or use manual conditions below.':'Map selection cleared. Choose a new location.');
@@ -32,14 +36,51 @@ export function initWorld({current,apply,choosePreset}){
   const p=cityPoints.find(x=>x.preset===i||(i===1&&x.preset===0));
   if(p){setPoint({...p,name:presets[i][0]},p.preset);status('Teaching scenario applied. Get current weather to replace its temperature, humidity and elevation.')}
  }
+ function applyTournament(t,{scroll=false}={}){
+  const slam=grandSlams.find(g=>g.id===t.id);
+  $('place-results').value='';
+  setPoint({name:t.name+' · '+t.city,lat:t.lat,lon:t.lon,...(slam?{slam:slam.id}:{})});
+  apply(tournamentConditions(t),{kind:'scenario',location:t.name+' · '+t.city,weatherAt:null,note:t.name+' — illustrative event scenario, not recorded tournament weather.'});
+  status(t.name+' scenario applied. Request current city weather only for today, not the event dates.');
+  if(scroll)$('conditions').scrollIntoView({block:'start'});
+ }
+ function renderSlamDetail(t,detail){
+  detail.style.setProperty('--slam-color',t.colour);
+  const c=tournamentConditions(t),title=add(el('div',undefined,'slam-detail-title'),el('h3',t.name),el('p',t.city+' · '+t.season+' · '+t.surface+' court'));
+  const metrics=add(el('div',undefined,'tour-metrics'),stat('Example temperature',t.temp+'°C'),stat('Relative humidity',t.rh+'%'),stat('Elevation',t.alt+' m'));
+  const guide=el('a','Explore string guidance →');guide.href='#finder';
+  const compare=button('Compare on tour →',()=>{$('tour-a').value=t.id;if($('tour-b').value===t.id)$('tour-b').value=grandSlams.find(g=>g.id!==t.id).id;renderTour();$('tournaments').scrollIntoView({block:'start'})});
+  compare.className='quiet';
+  detail.append(title,el('p','Illustrative tournament scenario · not live or historical match-day weather.','note'),metrics,el('p','Estimated air density: '+signed(densityDifference(c),1)+'% vs reference.'),el('p',t.context),add(el('div',undefined,'action-row'),guide,compare));
+ }
  function pickCity(p){
   $('place-results').value='';choosePreset(p.preset); // Existing climate control sends back the preset selection.
  }
+ const slamGroup=el('optgroup');slamGroup.label='Grand Slams';$('map-city').append(slamGroup);
+ const cityGroup=el('optgroup');cityGroup.label='City scenarios';$('map-city').append(cityGroup);
  for(const p of cityPoints){
+  cityGroup.append(new Option(p.name,String(p.preset)));
+  if(grandSlams.some(t=>t.cityPreset===p.preset))continue; // Do not stack ordinary city dots under their Slam.
   const {x,y}=projectPoint(p),b=button('',()=>pickCity(p));b.className='map-pin';b.style.left=x+'%';b.style.top=y+'%';
-  b.dataset.preset=String(p.preset);b.title=p.name;b.setAttribute('aria-label','Explore '+p.name);b.setAttribute('aria-pressed','false');$('map-pins').append(b);$('map-city').add(new Option(p.name,String(p.preset)));
+  b.dataset.preset=String(p.preset);b.title=p.name;b.setAttribute('aria-label','Explore '+p.name);b.setAttribute('aria-pressed','false');$('map-pins').append(b);
+ }
+ for(const t of grandSlams){
+  const {x,y}=projectPoint(t),anchor=el('span',undefined,'slam-anchor'),pin=button('',()=>applyTournament(t)),key=button('',()=>applyTournament(t));
+  anchor.style.left=pin.style.left=x+'%';anchor.style.top=pin.style.top=y+'%';
+  anchor.dataset.slam=pin.dataset.slam=key.dataset.slam=t.id;
+  for(const n of [anchor,pin,key])n.style.setProperty('--slam-color',t.colour);
+  anchor.setAttribute('aria-hidden','true');
+  pin.className='map-pin slam-pin';pin.dataset.preset=String(t.cityPreset);pin.title=t.name+' · '+t.city;
+  pin.setAttribute('aria-label','Explore '+t.name);pin.setAttribute('aria-pressed','false');
+  const code=el('span',t.code,'slam-code'),label=el('span',t.name,'slam-pin-label');code.setAttribute('aria-hidden','true');label.setAttribute('aria-hidden','true');pin.append(code,label);
+  $('map-pins').append(anchor,pin);
+  key.className='slam-key-button';key.setAttribute('aria-label','Select '+t.name);key.setAttribute('aria-pressed','false');
+  key.append(el('span',t.code,'slam-key-dot'),add(el('span',undefined,'slam-key-label'),el('strong',t.name),el('small',t.season+' · '+t.surface)));
+  $('slam-key').append(key);slamGroup.append(new Option(t.name+' · '+t.city,'slam:'+t.id));
  }
  $('map-city').onchange=()=>{
+  const slam=grandSlams.find(t=>'slam:'+t.id===$('map-city').value);
+  if(slam){applyTournament(slam);return}
   const p=cityPoints.find(x=>String(x.preset)===$('map-city').value);
   if(p)pickCity(p);else setPoint(null);
  };
@@ -82,9 +123,7 @@ export function initWorld({current,apply,choosePreset}){
   const c=tournamentConditions(t),n=el('div',undefined,'tour-panel');if(colour[t.id])n.style.setProperty('--tour-color',colour[t.id]);
   n.append(el('h3',t.name),el('p',t.city+' · '+t.season+' · '+t.surface,'tour-meta'),add(el('div',undefined,'tour-metrics'),stat('Temperature',t.temp+'°C'),stat('Humidity',t.rh+'%'),stat('Elevation',t.alt+' m')),el('p','Air density: '+signed(densityDifference(c),1)+'% vs reference'),el('p',t.context));
   if(t.id==='madrid'){const l=el('a','ATP altitude discussion ↗');l.href=tournamentSources.madrid;l.target='_blank';l.rel='noopener noreferrer';n.append(add(el('p'),l))}
-  n.append(button('Use '+t.name+' scenario',()=>{
-    setPoint({name:t.city,lat:t.lat,lon:t.lon});apply(c,{kind:'scenario',location:t.name+' · '+t.city,weatherAt:null,note:t.name+' — illustrative event scenario, not recorded tournament weather.'});status(t.name+' scenario applied. Request current city weather only for today, not the event dates.');$('conditions').scrollIntoView({block:'start'});
-  }));
+  n.append(button('Use '+t.name+' scenario',()=>applyTournament(t,{scroll:true})));
   return n;
  }
  function renderTour(){
