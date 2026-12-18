@@ -29,3 +29,12 @@ export const tournaments=[
  ['queens','Queen’s Club','London, UK','Jun','Grass',21,60,20,51.49,-0.21,'Grass and mild temperatures make a different outdoor scenario.'],
  ['halle','Halle Open','Halle, Germany','Jun','Grass',24,60,100,52.06,8.35,'Compare with the London grass scenarios.']
 ].map(([id,name,city,season,surface,temp,rh,alt,lat,lon,context])=>({id,name,city,season,surface,temp,rh,alt,lat,lon,context,venue:surface==='Clay'?'clay':'outdoor',sourceUrl:tournamentSources.calendar}));
+
+// Four distinct landmarks in calendar order. Replaces the regular pin in each host city.
+// Coordinates and scenario details come from the existing sourced tournament records.
+export const grandSlams=[
+ {id:'ao',cityPreset:3,code:'AO',colour:'#1E8FD5'},
+ {id:'rg',cityPreset:2,code:'RG',colour:'#C23B22'},
+ {id:'wim',cityPreset:0,code:'W',colour:'#046A38'},
+ {id:'uso',cityPreset:4,code:'US',colour:'#3C638E'}
+].map(marker=>({...tournaments.find(t=>t.id===marker.id),...marker}));

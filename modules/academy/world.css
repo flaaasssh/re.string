@@ -42,3 +42,28 @@
 @media(max-width:400px){.weather-values,.tour-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.action-row{align-items:stretch}.journal-card .action-row button,.import-label{width:100%}}
 .journal-card .check input,.community-card .check input{width:20px;flex:0 0 20px;margin:0}
 .climate [hidden]{display:none!important}
+
+/* Grand Slam landmarks use fixed tournament colours, not the active page theme. */
+.map-legend-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d7fa81;border:1px solid #214444;vertical-align:baseline;margin-right:4px}
+.climate .map-pin.slam-pin{--dx:0px;--dy:0px;width:32px;height:32px;border:2px solid #fff;background:var(--slam-color);color:white;box-shadow:0 0 0 3px #10292bbb,0 0 15px color-mix(in srgb,var(--slam-color) 68%,transparent);transform:translate(-50%,-50%) translate(var(--dx),var(--dy));z-index:6;font-size:10px;font-weight:850;line-height:1;letter-spacing:-.02em;overflow:visible}
+.climate .map-pin.slam-pin:hover,.climate .map-pin.slam-pin[aria-pressed="true"]{background:var(--slam-color);border-color:white;box-shadow:0 0 0 3px #fff8,0 0 18px var(--slam-color);z-index:8}
+.climate .map-pin.slam-pin:focus-visible{z-index:9}
+.slam-pin-label{position:absolute;top:50%;left:calc(100% + 8px);transform:translateY(-50%);white-space:nowrap;background:#122e35eF;color:white;border:1px solid #fff5;border-radius:5px;padding:5px 7px;font:700 11px/1.1 system-ui,sans-serif;letter-spacing:0;box-shadow:0 2px 8px #0004}
+.slam-pin[data-slam="wim"] .slam-pin-label,.slam-pin[data-slam="ao"] .slam-pin-label{left:auto;right:calc(100% + 8px)}
+/* London's and Paris's venue positions are close at world scale. Displace their clickable badges, not the geographic anchors. */
+.climate .slam-pin[data-slam="wim"]{--dx:-18px;--dy:-22px}
+.climate .slam-pin[data-slam="rg"]{--dx:22px;--dy:20px}
+.slam-anchor{position:absolute;width:5px;height:5px;transform:translate(-50%,-50%);border-radius:50%;background:var(--slam-color);outline:1px solid white;pointer-events:none;z-index:5}
+.slam-anchor[data-slam="wim"]::after,.slam-anchor[data-slam="rg"]::after{content:"";position:absolute;width:29px;height:1px;top:50%;left:50%;background:#fffd;transform-origin:left center}
+.slam-anchor[data-slam="wim"]::after{transform:rotate(-129deg)}
+.slam-anchor[data-slam="rg"]::after{width:30px;transform:rotate(42deg)}
+.slam-key{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 16px}
+.climate .slam-key-button{display:flex;align-items:center;gap:9px;text-align:left;padding:10px 9px;border:1px solid var(--line);border-radius:10px;background:var(--paper);min-width:0;color:var(--ink)}
+.climate .slam-key-button:hover,.climate .slam-key-button[aria-pressed="true"]{border-color:var(--slam-color);background:color-mix(in srgb,var(--slam-color) 9%,var(--card));box-shadow:inset 0 -2px var(--slam-color)}
+.slam-key-dot{display:grid;place-items:center;width:29px;height:29px;flex:0 0 29px;border-radius:50%;background:var(--slam-color);color:white;font-size:10px;font-weight:850;letter-spacing:-.03em}
+.slam-key-label{min-width:0;display:grid;gap:3px}.slam-key-label strong{font-size:13px;line-height:1.15;overflow-wrap:anywhere}.slam-key-label small{font-size:11px;font-weight:500}
+.slam-detail{border:1px solid var(--line);border-left:4px solid var(--slam-color);border-radius:10px;padding:16px;margin:12px 0 18px;background:var(--paper)}
+.slam-detail-title h3{margin:0}.slam-detail-title p{margin:4px 0;font-weight:650}
+.slam-detail .action-row a{font-size:14px;font-weight:700}
+@media(max-width:850px){.slam-pin-label{display:none}.slam-key{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.climate .map-pin.slam-pin{width:23px;height:23px;font-size:8px;border-width:1.5px}.climate .slam-pin[data-slam="wim"]{--dx:-12px;--dy:-13px}.climate .slam-pin[data-slam="rg"]{--dx:13px;--dy:14px}.slam-anchor[data-slam="wim"]::after,.slam-anchor[data-slam="rg"]::after{width:18px}.slam-key-label strong{font-size:12px}.slam-key-label small{font-size:10px}.slam-key-dot{width:24px;height:24px;flex-basis:24px}.climate .slam-key-button{gap:5px;padding:8px 6px}}
