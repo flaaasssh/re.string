@@ -155,9 +155,17 @@ canvas{image-rendering:pixelated}
     messageUntil = elapsed + .85;
   }
 
+  function racketAngle() {
+    const centreOffset = clamp((racket - W / 2) / 58, -1, 1);
+    return .45 * Math.sin(centreOffset * Math.PI / 2);
+  }
+
   function returnBall() {
-    const hit = ball.end - racket;
-    if (Math.abs(hit) > racketHalf) return finish('Just wide of the racket.');
+    const offset = ball.end - racket;
+    const angle = racketAngle();
+    const hit = offset * Math.cos(angle);
+    const depth = -offset * Math.sin(angle) + 3;
+    if ((hit / 64) ** 2 + (depth / 31) ** 2 > 1) return finish('Just wide of the racket.');
     const section = clamp(Math.floor((hit + racketHalf) / (2 * racketHalf / damage.length)), 0, damage.length - 1);
     if (damage[section]) return finish('The ball slipped through a broken section.');
     score++;
@@ -250,6 +258,7 @@ canvas{image-rendering:pixelated}
   function drawRacket() {
     ctx.save();
     ctx.translate(racket, targetY);
+    ctx.rotate(racketAngle());
     ctx.fillStyle = '#13273788';
     ctx.beginPath();ctx.ellipse(8, 57, 62, 28, .22, 0, 2 * Math.PI);ctx.fill();
 
