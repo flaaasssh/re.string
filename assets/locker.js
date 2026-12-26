@@ -117,6 +117,7 @@ try {
       return;
     }
     jobs = next;
+    form.dispatchEvent(new CustomEvent('restring:saved', {detail: job}));
     show();
     form.reset();
     $('job-status').textContent = 'Restring saved.';
